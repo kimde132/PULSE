@@ -1,52 +1,37 @@
-from dataclasses import dataclass
-from typing import List, Dict
-
 from django.utils.dateparse import parse_datetime
 
-from youtube.api.models import YoutubeComment
+from youtube.models import YoutubeComment
 from youtube.clients.youtube_client import YoutubeClient
 
+class CommentService:
+    def __init__(self):
+        self.client = YoutubeClient()
 
-@dataclass
-class CollectedComment:
-    author: str
-    text: str
-    published_at: object  # datetime
+    def collect_comments(self, video_id):
+        response = self.client.get_comments(video_id)
+        saved_comments_list = []    # 저장된 댓글 정보를 담아서 돌려줄 리스트
+        items = response.get("items", [])
 
-
-class YoutubeCommentCollectService:
-    def __init__(self, client: YoutubeClient | None = None):
-        self.client = client or YoutubeClient()
-
-    def collect_and_store(self, video_id: str, max_results: int = 5) -> List[Dict]:
-        response = self.client.fetch_comment_threads(video_id=video_id, max_results=max_results)
-
-        comments_data: List[Dict] = []
-
-        for item in response.get("items", []):
+        for item in items:
             snippet = item["snippet"]["topLevelComment"]["snippet"]
 
-            published_at = parse_datetime(snippet["publishedAt"])
-            # parse_datetime가 None을 반환하는 극단 케이스 방어
-            if published_at is None:
-                # fallback: 그냥 저장 안 하거나, now()로 대체 정책을 정해야 함
-                # 여기서는 저장 스킵으로 처리
+            # 날짜 문자열을 파이썬 날짜 객체로 변환
+            dt = parse_datetime(snippet["publishedAt"])
+            
+            if dt is None:
                 continue
 
-            comment = YoutubeComment.objects.create(
+            comment, created = YoutubeComment.objects.update_or_create(
                 video_id=video_id,
-                # author=snippet["authorDisplayName"]
-                author=snippet.get("authorDisplayName", ""),
+                author=snippet.get("authorDisplayName", "알수없음"),
                 text=snippet.get("textDisplay", ""),
-                published_at=published_at,
+                published_at=dt,
             )
 
-            comments_data.append(
-                {
-                    "author": comment.author,
-                    "text": comment.text,
-                    "published_at": comment.published_at,
-                }
-            )
+            saved_comments_list.append({
+                "author": comment.author,
+                "text": comment.text,
+                "published_at": comment.published_at
+            })
 
-        return comments_data
+        return saved_comments_list
