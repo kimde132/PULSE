@@ -6,6 +6,15 @@ from integrations.youtube.models import YoutubeVideo
 from integrations.youtube.clients.youtube_client import YoutubeClient
 
 class VideoCollectService:
+    TARGET_CHANNELS = [
+        "서울경제TV", "매일경제TV", "YTN", "딜사이트경제TV", "이투데이TV",
+        "한국증권TV", "주식초등학교", "MTN 머니투데이방송", "한국경제TV",
+        "연합뉴스경제TV", "깨비증권 마블TV", "이데일리TV",
+        "삼프로TV_경제의신과함께", "슈카월드", "김작가 TV", "815머니톡",
+        "SBS Biz", "한경 코리아마켓",
+        "삼성증권 Samsung POP", "미래에셋 스마트머니", "키움증권 채널K"
+    ]
+
     def __init__(self):
         self.client = YoutubeClient()
 
@@ -13,18 +22,19 @@ class VideoCollectService:
         # 1. 시가총액 상위 90개 종목 가져오기
         stocks = Stock.objects.all().order_by('-market_cap')[:limit]
         
-        # 오늘 00:00:00 시간을 구해서 RFC 3339 포맷으로 변환 (API 요구사항)
         now = timezone.now()
-        start_of_day = now.replace(hour=0, minute=0, second=0, microsecond=0)
-        published_after = start_of_day.isoformat() # 예: '2025-12-22T00:00:00+09:00'
+        today_start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+        
+        one_month_ago = today_start - timezone.timedelta(days=30)
+        published_after = one_month_ago.isoformat()
 
-        print(f"=== 영상 수집 시작: 총 {len(stocks)}개 종목, 기준시간: {published_after} ===")
+        print(f"=== 영상 수집 시작: 최근 1개월 ({published_after} 이후) 영상 검색 ===")
 
         for stock in stocks:
             self._collect_by_stock(stock, published_after)
 
     def _collect_by_stock(self, stock, published_after):
-        query = f"{stock.stock_name} 주가"
+        query = f"{stock.stock_name} 전망"
         
         print(f"🔍 [{stock.stock_name}] 검색 중...")
 
@@ -37,16 +47,45 @@ class VideoCollectService:
         if not items:
             print(f"   -> 검색 결과 없음")
             return
-
-        # 2. 검색 결과에서 Video ID만 추출
-        # (검색 결과에는 댓글 수가 없어서 ID만 뽑아서 다시 물어봐야 함)
-        video_ids = [item["id"]["videoId"] for item in items]
-
-        # 3. 영상 상세 정보(댓글 수 포함) 조회 (Cost: 1)
-        stats_response = self.client.get_video_statistics(video_ids)
         
-        # 4. DB 저장
-        for video_item in stats_response.get("items", []):
+        filtered_items = []
+        for item in items:
+            channel_title = item["snippet"]["channelTitle"]
+            
+            # 검색된 채널명이 우리 리스트에 포함되어 있는지 확인 (부분 일치 허용 추천)
+            # 예: "YTN news" -> "YTN"이 포함되므로 통과
+            is_trusted = any(target in channel_title for target in self.TARGET_CHANNELS)
+            
+            if is_trusted:
+                filtered_items.append(item)
+            else:
+                # (로그가 너무 많으면 이 줄은 주석 처리)
+                # print(f"   -> [Skip] 신뢰할 수 없는 채널: {channel_title}")
+                pass
+        
+        if not filtered_items:
+            print(f"   -> 🚨 조건에 맞는 뉴스/경제 채널 영상이 없습니다.")
+            return
+
+        # 2. Video ID 추출 (필터링된 영상들만)
+        video_ids = [item["id"]["videoId"] for item in filtered_items]
+
+        # 3. 상세 정보(댓글 수) 조회
+        stats_response = self.client.get_video_statistics(video_ids)
+        video_details = stats_response.get("items", [])
+        
+        # 4. 댓글 많은 순 정렬
+        sorted_videos = sorted(
+            video_details, 
+            key=lambda x: int(x["statistics"].get("commentCount", 0)), 
+            reverse=True 
+        )
+
+        # 상위 N개 저장
+        top_videos = sorted_videos[:10]
+        print(f"   -> ✅ '{stock.stock_name}' 관련 신뢰 채널 영상 {len(top_videos)}개 확보")
+
+        for video_item in top_videos:
             self._save_video(stock, video_item)
 
     def _save_video(self, stock, item):

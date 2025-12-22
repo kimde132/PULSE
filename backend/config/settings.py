@@ -32,6 +32,7 @@ ALLOWED_HOSTS = []
 
 INSTALLED_APPS = [
     'stocks',
+    'rest_framework',
     'integrations.youtube',
     "django.contrib.admin",
     "django.contrib.auth",
