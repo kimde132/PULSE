@@ -1,8 +1,7 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: ["./index.html", "./src/**/*.{vue,js,ts,jsx,tsx}"],
-  theme: {
-    extend: {},
-  },
-  plugins: [],
+// commonJs -> ES
+export const content = ["./index.html", "./src/**/*.{vue,js,ts,jsx,tsx}"]
+export const theme = {
+  extend: {},
 };
+export const plugins = []
