@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     'stocks',
     'rest_framework',
     'integrations.youtube',
+    'integrations',
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",

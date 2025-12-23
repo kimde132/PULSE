@@ -4,6 +4,14 @@ from integrations.youtube.models import YoutubeVideo, YoutubeComment
 from integrations.youtube.clients.youtube_client import YoutubeClient
 
 class CommentCollectService:
+    SPAM_KEYWORDS = [
+        # 1. 링크 및 접속 유도
+        "http", "https", "카톡", "오픈채팅", "오픈챗", "텔레그램", "프로필", "링크",
+        # 2. 영업/광고 멘트
+        "수익왕", "무료방", "상담", "가입", "문의", "010-", "수익률", "원금", "복구",
+        "추천주", "급등주",
+    ]
+
     def __init__(self):
         self.client = YoutubeClient()
 
@@ -40,6 +48,12 @@ class CommentCollectService:
             
             text_content = snippet.get("textDisplay", "")
             if len(text_content) < 10:
+                continue
+
+            is_spam = any(keyword in text_content for keyword in self.SPAM_KEYWORDS)
+            
+            if is_spam:
+                print(f"   🚫 [스팸 차단] {text_content[:20]}...")
                 continue
 
             # 댓글 작성 시간 파싱 (문자열 -> datetime 객체)
