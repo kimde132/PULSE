@@ -1,9 +1,8 @@
 <template>
   <div class="min-h-[calc(100vh-56px)] bg-gradient-to-b from-slate-50 to-white">
-    <div class="mx-auto max-w-6xl px-6 py-8">
+    <div class="mx-auto max-w-screen-2xl px-6 py-8">
       <div class="mb-6">
         <h1 class="text-2xl font-semibold tracking-tight text-gray-900">국내 주식 시장 감정 현황</h1>
-        <p class="mt-1 text-sm text-gray-500">목업 데이터 기반 화면 구성 (나중에 API 연결 예정)</p>
       </div>
 
       <div v-if="stock.error" class="mb-6 rounded-xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-700">
@@ -16,14 +15,14 @@
             :rows="stock.marketRows"
             :is-loading="stock.isLoading"
             :format-krw="stock.formatKRW"
-            :format-count="stock.formatCount"
+            :format-volume="stock.formatVolume"
           />
         </section>
 
         <aside class="space-y-6">
           <HotStockList
             :items="stock.hotItems"
-            :format-count="stock.formatCount"
+            :format-volume="stock.formatVolume"
           />
           <MarketSummary :summary="stock.summary" />
         </aside>

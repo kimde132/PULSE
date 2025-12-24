@@ -14,7 +14,7 @@
             <th class="px-6 py-3 font-medium">주식명</th>
             <th class="px-6 py-3 font-medium">가격</th>
             <th class="px-6 py-3 font-medium">%변화</th>
-            <th class="px-6 py-3 font-medium">댓글 수</th>
+            <th class="px-6 py-3 font-medium">거래량</th>
             <th class="px-6 py-3 font-medium">감정 점수</th>
             <th class="px-6 py-3 font-medium">추세</th>
           </tr>
@@ -27,16 +27,16 @@
             class="cursor-pointer border-b last:border-b-0 hover:bg-slate-50/60"
             @click="goDetail(row.code)"
           >
-            <td class="px-6 py-4">
+            <td class="px-6 py-4 whitespace-nowrap">
               <div class="font-semibold text-gray-900">{{ row.name }}</div>
               <div class="text-xs text-gray-500">{{ row.code }}</div>
             </td>
 
-            <td class="px-6 py-4 font-semibold text-gray-900">
+            <td class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
               {{ formatKrw(row.price) }}
             </td>
 
-            <td class="px-6 py-4">
+            <td class="px-6 py-4 whitespace-nowrap">
               <span
                 class="font-semibold"
                 :class="row.changePct >= 0 ? 'text-emerald-600' : 'text-rose-500'"
@@ -45,18 +45,23 @@
               </span>
             </td>
 
-            <td class="px-6 py-4 text-gray-700">
-              {{ formatCount(row.comments) }}
+            <td class="px-6 py-4 text-gray-700 whitespace-nowrap">
+              {{ formatVolume(row.volume) }}
             </td>
 
-            <td class="px-6 py-4">
+            <td class="px-6 py-4 whitespace-nowrap">
               <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-sm font-semibold text-white">
                 {{ row.sentiment }}
               </div>
             </td>
 
-            <td class="px-6 py-4">
-              <div class="h-10 w-44 rounded-md bg-gradient-to-r from-blue-50 to-blue-100"></div>
+            <td class="px-3 py-4 whitespace-nowrap">
+              <MiniChart 
+                v-if="row.trend && row.trend.length > 0"
+                :data="row.trend" 
+                :is-up="row.changePct >= 0"
+              />
+              <div v-else class="h-10 w-32 rounded-md bg-slate-100"></div>
             </td>
           </tr>
 
@@ -73,6 +78,7 @@
 
 <script setup>
   import { useRouter } from "vue-router"
+  import MiniChart from "@/components/home/MiniChart.vue"
 
   const router = useRouter()
 
@@ -80,7 +86,7 @@
     rows: { type: Array, required: true },
     isLoading: { type: Boolean, default: false },
     formatKrw: { type: Function, required: true },
-    formatCount: { type: Function, required: true },
+    formatVolume: { type: Function, required: true },
   })
 
   const goDetail = (code) => {

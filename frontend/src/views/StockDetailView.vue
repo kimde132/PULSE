@@ -7,7 +7,7 @@
             {{ stockItem ? stockItem.name : "종목" }}
           </h1>
           <p class="mt-1 text-sm text-gray-500">
-            {{ code }} · 디테일(목업)
+            {{ code }}
           </p>
         </div>
 
@@ -43,8 +43,8 @@
             </div>
 
             <div class="mt-2 flex items-center justify-between">
-              <div class="text-sm text-gray-500">댓글 수</div>
-              <div class="text-sm font-semibold text-gray-900">{{ stock.formatCount(stockItem.comments) }}</div>
+              <div class="text-sm text-gray-500">거래량</div>
+              <div class="text-sm font-semibold text-gray-900">{{ stock.formatVolume(stockItem.volume) }}</div>
             </div>
           </div>
 
@@ -99,6 +99,7 @@
 import { computed } from "vue"
 import { RouterLink, useRoute } from "vue-router"
 import { useStockStore } from "@/stores/stock"
+import { onMounted, watch } from "vue"
 
 import StockInsightTabs from "@/components/stock/StockInsightTabs.vue"
 import StockTrendChart from "@/components/stock/StockTrendChart.vue"
@@ -112,4 +113,16 @@ const code = computed(() => String(route.params.code || ""))
 const stockItem = computed(() => {
   return stock.marketRows.find((r) => r.code === code.value) || null
 })
+
+const loadDetailData = () => {
+  if (code.value) {
+    stock.fetchStockChart(code.value)
+    stock.fetchStockYoutube(code.value)
+  }
+}
+
+onMounted(() => {
+  loadDetailData()
+})
+
 </script>

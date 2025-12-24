@@ -17,8 +17,8 @@
       </div>
 
       <div class="rounded-2xl border p-4">
-        <div class="text-xs text-gray-500">댓글 수</div>
-        <div class="mt-2 text-lg font-semibold text-gray-900">{{ formatCount(stock.comments) }}</div>
+        <div class="text-xs text-gray-500">거래량</div>
+        <div class="mt-2 text-lg font-semibold text-gray-900">{{ formatVolume(stock.volume) }}</div>
       </div>
 
       <div class="rounded-2xl border p-4">
@@ -48,5 +48,5 @@ defineProps({
   stock: { type: Object, default: null },
 })
 
-const formatCount = (n) => `${Number(n ?? 0).toLocaleString("ko-KR")}수`
+const formatVolume = (n) => `${Number(n ?? 0).toLocaleString("ko-KR")}수`
 </script>

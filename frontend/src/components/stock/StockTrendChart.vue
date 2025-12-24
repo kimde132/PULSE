@@ -1,137 +1,121 @@
 <template>
   <div class="rounded-2xl border bg-white p-6 shadow-sm">
-    <div class="flex items-center justify-between">
+    <div class="mb-4 flex items-center justify-between">
       <div class="text-base font-semibold text-gray-900">추세</div>
-
-      <div class="flex items-center gap-4 text-xs text-gray-500">
-        <div class="flex items-center gap-2">
-          <span class="inline-block h-2.5 w-6 rounded bg-blue-600"></span>
-          <span>가격</span>
-        </div>
-        <div class="flex items-center gap-2">
-          <span class="inline-block h-2.5 w-6 rounded bg-gray-400"></span>
-          <span>감정</span>
-        </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="flex items-center gap-1">
+          <span class="h-2 w-2 rounded-full bg-blue-500"></span> 가격
+        </span>
+        <span class="flex items-center gap-1">
+          <span class="h-2 w-2 rounded-full bg-gray-300"></span> 감정
+        </span>
       </div>
     </div>
 
-    <!-- Chart -->
-    <div class="mt-4 rounded-2xl bg-slate-50 p-4">
-      <svg viewBox="0 0 760 260" class="h-56 w-full">
-        <!-- grid -->
-        <g stroke="#E5E7EB" stroke-width="1">
-          <line v-for="x in 6" :key="'vx'+x" :x1="x*110" y1="10" :x2="x*110" y2="240" />
-          <line v-for="y in 5" :key="'hy'+y" x1="40" :y1="y*45" x2="740" :y2="y*45" />
-        </g>
-
-        <!-- y labels left (price) -->
-        <g fill="#6B7280" font-size="11">
-          <text x="0" y="55">18,500</text>
-          <text x="0" y="100">17,000</text>
-          <text x="0" y="145">14,500</text>
-          <text x="0" y="190">10,000</text>
-          <text x="0" y="235">8,000</text>
-        </g>
-
-        <!-- y labels right (sentiment) -->
-        <g fill="#6B7280" font-size="11">
-          <text x="720" y="55">100</text>
-          <text x="725" y="100">90</text>
-          <text x="725" y="145">80</text>
-          <text x="725" y="190">70</text>
-          <text x="725" y="235">65</text>
-        </g>
-
-        <!-- lines -->
-        <path
-          :d="pricePath"
-          fill="none"
-          stroke="#2563EB"
-          stroke-width="3"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-        <path
-          :d="sentimentPath"
-          fill="none"
-          stroke="#9CA3AF"
-          stroke-width="3"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-
-        <!-- area under price -->
-        <path :d="priceAreaPath" fill="rgba(37, 99, 235, 0.12)" />
-
-        <!-- x labels -->
-        <g fill="#6B7280" font-size="11">
-          <text x="60" y="255">01-26</text>
-          <text x="190" y="255">01-31</text>
-          <text x="320" y="255">04-31</text>
-          <text x="450" y="255">07-21</text>
-          <text x="580" y="255">01-21</text>
-          <text x="690" y="255">05-30</text>
-        </g>
-      </svg>
-    </div>
-
-    <div class="mt-3 text-xs text-gray-400">
-      * 차트는 목업입니다. (나중에 Chart.js/ECharts로 교체)
+    <div class="relative h-64 w-full">
+      <Line v-if="chartData.labels.length > 0" :data="chartData" :options="chartOptions" />
+      <div v-else class="flex h-full items-center justify-center text-sm text-gray-400">
+        데이터를 불러오는 중입니다...
+      </div>
     </div>
   </div>
 </template>
 
 <script setup>
-import { computed } from "vue"
+import { computed } from 'vue'
+import {
+  Chart as ChartJS,
+  CategoryScale,
+  LinearScale,
+  PointElement,
+  LineElement,
+  Title,
+  Tooltip,
+  Legend
+} from 'chart.js'
+import { Line } from 'vue-chartjs'
+import { useStockStore } from "@/stores/stock"
 
-const props = defineProps({
-  stock: { type: Object, default: null },
-})
-
-// 종목별로 모양이 조금씩 다르게 보이도록 seed 느낌만 줌
-const seed = computed(() => {
-  const code = String(props.stock?.code ?? "")
-  let s = 0
-  for (let i = 0; i < code.length; i++) s += code.charCodeAt(i)
-  return s % 10
-})
-
-const makeSeries = (base, wobble) => {
-  const s = seed.value
-  return [
-    base - 10 + s,
-    base - 35 + s * 2,
-    base - 18 + s,
-    base - 50 + s * 3,
-    base - 28 + s * 2,
-    base - 12 + s,
-    base - 22 + s,
-  ].map((v, i) => v + (i % 2 === 0 ? wobble : -wobble))
-}
-
-const priceSeries = computed(() => makeSeries(170, 6))
-const sentimentSeries = computed(() => makeSeries(140, 4))
-
-const pointsToPath = (pts) => {
-  // pts: [{x,y}, ...]
-  return pts.map((p, i) => (i === 0 ? `M ${p.x} ${p.y}` : `L ${p.x} ${p.y}`)).join(" ")
-}
-
-const xs = [60, 160, 280, 400, 520, 640, 720]
-
-const pricePts = computed(() =>
-  xs.map((x, i) => ({ x, y: priceSeries.value[i] }))
-)
-const sentimentPts = computed(() =>
-  xs.map((x, i) => ({ x, y: sentimentSeries.value[i] }))
+// Chart.js 등록
+ChartJS.register(
+  CategoryScale,
+  LinearScale,
+  PointElement,
+  LineElement,
+  Title,
+  Tooltip,
+  Legend
 )
 
-const pricePath = computed(() => pointsToPath(pricePts.value))
-const sentimentPath = computed(() => pointsToPath(sentimentPts.value))
+const store = useStockStore()
 
-const priceAreaPath = computed(() => {
-  const pts = pricePts.value
-  if (!pts.length) return ""
-  return `${pointsToPath(pts)} L ${pts[pts.length - 1].x} 240 L ${pts[0].x} 240 Z`
+// 차트 데이터 구성
+const chartData = computed(() => {
+  const rawData = store.chartData
+  
+  if (!rawData || rawData.length === 0) {
+    return { labels: [], datasets: [] }
+  }
+
+  const labels = rawData.map(d => d.date) // X축: 날짜
+  const prices = rawData.map(d => d.close_price) // Y축: 가격
+  // 감정 점수는 50으로 고정 (데이터 개수만큼 50으로 채움)
+  const sentiments = new Array(rawData.length).fill(50)
+
+  return {
+    labels,
+    datasets: [
+      {
+        label: '가격',
+        data: prices,
+        borderColor: '#3b82f6', // blue-500
+        backgroundColor: '#3b82f6',
+        yAxisID: 'y',
+        tension: 0.3,
+        pointRadius: 2,
+      },
+      {
+        label: '감정',
+        data: sentiments,
+        borderColor: '#d1d5db', // gray-300
+        backgroundColor: '#d1d5db',
+        yAxisID: 'y1', // 오른쪽 Y축 사용
+        borderDash: [5, 5], // 점선
+        pointRadius: 0,
+        tension: 0,
+      }
+    ]
+  }
 })
+
+// 차트 옵션 (Y축 2개 설정)
+const chartOptions = {
+  responsive: true,
+  maintainAspectRatio: false,
+  interaction: {
+    mode: 'index',
+    intersect: false,
+  },
+  scales: {
+    y: {
+      type: 'linear',
+      display: true,
+      position: 'left',
+      grid: { display: false },
+    },
+    y1: {
+      type: 'linear',
+      display: true,
+      position: 'right',
+      min: 0,
+      max: 100, // 감정 점수는 0~100 고정
+      grid: {
+        drawOnChartArea: true, // 오른쪽 축 그리드만 표시
+      },
+    },
+  },
+  plugins: {
+    legend: { display: false } // 커스텀 범례 사용하므로 숨김
+  }
+}
 </script>

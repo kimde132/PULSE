@@ -2,7 +2,7 @@
   <section class="rounded-2xl border bg-white p-5 shadow-sm">
     <div class="mb-4 flex items-center justify-between">
       <h2 class="text-base font-semibold text-gray-900">오늘의 핫 종목</h2>
-      <div class="text-xs text-gray-500">기준: 댓글 수</div>
+      <div class="text-xs text-gray-500">기준: 거래량</div>
     </div>
 
     <div class="space-y-4">
@@ -15,7 +15,7 @@
         <div class="flex items-start justify-between gap-3">
           <div class="min-w-0">
             <div class="text-lg font-semibold text-gray-900">{{ item.name }}</div>
-            <div class="text-sm text-gray-500">댓글 {{ formatCount(item.comments) }}</div>
+            <div class="text-sm text-gray-500">거래량 {{ formatVolume(item.volume) }}</div>
             <p class="mt-2 line-clamp-2 text-sm text-gray-700">
               {{ item.summary }}
             </p>
@@ -43,7 +43,7 @@
 
   defineProps({
     items: { type: Array, required: true },
-    formatCount: { type: Function, required: true },
+    formatVolume: { type: Function, required: true },
   })
 
   const goDetail = (code) => {
