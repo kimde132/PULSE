@@ -13,7 +13,7 @@ from webdriver_manager.chrome import ChromeDriverManager
 class TossCrawler:
     def __init__(self):
         chrome_options = Options()
-        # chrome_options.add_argument("--headless") # 디버깅 때는 주석 처리
+        # chrome_options.add_argument("--headless") # 디버깅 때는 주석 처리 (실제 배포 시 해제 권장)
         chrome_options.add_argument("--window-size=1920,1080")
         chrome_options.add_argument("--disable-gpu")
         chrome_options.add_argument("--no-sandbox")
@@ -23,7 +23,7 @@ class TossCrawler:
         self.driver = webdriver.Chrome(service=service, options=chrome_options)
 
     def crawl_comments(self, stock_name, limit=10):
-        comments_list = []
+        comments_data = [] # [변경] 단순 리스트가 아니라 딕셔너리를 담을 리스트
         try:
             # 1. 메인 접속
             self.driver.get("https://www.tossinvest.com/")
@@ -42,53 +42,76 @@ class TossCrawler:
             time.sleep(0.5)
             search_input.send_keys(Keys.ENTER)
             
-            # 3. 상세 페이지 진입 대기 (URL 변화 감지)
+            # 3. 상세 페이지 진입 대기
             time.sleep(3) 
             
-            # 4. [핵심] 커뮤니티 탭으로 바로 이동 (클릭 말고 URL 조작)
+            # 4. 커뮤니티 URL로 이동 (URL 조작 방식)
             current_url = self.driver.current_url
-            
-            # 만약 검색 결과가 아니라 바로 상세 페이지로 갔다면 (/stocks/코드 형태)
-            if "/stocks/" in current_url and "/community" not in current_url:
-                # URL 끝에 /community를 붙여서 바로 이동
-                # 예: .../stocks/KR7005930003 -> .../stocks/KR7005930003/community
-                target_url = current_url.split("?")[0].rstrip("/") + "/community"
-                self.driver.get(target_url)
-                print(f"[{stock_name}] 커뮤니티 URL 직접 이동: {target_url}")
-                time.sleep(2)
-            
-            # 5. 댓글 수집
+            if "/stocks/" in current_url:
+                parts = current_url.split("/stocks/")
+                if len(parts) > 1:
+                    stock_code_part = parts[1].split("/")[0]
+                    target_url = f"{parts[0]}/stocks/{stock_code_part}/community"
+                    
+                    if self.driver.current_url != target_url:
+                        self.driver.get(target_url)
+                        print(f"[{stock_name}] 커뮤니티 URL 이동: {target_url}")
+                        time.sleep(2)
+
+            # 5. 최신순 정렬 클릭 로직
             try:
-                # article 태그가 나올 때까지 기다림
+                sort_btn = wait.until(EC.element_to_be_clickable((By.XPATH, "//span[contains(text(), '인기순')]")))
+                sort_btn.click()
+                time.sleep(0.5)
+                
+                latest_btn = wait.until(EC.element_to_be_clickable((By.XPATH, "//span[contains(text(), '최신순')]")))
+                latest_btn.click()
+                print(f"[{stock_name}] 최신순 정렬 변경 완료")
+                time.sleep(2)
+            except Exception:
+                pass
+
+            # 6. 댓글 수집
+            try:
                 wait.until(EC.presence_of_element_located((By.TAG_NAME, "article")))
             except:
-                print(f"[{stock_name}] 댓글 영역 로딩 실패 (URL: {self.driver.current_url})")
+                print(f"[{stock_name}] 댓글 영역 로딩 실패")
                 return []
             
-            # 스크롤 조금 내려서 더 로딩
-            for _ in range(3):
+            # 스크롤 (데이터 확보를 위해)
+            for _ in range(10):
                 self.driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
                 time.sleep(1)
 
-            # 내용 추출
             articles = self.driver.find_elements(By.CSS_SELECTOR, "article.comment")
             for article in articles:
-                if len(comments_list) >= limit:
+                if len(comments_data) >= limit:
                     break
                 try:
-                    # 본문 클래스(_60z0ev1) 찾기
+                    # 본문 내용 추출
                     text_el = article.find_element(By.CSS_SELECTOR, "span._60z0ev1")
                     text = text_el.text.strip()
+                    
+                    # [추가] 시간 텍스트 추출
+                    try:
+                        time_el = article.find_element(By.TAG_NAME, "time")
+                        time_text = time_el.text.strip()
+                    except:
+                        time_text = "방금 전" # 실패 시 기본값
+
                     if text:
-                        comments_list.append(text)
+                        # [변경] 딕셔너리 형태로 저장
+                        comments_data.append({
+                            'text': text,
+                            'time_str': time_text
+                        })
                 except:
                     continue
                     
         except Exception as e:
             print(f"[{stock_name}] 크롤링 에러: {str(e)}")
-            # print(traceback.format_exc()) # 필요 시 주석 해제하여 상세 로그 확인
         
-        return comments_list
+        return comments_data
 
     def close(self):
         try:
