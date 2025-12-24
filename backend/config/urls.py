@@ -26,4 +26,5 @@ urlpatterns = [
     path('api/accounts/', include('dj_rest_auth.urls')),
     path('api/accounts/signup/', include('dj_rest_auth.registration.urls')),
     path("api/news/", include("integrations.naver_news.api.urls")),
+    path("api/market/", include("market_temperature.urls")),
 ]
