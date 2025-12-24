@@ -15,6 +15,9 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+ML_MODELS_DIR = BASE_DIR / 'data' / 'ml_models'
+MAEKET_TEMP_MODEL_DIR = ML_MODELS_DIR / 'market_temperature_kofinbert'
+
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
@@ -27,10 +30,10 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
-
 # Application definition
 
 INSTALLED_APPS = [
+    'market_temperature',
     'stocks',
     'rest_framework',
     'integrations.youtube',
