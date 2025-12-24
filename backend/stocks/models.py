@@ -51,3 +51,19 @@ class Stock(models.Model):
 
     def __str__(self):
         return f'[{self.stock_id}] {self.stock_name}'
+    
+class StockDaily(models.Model):
+    stock = models.ForeignKey(Stock, on_delete=models.CASCADE, related_name='daily_data')
+    date = models.DateField()
+    close_price = models.IntegerField(verbose_name='종가')
+    change_rate = models.FloatField(verbose_name='등락률')
+    
+    # [추가] 일별 시가총액 기록용
+    market_cap = models.BigIntegerField(verbose_name='시가총액', null=True) 
+    
+    # (선택사항) 거래량도 있으면 좋습니다
+    volume = models.BigIntegerField(verbose_name='거래량', null=True)
+
+    class Meta:
+        unique_together = ('stock', 'date')
+        ordering = ['-date']

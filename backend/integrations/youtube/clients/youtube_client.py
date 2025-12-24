@@ -1,23 +1,32 @@
+import os
 from django.conf import settings
 from googleapiclient.discovery import build
+from dotenv import load_dotenv
+from googleapiclient.errors import HttpError
+
+load_dotenv()
 
 class YoutubeClient:
     def __init__(self):
-        self.api_key = settings.YOUTUBE_API_KEY
+        # self.api_key = settings.YOUTUBE_API_KEY
+        self.api_key = os.getenv("YOUTUBE_API_KEY")
+
+        if not self.api_key:
+            print("⚠️ 경고: .env 파일에서 API KEY를 찾을 수 없습니다!")
 
         self.youtube = build("youtube", "v3", developerKey=self.api_key)
 
-    def get_comments(self, video_id):
+    def search_videos(self, query, max_results=50):
         try:
-            response = self.youtube.commentThreads().list(
-                part="snippet",         # 댓글 내용과 작성자 정보가 포함된 'snippet' 요청
-                videoId=video_id,       # 대상 영상 ID
-                maxResults=10,           # 가져올 개수
-                textFormat="plainText"  # HTML 태그 없는 순수 텍스트로 요청
-            ).execute()                 # .execute()를 호출해야 실제 요청이 날아갑니다!
+            search_response = self.youtube.search().list(
+                q=query,
+                part='snippet',
+                maxResults=max_results,
+                order='relevance',
+                type='video'
+            ).execute()
             
-            return response
-            
+            return search_response.get('items', [])
         except Exception as e:
-            print(f"유튜브 API 에러 발생: {e}")
-            return {}
+            print(f"YouTube API Error: {e}")
+            return []
