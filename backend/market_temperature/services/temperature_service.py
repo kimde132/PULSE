@@ -1,5 +1,5 @@
-from .temperature_calculator import probas_to_temperature
-from ..infra.predictor import predict_proba
+from market_temperature.services.temperature_calculator import probas_to_temperature
+from market_temperature.infra.predictor import predict_proba
 
 
 def infer_market_temperature(text: str) -> dict:

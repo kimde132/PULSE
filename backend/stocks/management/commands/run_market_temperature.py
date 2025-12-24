@@ -1,6 +1,7 @@
 from django.core.management.base import BaseCommand
 from django.db import transaction
-from django.utils.timezone import now
+# from django.utils.timezone import now
+from django.utils import timezone
 
 from stocks.models import Stock, StockDailyMarketTemperature
 from market_temperature.services.temperature_service import infer_market_temperature
@@ -10,12 +11,18 @@ class Command(BaseCommand):
     help = "Run daily market temperature inference"
 
     def handle(self, *args, **options):
-        today = now().date()
+        # today = now().date()
+        today = timezone.localdate()
 
         for stock in Stock.objects.all():
             comments = (
-                stock.toss_comments.filter(written_at=today)
+                # stock.toss_comments.filter(written_at=today)
+                stock.toss_comments
                 .values_list("comment", flat=True)
+            )
+
+            self.stdout.write(
+               f"[DEBUG] stock={stock.pk}, comments={comments.count()}"
             )
 
             if not comments:

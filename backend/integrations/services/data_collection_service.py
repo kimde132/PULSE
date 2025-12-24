@@ -6,6 +6,7 @@ from integrations.youtube.models import YoutubeVideo
 from integrations.youtube.clients.youtube_client import YoutubeClient
 from integrations.toss.crawler import TossCrawler
 from integrations.utils import parse_relative_time  # [추가] 시간 파싱 함수 임포트
+from django.utils import timezone
 import time
 
 class DataCollectionService:
@@ -115,6 +116,9 @@ class DataCollectionService:
             try:
                 text = item['text']
                 time_str = item['time_str']
+
+                if written_dt and timezone.is_naive(written_dt):
+                    written_dt = timezone.make_aware(written_dt, timezone.get_current_timezone())
 
                 # [핵심] 문자열 시간을 실제 datetime 객체로 변환
                 written_dt = parse_relative_time(time_str)

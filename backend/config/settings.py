@@ -16,7 +16,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 ML_MODELS_DIR = BASE_DIR / 'data' / 'ml_models'
-MAEKET_TEMP_MODEL_DIR = ML_MODELS_DIR / 'market_temperature_kofinbert'
+MARKET_TEMP_MODEL_DIR = ML_MODELS_DIR / 'market_temperature_kofinbert'
 
 
 # Quick-start development settings - unsuitable for production
