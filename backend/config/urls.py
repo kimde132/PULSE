@@ -21,4 +21,6 @@ from django.urls import path, include
 urlpatterns = [
     path("admin/", admin.site.urls),
     path('integrations/', include('integrations.urls')),
+    path('api/stocks/', include('stocks.urls')), # stocks 앱 연결
+    path('api/youtube/', include('integrations.youtube.urls')),
 ]

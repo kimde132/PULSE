@@ -1,6 +1,9 @@
 # backend/integrations/views.py
 from django.http import JsonResponse
 from integrations.services.data_collection_service import DataCollectionService
+from rest_framework import generics
+from .youtube.models import YoutubeVideo
+from .youtube.serializers import YoutubeVideoSerializer
 
 def start_crawling(request):
     """
