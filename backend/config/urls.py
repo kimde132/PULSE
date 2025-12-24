@@ -23,4 +23,6 @@ urlpatterns = [
     path('integrations/', include('integrations.urls')),
     path('api/stocks/', include('stocks.urls')), # stocks 앱 연결
     path('api/youtube/', include('integrations.youtube.urls')),
+    path('api/accounts/', include('dj_rest_auth.urls')),
+    path('api/accounts/signup/', include('dj_rest_auth.registration.urls')),
 ]

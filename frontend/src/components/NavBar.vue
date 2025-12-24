@@ -23,19 +23,19 @@
         <div class="mx-2 h-5 w-px bg-gray-200" />
 
         <!-- Auth area -->
-        <template v-if="isLoggedIn">
-          <RouterLink
+        <template v-if="store.isLogin">
+          <!-- <RouterLink
             :to="{ name: 'mypage' }"
             class="text-sm font-medium text-gray-700 hover:text-blue-600"
             active-class="text-blue-600"
           >
             마이페이지
-          </RouterLink>
+          </RouterLink> -->
 
           <button
             type="button"
             class="text-sm font-medium text-gray-700 hover:text-red-600"
-            @click="onLogout"
+            @click="store.logOut"
           >
             로그아웃
           </button>
@@ -43,8 +43,8 @@
 
         <template v-else>
           <RouterLink
-            :to="{ name: 'login' }"
-            class="rounded-md bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700"
+            :to="{ name: 'LoginView' }"
+            class="text-sm font-medium text-gray-700 hover:text-red-600"
           >
             로그인
           </RouterLink>
@@ -57,6 +57,9 @@
 <script setup>
 import { ref } from "vue"
 import logoUrl from "@/assets/logo.svg"
+import { useCounterStore } from '@/stores/counter'
+
+const store = useCounterStore()
 
 const navItems = [
   { label: "서비스 소개", to: { name: "about" } },
