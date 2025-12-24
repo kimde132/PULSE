@@ -6,6 +6,7 @@ import { useCounterStore } from "@/stores/counter"
 export const useStockStore = defineStore("stock", () => {
   // ---------- state (mock) ----------
   const counterStore = useCounterStore()
+  const portfolio = ref([])
   const API_URL = 'http://127.0.0.1:8000'
   const marketRows = ref([])
 
@@ -134,6 +135,84 @@ export const useStockStore = defineStore("stock", () => {
     }
   }
 
+  // 포트폴리오
+  // 1. [Getter] 총 자산 계산 (보유수량 * 현재가)
+  const totalAsset = computed(() => {
+    return portfolio.value.reduce((sum, item) => {
+      // current_price가 없다면 0으로 처리 (API 데이터 구조에 맞춰 수정 필요)
+      const price = item.current_price || 0 
+      return sum + (price * item.quantity)
+    }, 0)
+  })
+
+  // 2. [Getter] 업종별 비율 데이터 (Chart.js용 포맷)
+  const sectorData = computed(() => {
+    const sectorMap = {}
+
+    portfolio.value.forEach(item => {
+      const sector = item.sector || '기타' // 업종 정보가 없으면 '기타'
+      const value = (item.current_price || 0) * item.quantity
+      
+      if (sectorMap[sector]) {
+        sectorMap[sector] += value
+      } else {
+        sectorMap[sector] = value
+      }
+    })
+
+    // 차트에 들어갈 라벨(업종명)과 데이터(금액) 추출
+    return {
+      labels: Object.keys(sectorMap),
+      datasets: [
+        {
+          backgroundColor: ['#41B883', '#E46651', '#00D8FF', '#DD1B16', '#F7C600'], // 색상 배열
+          data: Object.values(sectorMap)
+        }
+      ]
+    }
+  })
+
+  // 3. [Action] 포트폴리오 목록 가져오기
+  const getPortfolio = async () => {
+    const counterStore = useCounterStore()
+    try {
+      const res = await axios.get(`${API_URL}/api/stocks/portfolio/`, {
+        headers: { Authorization: `Token ${counterStore.token}` }
+      })
+      portfolio.value = res.data
+    } catch (err) {
+      console.error('포트폴리오 로드 실패:', err)
+    }
+  }
+
+  // 4. [Action] 포트폴리오 수정 (수량 변경 등)
+  const updatePortfolio = async (id, newQuantity) => {
+    const counterStore = useCounterStore()
+    try {
+      await axios.put(`${API_URL}/api/stocks/portfolio/${id}/`, 
+        { quantity: newQuantity },
+        { headers: { Authorization: `Token ${counterStore.token}` } }
+      )
+      await getPortfolio() // 수정 후 목록 갱신
+      alert('수정되었습니다.')
+    } catch (err) {
+      console.error('수정 실패:', err)
+    }
+  }
+
+  // 5. [Action] 포트폴리오 추가 (이미 구현하신 부분과 연결)
+  const addPortfolio = async (stockData) => {
+    const counterStore = useCounterStore()
+    try {
+      await axios.post(`${API_URL}/api/stocks/portfolio/`, stockData, {
+        headers: { Authorization: `Token ${counterStore.token}` }
+      })
+      await getPortfolio() // 추가 후 목록 갱신
+      alert('추가되었습니다.')
+    } catch (err) {
+      console.error('추가 실패:', err)
+    }
+  }
   
 
   // ---------- helpers (optional) ----------
@@ -168,6 +247,14 @@ export const useStockStore = defineStore("stock", () => {
 
     searchStocks,
     addPortfolio,
-    addWatchlist
+    addWatchlist,
+
+    portfolio,
+    totalAsset,
+    sectorData,
+    getPortfolio,
+    updatePortfolio,
+    addPortfolio,
+    
   }
 })

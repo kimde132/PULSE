@@ -1,6 +1,11 @@
 from rest_framework import serializers
 from .models import Stock, StockDaily # StockDaily 임포트 확인
 
+class StockSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Stock
+        fields = '__all__' # stock_id, stock_name 등 모든 필드 포함
+
 class StockHomeSerializer(serializers.ModelSerializer):
     price = serializers.SerializerMethodField()
     change_rate = serializers.SerializerMethodField()

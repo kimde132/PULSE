@@ -83,7 +83,7 @@ export const useCounterStore = defineStore('counter', () => {
   const logOut = function () {
     token.value = null
     localStorage.removeItem('token')
-    router.push({ name: 'LogInView' })
+    router.push({ name: 'home' })
   }
 
   return { token, isLogin, signUp, logIn, logOut, API_URL }

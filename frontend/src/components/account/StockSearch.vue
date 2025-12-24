@@ -1,60 +1,69 @@
 <template>
-  <div class="search-wrapper">
-    <div class="relative">
-      <div class="input-icon-wrap">
-        <svg class="w-5 h-5 text-gray-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
-        
-        <input 
-          type="text" 
-          v-model="keyword" 
-          @input="onSearch"
-          placeholder="종목명 또는 코드 검색 (예: 삼성전자)"
-          class="search-input"
-        />
-      </div>
-      
-      <ul v-if="searchResults.length > 0" class="dropdown-list">
+  <div class="w-full max-w-md mx-auto p-4 bg-white rounded-lg shadow border border-gray-200">
+    
+    <div class="flex gap-2 mb-4">
+      <input 
+        type="text" 
+        v-model="keyword" 
+        @keyup.enter="executeSearch"
+        placeholder="종목명 입력 (예: 삼성전자)"
+        class="flex-1 px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+      <button 
+        @click="executeSearch"
+        class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition font-medium whitespace-nowrap"
+      >
+        검색
+      </button>
+    </div>
+
+    <div v-if="searchResults.length > 0 && !selectedStock" class="mb-4">
+      <p class="text-sm text-gray-500 mb-2">검색 결과 {{ searchResults.length }}건</p>
+      <ul class="border border-gray-200 rounded-md max-h-40 overflow-y-auto">
         <li 
           v-for="stock in searchResults" 
           :key="stock.stock_id"
           @click="selectStock(stock)"
-          class="dropdown-item"
+          class="px-4 py-3 hover:bg-gray-50 cursor-pointer border-b last:border-b-0 flex justify-between items-center"
         >
-          <div class="flex justify-between items-center">
-            <span class="font-bold text-gray-800">{{ stock.stock_name }}</span>
-            <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded">{{ stock.stock_id }}</span>
-          </div>
+          <span class="font-bold text-gray-800">{{ stock.stock_name }}</span>
+          <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded">{{ stock.stock_id }}</span>
         </li>
       </ul>
     </div>
 
-    <div v-if="selectedStock" class="selected-card">
-      <div class="flex justify-between items-center mb-4 border-b pb-3">
-        <h3 class="font-bold text-lg">{{ selectedStock.stock_name }}</h3>
-        <button @click="selectedStock = null" class="text-gray-400 hover:text-gray-600 text-sm">✕ 취소</button>
-      </div>
-      
-      <div class="flex flex-col gap-3">
-        <div class="action-row">
-          <div class="flex items-center gap-2 flex-1">
-            <label class="text-sm font-medium text-gray-600">수량</label>
-            <input 
-              type="number" 
-              v-model="quantity" 
-              min="1" 
-              class="w-20 px-2 py-1 border rounded text-right"
-            />
-            <span class="text-sm text-gray-500">주</span>
-          </div>
-          <button @click="registPortfolio" class="btn-primary">보유 등록</button>
-        </div>
+    <div v-if="isSearched && searchResults.length === 0" class="text-center py-4 text-gray-500">
+      검색 결과가 없습니다.
+    </div>
 
-        <div class="action-row mt-2 pt-2 border-t border-dashed">
-          <span class="text-sm text-gray-500 flex-1">간편하게 관찰만 하고 싶다면?</span>
-          <button @click="registWatchlist" class="btn-secondary">관심 등록</button>
+    <div v-if="selectedStock" class="bg-blue-50 p-4 rounded-md border border-blue-100">
+      <div class="flex justify-between items-start mb-4">
+        <div>
+          <span class="text-xs text-blue-600 font-bold mb-1 block">선택된 종목</span>
+          <h3 class="text-lg font-bold text-gray-900">{{ selectedStock.stock_name }}</h3>
         </div>
+        <button @click="resetSelection" class="text-gray-400 hover:text-gray-600">✕</button>
+      </div>
+
+      <div class="flex items-end gap-2">
+        <div class="flex-1">
+          <label class="block text-xs font-medium text-gray-700 mb-1">보유 수량</label>
+          <input 
+            type="number" 
+            v-model="quantity" 
+            min="1" 
+            class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500"
+          />
+        </div>
+        <button 
+          @click="addStock"
+          class="bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700 font-bold h-[42px]"
+        >
+          추가하기
+        </button>
       </div>
     </div>
+
   </div>
 </template>
 
@@ -62,153 +71,78 @@
 import { ref } from 'vue'
 import { useStockStore } from '@/stores/stock'
 
+// 부모 컴포넌트(OnboardingView)에게 "추가 완료됐어!"라고 알리기 위한 이벤트 정의
+const emit = defineEmits(['stock-added'])
+
 const store = useStockStore()
 const keyword = ref('')
 const searchResults = ref([])
+const isSearched = ref(false) // 검색을 수행했는지 여부
 const selectedStock = ref(null)
 const quantity = ref(1)
 
-// 검색 함수
-const onSearch = () => {
-  if (keyword.value.trim().length < 1) {
-    searchResults.value = []
+// [1] 검색 버튼 클릭 시 실행
+const executeSearch = () => {
+  if (!keyword.value.trim()) {
+    alert('검색어를 입력해주세요.')
     return
   }
+  
+  isSearched.value = false
+  selectedStock.value = null // 재검색 시 선택 초기화
+  
   store.searchStocks(keyword.value)
     .then((res) => {
       searchResults.value = res.data
+      isSearched.value = true
     })
-    .catch((err) => console.log(err))
+    .catch((err) => {
+      console.error(err)
+      alert('검색 중 오류가 발생했습니다. (잠시 후 다시 시도해주세요)')
+    })
 }
 
-// 종목 선택 시
+// [2] 리스트에서 종목 선택
 const selectStock = (stock) => {
   selectedStock.value = stock
-  keyword.value = ''
-  searchResults.value = []
+  searchResults.value = [] // 선택하면 리스트 숨김
+  isSearched.value = false
+}
+
+// [3] 선택 취소
+const resetSelection = () => {
+  selectedStock.value = null
   quantity.value = 1
 }
 
-// 보유 종목 등록
-const registPortfolio = () => {
+// [4] 최종 추가 (DB 저장)
+const addStock = () => {
   if (!selectedStock.value) return
-  
+
   const payload = {
     stock_id: selectedStock.value.stock_id,
     quantity: quantity.value
   }
-  
+
+  // API 호출하여 DB에 저장
   store.addPortfolio(payload)
     .then(() => {
-      alert(`[${selectedStock.value.stock_name}] 보유 종목 추가 완료!`)
+      // 성공 시 부모에게 알림 (어떤 종목을 추가했는지 전달)
+      emit('stock-added', {
+        name: selectedStock.value.stock_name,
+        quantity: quantity.value
+      })
+
+      // 입력창 초기화 (다음 종목 입력을 위해)
+      alert(`${selectedStock.value.stock_name} 추가 완료!`)
+      keyword.value = ''
       selectedStock.value = null
+      quantity.value = 1
+      isSearched.value = false
     })
     .catch((err) => {
-      // 에러 메시지 처리 (이미 등록됨 등)
-      const msg = err.response?.data?.message || '등록 중 오류가 발생했습니다.'
-      alert(msg)
-    })
-}
-
-// 관심 종목 등록
-const registWatchlist = () => {
-  if (!selectedStock.value) return
-
-  const payload = {
-    stock_id: selectedStock.value.stock_id
-  }
-
-  store.addWatchlist(payload)
-    .then(() => {
-      alert(`[${selectedStock.value.stock_name}] 관심 종목 추가 완료!`)
-      selectedStock.value = null
-    })
-    .catch((err) => {
-      const msg = err.response?.data?.message || '등록 중 오류가 발생했습니다.'
+      const msg = err.response?.data?.message || '등록 실패'
       alert(msg)
     })
 }
 </script>
-
-<style scoped>
-.search-wrapper {
-  width: 100%;
-  max-width: 480px; /* 적절한 너비 제한 */
-  margin: 0 auto;
-}
-.search-input {
-  width: 100%;
-  padding: 12px 12px 12px 40px; /* 아이콘 공간 확보 */
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  font-size: 1rem;
-  transition: all 0.2s;
-  background-color: #fff;
-}
-.search-input:focus {
-  border-color: #3b82f6;
-  outline: none;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
-}
-.dropdown-list {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  background: white;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  max-height: 240px;
-  overflow-y: auto;
-  z-index: 50;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-  margin-top: 6px;
-}
-.dropdown-item {
-  padding: 12px 16px;
-  cursor: pointer;
-  border-bottom: 1px solid #f1f5f9;
-  transition: background-color 0.15s;
-}
-.dropdown-item:hover {
-  background-color: #f8fafc;
-}
-.selected-card {
-  margin-top: 16px;
-  padding: 20px;
-  background-color: #fff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  animation: slideDown 0.3s ease-out;
-}
-.btn-primary {
-  background-color: #2563eb;
-  color: white;
-  padding: 8px 16px;
-  border-radius: 6px;
-  font-weight: 500;
-  font-size: 0.9rem;
-}
-.btn-primary:hover { background-color: #1d4ed8; }
-
-.btn-secondary {
-  background-color: #64748b;
-  color: white;
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 0.85rem;
-}
-.btn-secondary:hover { background-color: #475569; }
-
-.action-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-@keyframes slideDown {
-  from { opacity: 0; transform: translateY(-10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-</style>

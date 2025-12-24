@@ -6,4 +6,7 @@ urlpatterns = [
     path('home/', StockHomeListView.as_view(), name='stock-home-list'),
     path('<str:stock_id>/chart/', StockChartDataView.as_view(), name='stock-chart'),
     path("<str:stock_id>/news/", views.stock_news, name="stock-news"),
+    path('search/', views.stock_search, name='stock-search'),       # 검색
+    path('portfolio/', views.add_portfolio, name='add-portfolio'),  # 보유 등록
+    path('watchlist/', views.add_watchlist, name='add-watchlist'),
 ]
