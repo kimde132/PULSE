@@ -1,5 +1,6 @@
 from django.urls import path
 from .views import StockHomeListView, StockChartDataView
+from . import views
 
 urlpatterns = [
     path('home/', StockHomeListView.as_view(), name='stock-home-list'),

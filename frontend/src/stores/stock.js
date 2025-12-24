@@ -1,9 +1,12 @@
 import { defineStore } from "pinia"
 import { computed, ref } from "vue"
 import axios from "axios"
+import { useCounterStore } from "@/stores/counter"
 
 export const useStockStore = defineStore("stock", () => {
   // ---------- state (mock) ----------
+  const counterStore = useCounterStore()
+  const API_URL = 'http://127.0.0.1:8000'
   const marketRows = ref([])
 
   const summary = ref({
@@ -40,32 +43,39 @@ export const useStockStore = defineStore("stock", () => {
     }
   }
 
-  // // ✅ 종목별 미디어 목업 데이터(나중에 API로 교체)
-  // const mediaByCode = ref({
-  //   "005930": {
-  //     youtube: [
-  //       { id: "yt-005930-1", title: "삼성전자 2% 급변? 투자자들이 주목하는 이유", channel: "머니채널", meta: "12분 · 1.2만 조회" },
-  //       { id: "yt-005930-2", title: "삼성전자 단기/중기 시나리오 정리", channel: "주식연구소", meta: "19분 · 8천 조회" },
-  //       { id: "yt-005930-3", title: "실적/수급 키워드로 보는 삼성전자", channel: "마켓브리핑", meta: "14분 · 9천 조회" },
-  //     ],
-  //     news: [
-  //       { id: "n-005930-1", title: "삼성전자, 미국 수요 회복 기대감에 투자심리 개선", source: "연합뉴스", meta: "3시간 전" },
-  //       { id: "n-005930-2", title: "삼성전자, 반도체 업황 반등 시그널… 관전 포인트는", source: "한국경제", meta: "5시간 전" },
-  //       { id: "n-005930-3", title: "외국인 순매수 전환… 삼성전자 수급 변화 주목", source: "매일경제", meta: "1일 전" },
-  //     ],
-  //   },
 
-  //   "005935": {
-  //     youtube: [
-  //       { id: "yt-005935-1", title: "삼성전자우, 우선주 프리미엄과 투자 포인트", channel: "주식연구소", meta: "11분 · 3천 조회" },
-  //       { id: "yt-005935-2", title: "우선주 전략: 변동성 낮춘 포트폴리오 구성", channel: "머니채널", meta: "16분 · 2.1천 조회" },
-  //     ],
-  //     news: [
-  //       { id: "n-005935-1", title: "우선주 투자, 배당/변동성 관점에서 다시 보기", source: "이데일리", meta: "6시간 전" },
-  //       { id: "n-005935-2", title: "우선주 수급 둔화… 거래 관심 제한적", source: "서울경제", meta: "1일 전" },
-  //     ],
-  //   },
-  // })
+  // 1. 종목 검색
+  const searchStocks = function (keyword) {
+    return axios({
+      method: 'get',
+      url: `${API_URL}/api/stocks/search/`,
+      params: { q: keyword }
+    })
+  }
+
+  // 2. 보유 종목 등록
+  const addPortfolio = function (payload) {
+    return axios({
+      method: 'post',
+      url: `${API_URL}/api/stocks/portfolio/`,
+      data: payload,
+      headers: {
+        Authorization: `Token ${counterStore.token}` // 헤더에 토큰 실어서 보냄
+      }
+    })
+  }
+
+  // 3. 관심 종목 등록
+  const addWatchlist = function (payload) {
+    return axios({
+      method: 'post',
+      url: `${API_URL}/api/stocks/watchlist/`,
+      data: payload,
+      headers: {
+        Authorization: `Token ${counterStore.token}`
+      }
+    })
+  }
 
 
   // ---------- computed (getters) ----------
@@ -155,5 +165,9 @@ export const useStockStore = defineStore("stock", () => {
     youtubeVideos,
     fetchStockChart,
     fetchStockYoutube,
+
+    searchStocks,
+    addPortfolio,
+    addWatchlist
   }
 })

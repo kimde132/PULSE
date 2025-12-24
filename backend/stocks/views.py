@@ -9,11 +9,10 @@ from rest_framework import generics
 
 class StockHomeListView(APIView):
     def get(self, request):
-        # 모든 주식 가져오기 (daily_data를 미리 가져와서 N+1 문제 방지)
-        stocks = Stock.objects.prefetch_related('daily_data').all()
+        stocks = Stock.objects.order_by('-market_cap').prefetch_related('daily_data')[:50]
         
         # 시가총액 순으로 정렬 (모델 Meta에 이미 ordering이 있지만 명시적으로)
-        stocks = stocks.order_by('-market_cap')
+        # stocks = stocks.order_by('-market_cap')
         
         serializer = StockHomeSerializer(stocks, many=True)
         return Response(serializer.data)
