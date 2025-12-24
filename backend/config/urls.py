@@ -23,5 +23,5 @@ urlpatterns = [
     path('integrations/', include('integrations.urls')),
     path('api/stocks/', include('stocks.urls')), # stocks 앱 연결
     path('api/youtube/', include('integrations.youtube.urls')),
-    path("api/news/", include("apps.news.api.urls")),
+    path("api/news/", include("integrations.naver_news.api.urls")),
 ]
