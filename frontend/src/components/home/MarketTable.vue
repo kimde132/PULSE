@@ -15,7 +15,7 @@
             <th class="px-6 py-3 font-medium">가격</th>
             <th class="px-6 py-3 font-medium">%변화</th>
             <th class="px-6 py-3 font-medium">거래량</th>
-            <th class="px-6 py-3 font-medium">감정 점수</th>
+            <th class="px-6 py-3 font-medium text-center">감정 점수</th>
             <th class="px-6 py-3 font-medium">추세</th>
           </tr>
         </thead>
@@ -24,7 +24,7 @@
           <tr
             v-for="row in rows"
             :key="row.code"
-            class="cursor-pointer border-b last:border-b-0 hover:bg-slate-50/60"
+            class="cursor-pointer border-b last:border-b-0 hover:bg-slate-50/60 transition-colors"
             @click="goDetail(row.code)"
           >
             <td class="px-6 py-4 whitespace-nowrap">
@@ -39,7 +39,7 @@
             <td class="px-6 py-4 whitespace-nowrap">
               <span
                 class="font-semibold"
-                :class="row.changePct >= 0 ? 'text-emerald-600' : 'text-rose-500'"
+                :class="row.changePct >= 0 ? 'text-red-500' : 'text-blue-500'"
               >
                 {{ row.changePct >= 0 ? "+" : "" }}{{ Number(row.changePct).toFixed(2) }}%
               </span>
@@ -49,9 +49,12 @@
               {{ formatVolume(row.volume) }}
             </td>
 
-            <td class="px-6 py-4 whitespace-nowrap">
-              <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-sm font-semibold text-white">
-                {{ row.sentiment }}
+            <td class="px-6 py-4 whitespace-nowrap text-center">
+              <div 
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full text-xs font-bold text-white shadow-sm"
+                :class="getScoreColor(row.sentiment_score)"
+              >
+                {{ row.sentiment_score }}
               </div>
             </td>
 
@@ -61,7 +64,9 @@
                 :data="row.trend" 
                 :is-up="row.changePct >= 0"
               />
-              <div v-else class="h-10 w-32 rounded-md bg-slate-100"></div>
+              <div v-else class="h-10 w-24 rounded-md bg-slate-50 flex items-center justify-center text-xs text-slate-300">
+                NO DATA
+              </div>
             </td>
           </tr>
 
@@ -91,5 +96,12 @@
 
   const goDetail = (code) => {
     router.push({ name: "stockDetail", params: { code } })
+  }
+
+  // [수정됨] 원형 디자인에 맞게 배경색을 진하게(Solid) 변경
+  const getScoreColor = (score) => {
+    if (score >= 70) return 'bg-red-500'    // 긍정: 빨간 배경
+    if (score <= 30) return 'bg-blue-500'   // 부정: 파란 배경
+    return 'bg-slate-400'                   // 중립: 회색 배경
   }
 </script>

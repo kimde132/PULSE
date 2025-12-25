@@ -187,7 +187,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "동화약품",
-        "market_cap": 179599352100
+        "market_cap": 179040722700
     }
 },
 {
@@ -196,7 +196,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "KR모터스",
-        "market_cap": 41546463504
+        "market_cap": 41114587584
     }
 },
 {
@@ -205,7 +205,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "경방",
-        "market_cap": 248930651600
+        "market_cap": 257977690700
     }
 },
 {
@@ -214,7 +214,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "삼양홀딩스",
-        "market_cap": 481317842000
+        "market_cap": 482094161100
     }
 },
 {
@@ -223,7 +223,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "하이트진로",
-        "market_cap": 1332538609000
+        "market_cap": 1331135936780
     }
 },
 {
@@ -232,7 +232,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "하이트진로2우B",
-        "market_cap": 17528440380
+        "market_cap": 17505837620
     }
 },
 {
@@ -241,7 +241,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "유한양행",
-        "market_cap": 9212363942400
+        "market_cap": 9292332379400
     }
 },
 {
@@ -250,7 +250,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "유한양행우",
-        "market_cap": 121873008000
+        "market_cap": 121754914000
     }
 },
 {
@@ -259,7 +259,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "CJ대한통운",
-        "market_cap": 2171735148800
+        "market_cap": 2137516632800
     }
 },
 {
@@ -277,7 +277,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "하이트진로홀딩스우",
-        "market_cap": 6045200400
+        "market_cap": 5955746500
     }
 },
 {
@@ -286,7 +286,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "두산",
-        "market_cap": 13133200185000
+        "market_cap": 12631191300000
     }
 },
 {
@@ -295,7 +295,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "두산우",
-        "market_cap": 1980246921000
+        "market_cap": 1946276994000
     }
 },
 {
@@ -304,7 +304,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "두산2우B",
-        "market_cap": 396508872000
+        "market_cap": 378648112000
     }
 },
 {
@@ -322,7 +322,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "DL",
-        "market_cap": 807849328200
+        "market_cap": 815183887600
     }
 },
 {
@@ -331,7 +331,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "DL우",
-        "market_cap": 40972594500
+        "market_cap": 40803983000
     }
 },
 {
@@ -340,7 +340,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "유유제약",
-        "market_cap": 76986226520
+        "market_cap": 76304932480
     }
 },
 {
@@ -349,7 +349,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "유유제약1우",
-        "market_cap": 11652020200
+        "market_cap": 11402657900
     }
 },
 {
@@ -358,7 +358,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "유유제약2우B",
-        "market_cap": 3766729200
+        "market_cap": 3688594800
     }
 },
 {
@@ -367,7 +367,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "일동홀딩스",
-        "market_cap": 157872672000
+        "market_cap": 153487320000
     }
 },
 {
@@ -376,7 +376,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한국앤컴퍼니",
-        "market_cap": 2477809764000
+        "market_cap": 2487303288000
     }
 },
 {
@@ -385,7 +385,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "기아",
-        "market_cap": 47239972758000
+        "market_cap": 46927642359600
     }
 },
 {
@@ -403,7 +403,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "노루홀딩스",
-        "market_cap": 295728109750
+        "market_cap": 302373685250
     }
 },
 {
@@ -412,7 +412,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "노루홀딩스우",
-        "market_cap": 7647752600
+        "market_cap": 7915667500
     }
 },
 {
@@ -421,7 +421,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "한화손해보험",
-        "market_cap": 654905313150
+        "market_cap": 652570534850
     }
 },
 {
@@ -430,7 +430,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "삼화페인트",
-        "market_cap": 201033635910
+        "market_cap": 222524376420
     }
 },
 {
@@ -439,7 +439,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "롯데손해보험",
-        "market_cap": 555812349120
+        "market_cap": 552398649600
     }
 },
 {
@@ -448,7 +448,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "대원강업",
-        "market_cap": 234050000000
+        "market_cap": 236840000000
     }
 },
 {
@@ -466,7 +466,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "대동",
-        "market_cap": 252577737060
+        "market_cap": 254425223120
     }
 },
 {
@@ -475,7 +475,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "가온전선",
-        "market_cap": 1376387168000
+        "market_cap": 1401201840500
     }
 },
 {
@@ -484,7 +484,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "삼일제약",
-        "market_cap": 210627484810
+        "market_cap": 214315092680
     }
 },
 {
@@ -493,7 +493,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "흥국화재",
-        "market_cap": 233843227800
+        "market_cap": 231273522000
     }
 },
 {
@@ -502,7 +502,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "흥국화재우",
-        "market_cap": 5852160000
+        "market_cap": 5905920000
     }
 },
 {
@@ -511,7 +511,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "CS홀딩스",
-        "market_cap": 92704904600
+        "market_cap": 91781319000
     }
 },
 {
@@ -520,7 +520,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "동아쏘시오홀딩스",
-        "market_cap": 741231615600
+        "market_cap": 750382623200
     }
 },
 {
@@ -529,7 +529,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "천일고속",
-        "market_cap": 525952960000
+        "market_cap": 514519200000
     }
 },
 {
@@ -538,7 +538,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "SK하이닉스",
-        "market_cap": 428065390620000
+        "market_cap": 425153381160000
     }
 },
 {
@@ -547,7 +547,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "영풍",
-        "market_cap": 966887570000
+        "market_cap": 1066251510000
     }
 },
 {
@@ -556,7 +556,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "LS네트웍스",
-        "market_cap": 258867907560
+        "market_cap": 259655937720
     }
 },
 {
@@ -565,7 +565,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "유수홀딩스",
-        "market_cap": 157813380720
+        "market_cap": 156771708240
     }
 },
 {
@@ -583,7 +583,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "현대건설우",
-        "market_cap": 59484685200
+        "market_cap": 59273746600
     }
 },
 {
@@ -592,7 +592,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "이화산업",
-        "market_cap": 42028000000
+        "market_cap": 42924000000
     }
 },
 {
@@ -601,7 +601,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "삼성화재",
-        "market_cap": 22959566345000
+        "market_cap": 22913555190000
     }
 },
 {
@@ -610,7 +610,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "삼성화재우",
-        "market_cap": 1153017720000
+        "market_cap": 1159216740000
     }
 },
 {
@@ -619,7 +619,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "화천기공",
-        "market_cap": 81400000000
+        "market_cap": 78980000000
     }
 },
 {
@@ -628,7 +628,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "강남제비스코",
-        "market_cap": 164840000000
+        "market_cap": 166010000000
     }
 },
 {
@@ -637,7 +637,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한화",
-        "market_cap": 6251558499000
+        "market_cap": 6319021360500
     }
 },
 {
@@ -646,7 +646,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한화3우B",
-        "market_cap": 719904761100
+        "market_cap": 726696315450
     }
 },
 {
@@ -655,7 +655,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "보해양조",
-        "market_cap": 58010454180
+        "market_cap": 58430454180
     }
 },
 {
@@ -664,7 +664,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "유니온",
-        "market_cap": 66427438845
+        "market_cap": 66817729320
     }
 },
 {
@@ -673,7 +673,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "전방",
-        "market_cap": 60984000000
+        "market_cap": 61488000000
     }
 },
 {
@@ -682,7 +682,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "한국주철관",
-        "market_cap": 167127665000
+        "market_cap": 166899660000
     }
 },
 {
@@ -691,7 +691,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "DB하이텍",
-        "market_cap": 2980064278000
+        "market_cap": 3019218407200
     }
 },
 {
@@ -700,7 +700,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "페이퍼코리아",
-        "market_cap": 108925787556
+        "market_cap": 108035870991
     }
 },
 {
@@ -709,7 +709,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "CJ",
-        "market_cap": 4960089660000
+        "market_cap": 5015525956200
     }
 },
 {
@@ -718,7 +718,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "CJ우",
-        "market_cap": 197543490200
+        "market_cap": 196187356400
     }
 },
 {
@@ -727,7 +727,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "CJ4우(전환)",
-        "market_cap": 640316568000
+        "market_cap": 643697777600
     }
 },
 {
@@ -736,7 +736,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "JW중외제약",
-        "market_cap": 625227220500
+        "market_cap": 639198778500
     }
 },
 {
@@ -745,7 +745,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "JW중외제약우",
-        "market_cap": 10173042250
+        "market_cap": 10138847150
     }
 },
 {
@@ -754,7 +754,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "JW중외제약2우B",
-        "market_cap": 12829350300
+        "market_cap": 12766358400
     }
 },
 {
@@ -763,7 +763,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "대한방직",
-        "market_cap": 34503000000
+        "market_cap": 34185000000
     }
 },
 {
@@ -772,7 +772,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "만호제강",
-        "market_cap": 176167500000
+        "market_cap": 177205000000
     }
 },
 {
@@ -781,7 +781,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "LX인터내셔널",
-        "market_cap": 1255824000000
+        "market_cap": 1271328000000
     }
 },
 {
@@ -790,7 +790,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "대한제분",
-        "market_cap": 256880000000
+        "market_cap": 258063000000
     }
 },
 {
@@ -808,7 +808,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "유진투자증권",
-        "market_cap": 344360115990
+        "market_cap": 349203436890
     }
 },
 {
@@ -817,7 +817,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "금호전기",
-        "market_cap": 34224022332
+        "market_cap": 35824426254
     }
 },
 {
@@ -826,7 +826,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "동국홀딩스",
-        "market_cap": 242001675630
+        "market_cap": 241683670800
     }
 },
 {
@@ -835,7 +835,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "GS글로벌",
-        "market_cap": 193129007760
+        "market_cap": 193541676580
     }
 },
 {
@@ -844,7 +844,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "남광토건",
-        "market_cap": 79840484640
+        "market_cap": 79938810360
     }
 },
 {
@@ -853,7 +853,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "부국증권",
-        "market_cap": 611823274000
+        "market_cap": 618045205600
     }
 },
 {
@@ -871,7 +871,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "상상인증권",
-        "market_cap": 70960813600
+        "market_cap": 71502499200
     }
 },
 {
@@ -880,7 +880,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "PKC",
-        "market_cap": 260526760600
+        "market_cap": 261425128740
     }
 },
 {
@@ -889,7 +889,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "삼성제약",
-        "market_cap": 143785494633
+        "market_cap": 144727115423
     }
 },
 {
@@ -898,7 +898,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "SG글로벌",
-        "market_cap": 82239417547
+        "market_cap": 84172875696
     }
 },
 {
@@ -907,7 +907,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "KG케미칼",
-        "market_cap": 381211280100
+        "market_cap": 384572931600
     }
 },
 {
@@ -916,7 +916,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "태원물산",
-        "market_cap": 27968000000
+        "market_cap": 27512000000
     }
 },
 {
@@ -925,7 +925,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "세아베스틸지주",
-        "market_cap": 1685519593000
+        "market_cap": 1595864295500
     }
 },
 {
@@ -934,7 +934,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "대한전선",
-        "market_cap": 4204386615000
+        "market_cap": 4232353710000
     }
 },
 {
@@ -943,7 +943,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "현대해상",
-        "market_cap": 2811630000000
+        "market_cap": 2735640000000
     }
 },
 {
@@ -952,7 +952,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "BYC",
-        "market_cap": 266085990000
+        "market_cap": 268272142500
     }
 },
 {
@@ -961,7 +961,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "BYC우",
-        "market_cap": 53200095000
+        "market_cap": 54169327500
     }
 },
 {
@@ -979,7 +979,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "현대차증권",
-        "market_cap": 498374334640
+        "market_cap": 500229325960
     }
 },
 {
@@ -988,7 +988,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "SK증권",
-        "market_cap": 305765840637
+        "market_cap": 309073971834
     }
 },
 {
@@ -997,7 +997,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "SK증권우",
-        "market_cap": 9194407900
+        "market_cap": 8940094490
     }
 },
 {
@@ -1006,7 +1006,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "동양",
-        "market_cap": 200494612920
+        "market_cap": 198346456353
     }
 },
 {
@@ -1015,7 +1015,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "동양우",
-        "market_cap": 3440761670
+        "market_cap": 3459293600
     }
 },
 {
@@ -1024,7 +1024,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "동양2우B",
-        "market_cap": 2715407200
+        "market_cap": 2696893060
     }
 },
 {
@@ -1033,7 +1033,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "DI동일",
-        "market_cap": 405436704000
+        "market_cap": 404450240000
     }
 },
 {
@@ -1042,7 +1042,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "조비",
-        "market_cap": 59243446990
+        "market_cap": 58983835040
     }
 },
 {
@@ -1051,7 +1051,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "제일연마",
-        "market_cap": 97020000000
+        "market_cap": 96138000000
     }
 },
 {
@@ -1069,7 +1069,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "케이비아이동국실업",
-        "market_cap": 54644878221
+        "market_cap": 54756171252
     }
 },
 {
@@ -1078,7 +1078,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "종근당홀딩스",
-        "market_cap": 244982202900
+        "market_cap": 247487133400
     }
 },
 {
@@ -1087,7 +1087,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "대상",
-        "market_cap": 741467735000
+        "market_cap": 748397340000
     }
 },
 {
@@ -1096,7 +1096,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "대상우",
-        "market_cap": 23403408840
+        "market_cap": 23280088770
     }
 },
 {
@@ -1105,7 +1105,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "신영증권",
-        "market_cap": 2350920000000
+        "market_cap": 2341056000000
     }
 },
 {
@@ -1114,7 +1114,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "SK네트웍스",
-        "market_cap": 1005708064590
+        "market_cap": 1006814454100
     }
 },
 {
@@ -1123,7 +1123,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "한양증권",
-        "market_cap": 246042562220
+        "market_cap": 243751426100
     }
 },
 {
@@ -1132,7 +1132,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "한양증권우",
-        "market_cap": 9975000000
+        "market_cap": 9990750000
     }
 },
 {
@@ -1141,7 +1141,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "SHD",
-        "market_cap": 22098630820
+        "market_cap": 22135077160
     }
 },
 {
@@ -1150,7 +1150,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "알루코",
-        "market_cap": 202859126540
+        "market_cap": 203827427860
     }
 },
 {
@@ -1159,7 +1159,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "대한제당",
-        "market_cap": 268192774200
+        "market_cap": 267295808400
     }
 },
 {
@@ -1168,7 +1168,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "대한제당우",
-        "market_cap": 17795176200
+        "market_cap": 17308969200
     }
 },
 {
@@ -1177,7 +1177,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "오리온홀딩스",
-        "market_cap": 1303024777600
+        "market_cap": 1299892506500
     }
 },
 {
@@ -1186,7 +1186,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼화콘덴서",
-        "market_cap": 315488250000
+        "market_cap": 319646250000
     }
 },
 {
@@ -1195,7 +1195,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "KISCO홀딩스",
-        "market_cap": 372129975000
+        "market_cap": 370712337000
     }
 },
 {
@@ -1204,7 +1204,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "코오롱",
-        "market_cap": 635109227800
+        "market_cap": 651523581600
     }
 },
 {
@@ -1222,7 +1222,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "아세아",
-        "market_cap": 676718919000
+        "market_cap": 660137751000
     }
 },
 {
@@ -1231,7 +1231,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "비비안",
-        "market_cap": 29061077511
+        "market_cap": 28970685357
     }
 },
 {
@@ -1240,7 +1240,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "경농",
-        "market_cap": 183902656500
+        "market_cap": 184293108000
     }
 },
 {
@@ -1249,7 +1249,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "고려산업",
-        "market_cap": 62847351000
+        "market_cap": 63096745250
     }
 },
 {
@@ -1258,7 +1258,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "도화엔지니어링",
-        "market_cap": 217494000000
+        "market_cap": 216819600000
     }
 },
 {
@@ -1267,7 +1267,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "삼양통상",
-        "market_cap": 168600000000
+        "market_cap": 169200000000
     }
 },
 {
@@ -1276,7 +1276,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "한국수출포장",
-        "market_cap": 128600000000
+        "market_cap": 128200000000
     }
 },
 {
@@ -1294,7 +1294,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "한일철강",
-        "market_cap": 140962588800
+        "market_cap": 139627715800
     }
 },
 {
@@ -1303,7 +1303,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "고려제강",
-        "market_cap": 564300000000
+        "market_cap": 553500000000
     }
 },
 {
@@ -1312,7 +1312,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "아세아제지",
-        "market_cap": 339243433800
+        "market_cap": 336004833000
     }
 },
 {
@@ -1321,7 +1321,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "한진",
-        "market_cap": 311555954500
+        "market_cap": 309270703000
     }
 },
 {
@@ -1330,7 +1330,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "넥센타이어",
-        "market_cap": 761809440600
+        "market_cap": 754972689210
     }
 },
 {
@@ -1339,7 +1339,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "넥센타이어1우B",
-        "market_cap": 24440000000
+        "market_cap": 24375000000
     }
 },
 {
@@ -1357,7 +1357,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "KCC",
-        "market_cap": 3710101642500
+        "market_cap": 3701215171500
     }
 },
 {
@@ -1366,7 +1366,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "한독",
-        "market_cap": 156904276200
+        "market_cap": 158142994170
     }
 },
 {
@@ -1384,7 +1384,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "세기상사",
-        "market_cap": 32655615560
+        "market_cap": 33610807240
     }
 },
 {
@@ -1402,7 +1402,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "HS화성",
-        "market_cap": 133777000000
+        "market_cap": 136213000000
     }
 },
 {
@@ -1411,7 +1411,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "조흥",
-        "market_cap": 92700000000
+        "market_cap": 92580000000
     }
 },
 {
@@ -1420,7 +1420,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "제일파마홀딩스",
-        "market_cap": 128106307100
+        "market_cap": 129863376150
     }
 },
 {
@@ -1429,7 +1429,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "오리엔트바이오",
-        "market_cap": 69371057925
+        "market_cap": 69726806940
     }
 },
 {
@@ -1438,7 +1438,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "동일제강",
-        "market_cap": 33779799040
+        "market_cap": 33211388960
     }
 },
 {
@@ -1456,7 +1456,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "TCC스틸",
-        "market_cap": 391370496210
+        "market_cap": 396875372580
     }
 },
 {
@@ -1465,7 +1465,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "국제약품",
-        "market_cap": 90881478440
+        "market_cap": 91727871720
     }
 },
 {
@@ -1474,7 +1474,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "보락",
-        "market_cap": 62595500000
+        "market_cap": 62475700000
     }
 },
 {
@@ -1483,7 +1483,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "진흥기업",
-        "market_cap": 108812865260
+        "market_cap": 110122110965
     }
 },
 {
@@ -1492,7 +1492,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "진흥기업우B",
-        "market_cap": 3094556980
+        "market_cap": 3205995320
     }
 },
 {
@@ -1501,7 +1501,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "진흥기업2우B",
-        "market_cap": 2340775520
+        "market_cap": 2349619760
     }
 },
 {
@@ -1510,7 +1510,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "아모레퍼시픽홀딩스",
-        "market_cap": 2193045768000
+        "market_cap": 2169208314000
     }
 },
 {
@@ -1519,7 +1519,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "아모레퍼시픽홀딩스우",
-        "market_cap": 77647428500
+        "market_cap": 77131926900
     }
 },
 {
@@ -1537,7 +1537,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "삼영무역",
-        "market_cap": 298610549160
+        "market_cap": 300641913440
     }
 },
 {
@@ -1546,7 +1546,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "SUN&L",
-        "market_cap": 32906851290
+        "market_cap": 32654691510
     }
 },
 {
@@ -1555,7 +1555,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "미원상사",
-        "market_cap": 733400000000
+        "market_cap": 732925000000
     }
 },
 {
@@ -1564,7 +1564,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "신풍",
-        "market_cap": 39748041900
+        "market_cap": 40587050700
     }
 },
 {
@@ -1573,7 +1573,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "대유에이텍",
-        "market_cap": 52901388345
+        "market_cap": 52573970380
     }
 },
 {
@@ -1582,7 +1582,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "TYM",
-        "market_cap": 257922000000
+        "market_cap": 262890000000
     }
 },
 {
@@ -1591,7 +1591,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "유성기업",
-        "market_cap": 59290037500
+        "market_cap": 58900825000
     }
 },
 {
@@ -1600,7 +1600,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한국쉘석유",
-        "market_cap": 613600000000
+        "market_cap": 607750000000
     }
 },
 {
@@ -1609,7 +1609,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "금호건설",
-        "market_cap": 155386392000
+        "market_cap": 159086068000
     }
 },
 {
@@ -1618,7 +1618,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "금호건설우",
-        "market_cap": 6955930800
+        "market_cap": 7189743600
     }
 },
 {
@@ -1627,7 +1627,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "부광약품",
-        "market_cap": 374925749800
+        "market_cap": 377885689930
     }
 },
 {
@@ -1636,7 +1636,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "혜인",
-        "market_cap": 67504686570
+        "market_cap": 68648833800
     }
 },
 {
@@ -1645,7 +1645,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "세아제강지주",
-        "market_cap": 537587078600
+        "market_cap": 533031255900
     }
 },
 {
@@ -1654,7 +1654,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "에이프로젠바이오로직스",
-        "market_cap": 109917946130
+        "market_cap": 110909985355
     }
 },
 {
@@ -1663,7 +1663,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "코오롱글로벌",
-        "market_cap": 234408901980
+        "market_cap": 236951297880
     }
 },
 {
@@ -1672,7 +1672,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "코오롱글로벌우",
-        "market_cap": 11518460350
+        "market_cap": 11592534050
     }
 },
 {
@@ -1681,7 +1681,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "SB성보",
-        "market_cap": 57957900000
+        "market_cap": 58058000000
     }
 },
 {
@@ -1690,7 +1690,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "대웅",
-        "market_cap": 1340172639000
+        "market_cap": 1380872025000
     }
 },
 {
@@ -1699,7 +1699,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "대신밸류리츠",
-        "market_cap": 267515500000
+        "market_cap": 267216600000
     }
 },
 {
@@ -1708,7 +1708,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "일성아이에스",
-        "market_cap": 298585000000
+        "market_cap": 297255000000
     }
 },
 {
@@ -1717,7 +1717,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "디아이",
-        "market_cap": 595715000000
+        "market_cap": 614110000000
     }
 },
 {
@@ -1726,7 +1726,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "일신방직",
-        "market_cap": 291362400000
+        "market_cap": 298480000000
     }
 },
 {
@@ -1735,7 +1735,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "대원제약",
-        "market_cap": 272943685110
+        "market_cap": 274065064260
     }
 },
 {
@@ -1744,7 +1744,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "삼양식품",
-        "market_cap": 9536796990000
+        "market_cap": 9559396035000
     }
 },
 {
@@ -1753,7 +1753,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "태광산업",
-        "market_cap": 868452000000
+        "market_cap": 865111800000
     }
 },
 {
@@ -1762,7 +1762,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "흥아해운",
-        "market_cap": 379150065723
+        "market_cap": 380833040016
     }
 },
 {
@@ -1771,7 +1771,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "한일홀딩스",
-        "market_cap": 552216952440
+        "market_cap": 550058650560
     }
 },
 {
@@ -1780,7 +1780,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한국화장품제조",
-        "market_cap": 223880800000
+        "market_cap": 225240400000
     }
 },
 {
@@ -1789,7 +1789,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "유화증권",
-        "market_cap": 165004027650
+        "market_cap": 165287539725
     }
 },
 {
@@ -1807,7 +1807,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "유안타증권",
-        "market_cap": 763456903200
+        "market_cap": 760462954560
     }
 },
 {
@@ -1816,7 +1816,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "유안타증권우",
-        "market_cap": 49324649840
+        "market_cap": 49389210900
     }
 },
 {
@@ -1825,7 +1825,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "한진중공업홀딩스",
-        "market_cap": 141447799480
+        "market_cap": 142924290080
     }
 },
 {
@@ -1834,7 +1834,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "대한항공",
-        "market_cap": 8469075203000
+        "market_cap": 8340197971650
     }
 },
 {
@@ -1843,7 +1843,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "대한항공우",
-        "market_cap": 28436326400
+        "market_cap": 27047833900
     }
 },
 {
@@ -1852,7 +1852,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "영진약품",
-        "market_cap": 386818126065
+        "market_cap": 367614389310
     }
 },
 {
@@ -1861,7 +1861,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "한화투자증권",
-        "market_cap": 1031974797750
+        "market_cap": 1043774925375
     }
 },
 {
@@ -1870,7 +1870,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "한화투자증권우",
-        "market_cap": 39120000000
+        "market_cap": 38784000000
     }
 },
 {
@@ -1879,7 +1879,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "대신증권",
-        "market_cap": 1408961850000
+        "market_cap": 1398807170000
     }
 },
 {
@@ -1888,7 +1888,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "대신증권우",
-        "market_cap": 551200000000
+        "market_cap": 548600000000
     }
 },
 {
@@ -1897,7 +1897,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "대신증권2우B",
-        "market_cap": 205000000000
+        "market_cap": 204000000000
     }
 },
 {
@@ -1906,7 +1906,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "LG",
-        "market_cap": 12769547238000
+        "market_cap": 12692436445500
     }
 },
 {
@@ -1915,7 +1915,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "LG우",
-        "market_cap": 202954812600
+        "market_cap": 202352572800
     }
 },
 {
@@ -1933,7 +1933,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "SNT다이내믹스",
-        "market_cap": 1569527298400
+        "market_cap": 1606105265100
     }
 },
 {
@@ -1942,7 +1942,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "HLB글로벌",
-        "market_cap": 107406630600
+        "market_cap": 108926535750
     }
 },
 {
@@ -1951,7 +1951,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "방림",
-        "market_cap": 233574537980
+        "market_cap": 237594753780
     }
 },
 {
@@ -1960,7 +1960,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "KG모빌리티",
-        "market_cap": 726525934080
+        "market_cap": 742715927040
     }
 },
 {
@@ -1969,7 +1969,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "미창석유",
-        "market_cap": 213805688800
+        "market_cap": 214327590400
     }
 },
 {
@@ -1978,7 +1978,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "포스코퓨처엠",
-        "market_cap": 17611351560000
+        "market_cap": 17477932230000
     }
 },
 {
@@ -1987,7 +1987,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "한성기업",
-        "market_cap": 35270045200
+        "market_cap": 35332140350
     }
 },
 {
@@ -1996,7 +1996,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "코리안리",
-        "market_cap": 2267716800840
+        "market_cap": 2250182908050
     }
 },
 {
@@ -2005,7 +2005,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "삼영",
-        "market_cap": 214200000000
+        "market_cap": 217260000000
     }
 },
 {
@@ -2014,7 +2014,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "진양산업",
-        "market_cap": 87620000000
+        "market_cap": 87750000000
     }
 },
 {
@@ -2023,7 +2023,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "대한화섬",
-        "market_cap": 158961600000
+        "market_cap": 157500800000
     }
 },
 {
@@ -2032,7 +2032,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "보령",
-        "market_cap": 784952944050
+        "market_cap": 796963153030
     }
 },
 {
@@ -2041,7 +2041,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "남양유업",
-        "market_cap": 309600000000
+        "market_cap": 307800000000
     }
 },
 {
@@ -2050,7 +2050,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "남양유업우",
-        "market_cap": 69100000000
+        "market_cap": 68700000000
     }
 },
 {
@@ -2059,7 +2059,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "사조대림",
-        "market_cap": 345042182550
+        "market_cap": 345500405900
     }
 },
 {
@@ -2068,7 +2068,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "롯데정밀화학",
-        "market_cap": 1200990000000
+        "market_cap": 1219050000000
     }
 },
 {
@@ -2077,7 +2077,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "현대제철",
-        "market_cap": 4223559095250
+        "market_cap": 4103457888750
     }
 },
 {
@@ -2095,7 +2095,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "신흥",
-        "market_cap": 132620000000
+        "market_cap": 132525000000
     }
 },
 {
@@ -2104,7 +2104,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "한국석유",
-        "market_cap": 178860150800
+        "market_cap": 177717680000
     }
 },
 {
@@ -2113,7 +2113,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "태양금속",
-        "market_cap": 87162500000
+        "market_cap": 86245000000
     }
 },
 {
@@ -2122,7 +2122,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "태양금속우",
-        "market_cap": 11352000000
+        "market_cap": 11401500000
     }
 },
 {
@@ -2131,7 +2131,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "동방",
-        "market_cap": 122328003300
+        "market_cap": 127125179900
     }
 },
 {
@@ -2149,7 +2149,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "신세계",
-        "market_cap": 2449875974000
+        "market_cap": 2420940431000
     }
 },
 {
@@ -2158,7 +2158,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "NPC",
-        "market_cap": 141555600000
+        "market_cap": 141739200000
     }
 },
 {
@@ -2167,7 +2167,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "NPC우",
-        "market_cap": 13358400000
+        "market_cap": 13543200000
     }
 },
 {
@@ -2176,7 +2176,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "남성",
-        "market_cap": 33315187200
+        "market_cap": 33460035840
     }
 },
 {
@@ -2185,7 +2185,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "현대약품",
-        "market_cap": 240640000000
+        "market_cap": 216320000000
     }
 },
 {
@@ -2194,7 +2194,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "세방",
-        "market_cap": 292086413840
+        "market_cap": 289601385450
     }
 },
 {
@@ -2203,7 +2203,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "세방우",
-        "market_cap": 35638155000
+        "market_cap": 36080865000
     }
 },
 {
@@ -2212,7 +2212,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "농심",
-        "market_cap": 2703734369000
+        "market_cap": 2636825307000
     }
 },
 {
@@ -2221,7 +2221,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "삼익THK",
-        "market_cap": 206172000000
+        "market_cap": 209160000000
     }
 },
 {
@@ -2230,7 +2230,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "서울식품",
-        "market_cap": 58916445536
+        "market_cap": 58526270400
     }
 },
 {
@@ -2239,7 +2239,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "서울식품우",
-        "market_cap": 2969707500
+        "market_cap": 2691645000
     }
 },
 {
@@ -2248,7 +2248,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "송원산업",
-        "market_cap": 218160000000
+        "market_cap": 218400000000
     }
 },
 {
@@ -2257,7 +2257,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "삼일씨엔에스",
-        "market_cap": 61495304010
+        "market_cap": 58694275670
     }
 },
 {
@@ -2266,7 +2266,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "삼화왕관",
-        "market_cap": 64954526850
+        "market_cap": 64631370000
     }
 },
 {
@@ -2275,7 +2275,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "세방전지",
-        "market_cap": 929600000000
+        "market_cap": 917000000000
     }
 },
 {
@@ -2284,7 +2284,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "깨끗한나라",
-        "market_cap": 71390408481
+        "market_cap": 71539371253
     }
 },
 {
@@ -2293,7 +2293,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "깨끗한나라우",
-        "market_cap": 4243794400
+        "market_cap": 4254779200
     }
 },
 {
@@ -2311,7 +2311,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "삼천리",
-        "market_cap": 535263300000
+        "market_cap": 538101817500
     }
 },
 {
@@ -2320,7 +2320,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "조광피혁",
-        "market_cap": 452806297800
+        "market_cap": 456130866800
     }
 },
 {
@@ -2329,7 +2329,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "한솔테크닉스",
-        "market_cap": 189448280200
+        "market_cap": 191695971660
     }
 },
 {
@@ -2338,7 +2338,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "팜젠사이언스",
-        "market_cap": 79601244030
+        "market_cap": 80636248385
     }
 },
 {
@@ -2347,7 +2347,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "써니전자",
-        "market_cap": 55462618156
+        "market_cap": 55391603280
     }
 },
 {
@@ -2356,7 +2356,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "효성",
-        "market_cap": 1987086310900
+        "market_cap": 2005500758600
     }
 },
 {
@@ -2365,7 +2365,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "덕성",
-        "market_cap": 77616000000
+        "market_cap": 77694400000
     }
 },
 {
@@ -2374,7 +2374,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "덕성우",
-        "market_cap": 10342560000
+        "market_cap": 10328640000
     }
 },
 {
@@ -2383,7 +2383,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "DRB동일",
-        "market_cap": 96162250000
+        "market_cap": 96461200000
     }
 },
 {
@@ -2392,7 +2392,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "티웨이홀딩스",
-        "market_cap": 55450112060
+        "market_cap": 56921237482
     }
 },
 {
@@ -2401,7 +2401,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "동일산업",
-        "market_cap": 95795992500
+        "market_cap": 95432210250
     }
 },
 {
@@ -2410,7 +2410,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "조광페인트",
-        "market_cap": 64640000000
+        "market_cap": 64896000000
     }
 },
 {
@@ -2419,7 +2419,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "씨아이테크",
-        "market_cap": 56354261760
+        "market_cap": 55675923424
     }
 },
 {
@@ -2428,7 +2428,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "한신공영",
-        "market_cap": 121492371000
+        "market_cap": 126004944780
     }
 },
 {
@@ -2437,7 +2437,7 @@
     "fields": {
         "industry": 25,
         "stock_name": "신라교역",
-        "market_cap": 149760000000
+        "market_cap": 150080000000
     }
 },
 {
@@ -2455,7 +2455,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "성신양회우",
-        "market_cap": 8680611000
+        "market_cap": 8511412650
     }
 },
 {
@@ -2464,7 +2464,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "롯데지주",
-        "market_cap": 2937458636000
+        "market_cap": 2905985864900
     }
 },
 {
@@ -2473,7 +2473,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "롯데지주우",
-        "market_cap": 22798564900
+        "market_cap": 22999965650
     }
 },
 {
@@ -2482,7 +2482,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "휴스틸",
-        "market_cap": 228966405625
+        "market_cap": 227842644125
     }
 },
 {
@@ -2500,7 +2500,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "코스모신소재",
-        "market_cap": 1534507683200
+        "market_cap": 1528005532000
     }
 },
 {
@@ -2509,7 +2509,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "SGC에너지",
-        "market_cap": 335737458900
+        "market_cap": 340780725450
     }
 },
 {
@@ -2527,7 +2527,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "빙그레",
-        "market_cap": 735789131000
+        "market_cap": 732922420100
     }
 },
 {
@@ -2536,7 +2536,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "녹십자홀딩스",
-        "market_cap": 776906029200
+        "market_cap": 779257439700
     }
 },
 {
@@ -2545,7 +2545,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "녹십자홀딩스2우",
-        "market_cap": 21234349000
+        "market_cap": 21657344000
     }
 },
 {
@@ -2554,7 +2554,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "롯데칠성",
-        "market_cap": 1331519854000
+        "market_cap": 1255433005200
     }
 },
 {
@@ -2563,7 +2563,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "롯데칠성우",
-        "market_cap": 61094428000
+        "market_cap": 58690967000
     }
 },
 {
@@ -2572,7 +2572,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "온타이드",
-        "market_cap": 31863071540
+        "market_cap": 32136574300
     }
 },
 {
@@ -2581,7 +2581,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "모나미",
-        "market_cap": 37133208255
+        "market_cap": 37114310948
     }
 },
 {
@@ -2590,7 +2590,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "현대차",
-        "market_cap": 59174994374000
+        "market_cap": 58765478842000
     }
 },
 {
@@ -2617,7 +2617,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "현대차3우B",
-        "market_cap": 471309030000
+        "market_cap": 468981578000
     }
 },
 {
@@ -2626,7 +2626,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "코스모화학",
-        "market_cap": 591870793480
+        "market_cap": 592638958040
     }
 },
 {
@@ -2635,7 +2635,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "한국공항",
-        "market_cap": 205179804000
+        "market_cap": 204863168500
     }
 },
 {
@@ -2644,7 +2644,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "현대지에프홀딩스",
-        "market_cap": 1325186558500
+        "market_cap": 1339217945590
     }
 },
 {
@@ -2653,7 +2653,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "POSCO홀딩스",
-        "market_cap": 25412946928000
+        "market_cap": 24603617408000
     }
 },
 {
@@ -2671,7 +2671,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "SPC삼립",
-        "market_cap": 459063278800
+        "market_cap": 457337477000
     }
 },
 {
@@ -2680,7 +2680,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼영전자",
-        "market_cap": 214800000000
+        "market_cap": 215000000000
     }
 },
 {
@@ -2707,7 +2707,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "넥센우",
-        "market_cap": 15932655000
+        "market_cap": 15878646000
     }
 },
 {
@@ -2716,7 +2716,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "크라운해태홀딩스",
-        "market_cap": 104376849410
+        "market_cap": 104673796350
     }
 },
 {
@@ -2734,7 +2734,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "대림바스",
-        "market_cap": 80110113200
+        "market_cap": 81193808800
     }
 },
 {
@@ -2743,7 +2743,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "신영와코루",
-        "market_cap": 145170000000
+        "market_cap": 147600000000
     }
 },
 {
@@ -2752,7 +2752,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "풍산홀딩스",
-        "market_cap": 545694502200
+        "market_cap": 543531908400
     }
 },
 {
@@ -2761,7 +2761,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "원림",
-        "market_cap": 34239753000
+        "market_cap": 34722326700
     }
 },
 {
@@ -2770,7 +2770,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "DB손해보험",
-        "market_cap": 9182760000000
+        "market_cap": 9119040000000
     }
 },
 {
@@ -2779,7 +2779,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "에스엘",
-        "market_cap": 1992641508000
+        "market_cap": 1974062100000
     }
 },
 {
@@ -2788,7 +2788,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "휴니드",
-        "market_cap": 108693315500
+        "market_cap": 109681436550
     }
 },
 {
@@ -2797,7 +2797,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "대한해운",
-        "market_cap": 577072243920
+        "market_cap": 578040485940
     }
 },
 {
@@ -2806,7 +2806,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼성전자",
-        "market_cap": 657671773134200
+        "market_cap": 660039628303000
     }
 },
 {
@@ -2824,7 +2824,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "NH투자증권",
-        "market_cap": 7590135059700
+        "market_cap": 7607952278150
     }
 },
 {
@@ -2833,7 +2833,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "NH투자증권우",
-        "market_cap": 371380650240
+        "market_cap": 367983876000
     }
 },
 {
@@ -2842,7 +2842,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "이수화학",
-        "market_cap": 223237494810
+        "market_cap": 228233386920
     }
 },
 {
@@ -2851,7 +2851,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "동부건설",
-        "market_cap": 133090645400
+        "market_cap": 132631712140
     }
 },
 {
@@ -2860,7 +2860,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "동부건설우",
-        "market_cap": 5733592800
+        "market_cap": 5801312400
     }
 },
 {
@@ -2869,7 +2869,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "동원산업",
-        "market_cap": 1913815193100
+        "market_cap": 1898363398000
     }
 },
 {
@@ -2878,7 +2878,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "화승인더",
-        "market_cap": 213258600000
+        "market_cap": 212705400000
     }
 },
 {
@@ -2887,7 +2887,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "사조오양",
-        "market_cap": 87631472700
+        "market_cap": 89044883550
     }
 },
 {
@@ -2896,7 +2896,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "삼아알미늄",
-        "market_cap": 363384325200
+        "market_cap": 361177537800
     }
 },
 {
@@ -2905,7 +2905,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "SK디스커버리",
-        "market_cap": 1056836448000
+        "market_cap": 1062340804500
     }
 },
 {
@@ -2914,7 +2914,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "SK디스커버리우",
-        "market_cap": 51645104250
+        "market_cap": 51579481500
     }
 },
 {
@@ -2923,7 +2923,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한국전자홀딩스",
-        "market_cap": 30749660352
+        "market_cap": 30702857216
     }
 },
 {
@@ -2932,7 +2932,7 @@
     "fields": {
         "industry": 23,
         "stock_name": "제주은행",
-        "market_cap": 439219232340
+        "market_cap": 435817362210
     }
 },
 {
@@ -2941,7 +2941,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "LS",
-        "market_cap": 6133950000000
+        "market_cap": 5896200000000
     }
 },
 {
@@ -2950,7 +2950,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "녹십자",
-        "market_cap": 1832449158400
+        "market_cap": 1866340118600
     }
 },
 {
@@ -2959,7 +2959,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "대원전선",
-        "market_cap": 288259269540
+        "market_cap": 290956883025
     }
 },
 {
@@ -2977,7 +2977,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "GS건설",
-        "market_cap": 1692801872200
+        "market_cap": 1703071651000
     }
 },
 {
@@ -2986,7 +2986,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "대구백화점",
-        "market_cap": 62873559910
+        "market_cap": 63522856570
     }
 },
 {
@@ -3004,7 +3004,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼성SDI",
-        "market_cap": 22563948400000
+        "market_cap": 22523655635000
     }
 },
 {
@@ -3013,7 +3013,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼성SDI우",
-        "market_cap": 276660216000
+        "market_cap": 279734218400
     }
 },
 {
@@ -3022,7 +3022,7 @@
     "fields": {
         "industry": 20,
         "stock_name": "인스코비",
-        "market_cap": 106751427216
+        "market_cap": 105744338280
     }
 },
 {
@@ -3031,7 +3031,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "대림통상",
-        "market_cap": 33495000000
+        "market_cap": 33875625000
     }
 },
 {
@@ -3040,7 +3040,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "대한유화",
-        "market_cap": 961350000000
+        "market_cap": 966550000000
     }
 },
 {
@@ -3049,7 +3049,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "삼성공조",
-        "market_cap": 115312395660
+        "market_cap": 116856395320
     }
 },
 {
@@ -3058,7 +3058,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "블루산업개발",
-        "market_cap": 47859493920
+        "market_cap": 47973445096
     }
 },
 {
@@ -3067,7 +3067,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "미래에셋증권",
-        "market_cap": 13128034742100
+        "market_cap": 13553349042600
     }
 },
 {
@@ -3076,7 +3076,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "미래에셋증권우",
-        "market_cap": 187770505000
+        "market_cap": 214795945000
     }
 },
 {
@@ -3085,7 +3085,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "미래에셋증권2우B",
-        "market_cap": 1545833631420
+        "market_cap": 1612806087600
     }
 },
 {
@@ -3094,7 +3094,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "AK홀딩스",
-        "market_cap": 117108439240
+        "market_cap": 116975963630
     }
 },
 {
@@ -3103,7 +3103,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "신송홀딩스",
-        "market_cap": 81737408780
+        "market_cap": 81264254460
     }
 },
 {
@@ -3112,7 +3112,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "태경케미컬",
-        "market_cap": 95352000000
+        "market_cap": 95236000000
     }
 },
 {
@@ -3121,7 +3121,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "우성",
-        "market_cap": 50861400000
+        "market_cap": 51015900000
     }
 },
 {
@@ -3130,7 +3130,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "GS리테일",
-        "market_cap": 1793379051750
+        "market_cap": 1797559422500
     }
 },
 {
@@ -3139,7 +3139,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "일신석재",
-        "market_cap": 125557164810
+        "market_cap": 127958319720
     }
 },
 {
@@ -3148,7 +3148,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "미래아이앤지",
-        "market_cap": 27867856720
+        "market_cap": 28474307488
     }
 },
 {
@@ -3157,7 +3157,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "사조산업",
-        "market_cap": 289000000000
+        "market_cap": 291000000000
     }
 },
 {
@@ -3166,7 +3166,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "벽산",
-        "market_cap": 119278240000
+        "market_cap": 119411960000
     }
 },
 {
@@ -3175,7 +3175,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "한국특강",
-        "market_cap": 90125326902
+        "market_cap": 90733460012
     }
 },
 {
@@ -3184,7 +3184,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "오뚜기",
-        "market_cap": 1559045870000
+        "market_cap": 1555038040000
     }
 },
 {
@@ -3193,7 +3193,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "DN오토모티브",
-        "market_cap": 1471548254750
+        "market_cap": 1494952600750
     }
 },
 {
@@ -3202,7 +3202,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "에이프로젠",
-        "market_cap": 234794486390
+        "market_cap": 234135876330
     }
 },
 {
@@ -3211,7 +3211,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "샘표",
-        "market_cap": 142927260000
+        "market_cap": 142639680000
     }
 },
 {
@@ -3238,7 +3238,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "동방아그로",
-        "market_cap": 82931043930
+        "market_cap": 82658692390
     }
 },
 {
@@ -3256,7 +3256,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "이수페타시스",
-        "market_cap": 8743037982900
+        "market_cap": 8897197342800
     }
 },
 {
@@ -3265,7 +3265,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "국도화학",
-        "market_cap": 313942204800
+        "market_cap": 310700913600
     }
 },
 {
@@ -3274,7 +3274,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "F&F홀딩스",
-        "market_cap": 774855610270
+        "market_cap": 786198776700
     }
 },
 {
@@ -3283,7 +3283,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "코리아써키트",
-        "market_cap": 884597124950
+        "market_cap": 883416087400
     }
 },
 {
@@ -3292,7 +3292,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "코리아써우",
-        "market_cap": 33026646600
+        "market_cap": 33382409400
     }
 },
 {
@@ -3301,7 +3301,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "코리아써키트2우B",
-        "market_cap": 7351096620
+        "market_cap": 7366770600
     }
 },
 {
@@ -3310,7 +3310,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "서연",
-        "market_cap": 231276463400
+        "market_cap": 230102471200
     }
 },
 {
@@ -3319,7 +3319,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "TP",
-        "market_cap": 97232747000
+        "market_cap": 98256249600
     }
 },
 {
@@ -3328,7 +3328,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "사조동아원",
-        "market_cap": 160340265600
+        "market_cap": 160622554800
     }
 },
 {
@@ -3337,7 +3337,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "대덕",
-        "market_cap": 348051840500
+        "market_cap": 352457560000
     }
 },
 {
@@ -3346,7 +3346,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "대덕1우",
-        "market_cap": 11032448700
+        "market_cap": 10959707280
     }
 },
 {
@@ -3364,7 +3364,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "이건산업",
-        "market_cap": 53175042925
+        "market_cap": 53120279750
     }
 },
 {
@@ -3373,7 +3373,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "NI스틸",
-        "market_cap": 103389422955
+        "market_cap": 102817420615
     }
 },
 {
@@ -3382,7 +3382,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "남선알미늄",
-        "market_cap": 130111722720
+        "market_cap": 130757118170
     }
 },
 {
@@ -3391,7 +3391,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "남선알미우",
-        "market_cap": 3848625000
+        "market_cap": 3931755300
     }
 },
 {
@@ -3400,7 +3400,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "문배철강",
-        "market_cap": 43057360500
+        "market_cap": 42852325450
     }
 },
 {
@@ -3409,7 +3409,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "서흥",
-        "market_cap": 247579018200
+        "market_cap": 254520486000
     }
 },
 {
@@ -3418,7 +3418,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "일정실업",
-        "market_cap": 18300000000
+        "market_cap": 19320000000
     }
 },
 {
@@ -3427,7 +3427,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "윌비스",
-        "market_cap": 22053420792
+        "market_cap": 21650004558
     }
 },
 {
@@ -3436,7 +3436,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "아남전자",
-        "market_cap": 101033514200
+        "market_cap": 106972125340
     }
 },
 {
@@ -3445,7 +3445,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "율촌화학",
-        "market_cap": 679520000000
+        "market_cap": 689440000000
     }
 },
 {
@@ -3454,7 +3454,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "호텔신라",
-        "market_cap": 1777939881300
+        "market_cap": 1766165445000
     }
 },
 {
@@ -3463,7 +3463,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "호텔신라우",
-        "market_cap": 28345838300
+        "market_cap": 28383432250
     }
 },
 {
@@ -3472,7 +3472,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "금비",
-        "market_cap": 52100000000
+        "market_cap": 52800000000
     }
 },
 {
@@ -3481,7 +3481,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한미사이언스",
-        "market_cap": 2516809040000
+        "market_cap": 2544165660000
     }
 },
 {
@@ -3490,7 +3490,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "KBI동양철관",
-        "market_cap": 137189857319
+        "market_cap": 131277190201
     }
 },
 {
@@ -3499,7 +3499,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "KCTC",
-        "market_cap": 181500000000
+        "market_cap": 184500000000
     }
 },
 {
@@ -3508,7 +3508,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "경인전자",
-        "market_cap": 33457976100
+        "market_cap": 32672577600
     }
 },
 {
@@ -3517,7 +3517,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼성전기",
-        "market_cap": 18934851936000
+        "market_cap": 18785464544000
     }
 },
 {
@@ -3526,7 +3526,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼성전기우",
-        "market_cap": 342442715200
+        "market_cap": 341570620000
     }
 },
 {
@@ -3535,7 +3535,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "SIMPAC",
-        "market_cap": 369022470240
+        "market_cap": 365750994440
     }
 },
 {
@@ -3553,7 +3553,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "대양금속",
-        "market_cap": 56668724000
+        "market_cap": 57057457625
     }
 },
 {
@@ -3562,7 +3562,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "무림페이퍼",
-        "market_cap": 84882992400
+        "market_cap": 85091038950
     }
 },
 {
@@ -3571,7 +3571,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "한샘",
-        "market_cap": 1137865418800
+        "market_cap": 1159045954000
     }
 },
 {
@@ -3580,7 +3580,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "신원",
-        "market_cap": 171138162104
+        "market_cap": 169921277952
     }
 },
 {
@@ -3589,7 +3589,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "광동제약",
-        "market_cap": 317146148550
+        "market_cap": 313476688980
     }
 },
 {
@@ -3598,7 +3598,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "참엔지니어링",
-        "market_cap": 18738725232
+        "market_cap": 18891486579
     }
 },
 {
@@ -3607,7 +3607,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "아진전자부품",
-        "market_cap": 45750186560
+        "market_cap": 46736181960
     }
 },
 {
@@ -3616,7 +3616,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "태영건설",
-        "market_cap": 498463380650
+        "market_cap": 503820002054
     }
 },
 {
@@ -3625,7 +3625,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "태영건설우",
-        "market_cap": 6909223620
+        "market_cap": 8599156020
     }
 },
 {
@@ -3634,7 +3634,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "한올바이오파마",
-        "market_cap": 2220227115000
+        "market_cap": 2230675242600
     }
 },
 {
@@ -3652,7 +3652,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "경동나비엔",
-        "market_cap": 817298011200
+        "market_cap": 812927433600
     }
 },
 {
@@ -3661,7 +3661,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "한창제지",
-        "market_cap": 31086760206
+        "market_cap": 31027092720
     }
 },
 {
@@ -3670,7 +3670,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼화전기",
-        "market_cap": 199075982000
+        "market_cap": 198083909000
     }
 },
 {
@@ -3679,7 +3679,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "HD한국조선해양",
-        "market_cap": 29441616256000
+        "market_cap": 30573986112000
     }
 },
 {
@@ -3688,7 +3688,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "무림P&P",
-        "market_cap": 158415542960
+        "market_cap": 160286592680
     }
 },
 {
@@ -3697,7 +3697,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "모토닉",
-        "market_cap": 326782500000
+        "market_cap": 324258000000
     }
 },
 {
@@ -3715,7 +3715,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "플레이그램",
-        "market_cap": 37819987500
+        "market_cap": 38123762500
     }
 },
 {
@@ -3724,7 +3724,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한화솔루션",
-        "market_cap": 4735639366800
+        "market_cap": 4830180261600
     }
 },
 {
@@ -3733,7 +3733,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한화솔루션우",
-        "market_cap": 54854933700
+        "market_cap": 55627538400
     }
 },
 {
@@ -3742,7 +3742,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "명신산업",
-        "market_cap": 476428807640
+        "market_cap": 473805300990
     }
 },
 {
@@ -3751,7 +3751,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "영원무역홀딩스",
-        "market_cap": 2628301443900
+        "market_cap": 2713346637000
     }
 },
 {
@@ -3760,7 +3760,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "한국내화",
-        "market_cap": 86240830200
+        "market_cap": 86035494890
     }
 },
 {
@@ -3769,7 +3769,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "OCI홀딩스",
-        "market_cap": 2257231048800
+        "market_cap": 2275901280800
     }
 },
 {
@@ -3778,7 +3778,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "한국무브넥스",
-        "market_cap": 133068335400
+        "market_cap": 135047612700
     }
 },
 {
@@ -3787,7 +3787,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "LS ELECTRIC",
-        "market_cap": 13935000000000
+        "market_cap": 13920000000000
     }
 },
 {
@@ -3796,7 +3796,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "고려아연",
-        "market_cap": 25455734108000
+        "market_cap": 26229464628000
     }
 },
 {
@@ -3805,7 +3805,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "삼성중공업",
-        "market_cap": 21560000000000
+        "market_cap": 22132000000000
     }
 },
 {
@@ -3814,7 +3814,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "우진아이엔에스",
-        "market_cap": 29077930000
+        "market_cap": 28963600000
     }
 },
 {
@@ -3823,7 +3823,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "에스엠벡셀",
-        "market_cap": 250316460000
+        "market_cap": 211600847520
     }
 },
 {
@@ -3841,7 +3841,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "진양폴리",
-        "market_cap": 36100000000
+        "market_cap": 36050000000
     }
 },
 {
@@ -3850,7 +3850,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "화천기계",
-        "market_cap": 115060000000
+        "market_cap": 114620000000
     }
 },
 {
@@ -3859,7 +3859,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "화신",
-        "market_cap": 295077464500
+        "market_cap": 292283831700
     }
 },
 {
@@ -3868,7 +3868,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "평화홀딩스",
-        "market_cap": 56966190070
+        "market_cap": 56088662110
     }
 },
 {
@@ -3877,7 +3877,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "아이에스동서",
-        "market_cap": 759202446400
+        "market_cap": 774295934400
     }
 },
 {
@@ -3886,7 +3886,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "퍼스텍",
-        "market_cap": 189478979130
+        "market_cap": 192649155100
     }
 },
 {
@@ -3895,7 +3895,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "S-Oil",
-        "market_cap": 9366888294400
+        "market_cap": 9456954528000
     }
 },
 {
@@ -3913,7 +3913,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "삼호개발",
-        "market_cap": 87193800000
+        "market_cap": 88520400000
     }
 },
 {
@@ -3922,7 +3922,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "진원생명과학",
-        "market_cap": 167061834816
+        "market_cap": 167745114304
     }
 },
 {
@@ -3931,7 +3931,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "LG이노텍",
-        "market_cap": 6449286657500
+        "market_cap": 6496620871500
     }
 },
 {
@@ -3940,7 +3940,7 @@
     "fields": {
         "industry": 26,
         "stock_name": "에넥스",
-        "market_cap": 34135243729
+        "market_cap": 34075252088
     }
 },
 {
@@ -3949,7 +3949,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "CJ씨푸드",
-        "market_cap": 104378895565
+        "market_cap": 104199241700
     }
 },
 {
@@ -3958,7 +3958,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "CJ씨푸드1우",
-        "market_cap": 3718000000
+        "market_cap": 2860000000
     }
 },
 {
@@ -3967,7 +3967,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "롯데케미칼",
-        "market_cap": 3173936089800
+        "market_cap": 3169658547900
     }
 },
 {
@@ -3976,7 +3976,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "HMM",
-        "market_cap": 19477864080500
+        "market_cap": 19336378385000
     }
 },
 {
@@ -3985,7 +3985,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "현대위아",
-        "market_cap": 1952606959400
+        "market_cap": 1955326467700
     }
 },
 {
@@ -3994,7 +3994,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "삼화전자",
-        "market_cap": 51268474875
+        "market_cap": 52418421975
     }
 },
 {
@@ -4003,7 +4003,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "태림포장",
-        "market_cap": 138071583000
+        "market_cap": 138779642400
     }
 },
 {
@@ -4012,7 +4012,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "성안머티리얼스",
-        "market_cap": 57734157425
+        "market_cap": 57111686725
     }
 },
 {
@@ -4021,7 +4021,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "유니켐",
-        "market_cap": 117419373482
+        "market_cap": 119844237430
     }
 },
 {
@@ -4030,7 +4030,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "부산산업",
-        "market_cap": 81100800000
+        "market_cap": 81312000000
     }
 },
 {
@@ -4039,7 +4039,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "갤럭시아에스엠",
-        "market_cap": 51958628584
+        "market_cap": 52482071820
     }
 },
 {
@@ -4048,7 +4048,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한농화성",
-        "market_cap": 237683038400
+        "market_cap": 239715853860
     }
 },
 {
@@ -4057,7 +4057,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "와이투솔루션",
-        "market_cap": 147577679790
+        "market_cap": 146846191910
     }
 },
 {
@@ -4066,7 +4066,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "한신기계",
-        "market_cap": 99447452815
+        "market_cap": 99934145080
     }
 },
 {
@@ -4084,7 +4084,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "금호석유화학",
-        "market_cap": 3264380446800
+        "market_cap": 3279999492000
     }
 },
 {
@@ -4102,7 +4102,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "SKC",
-        "market_cap": 4014039588000
+        "market_cap": 4059481545600
     }
 },
 {
@@ -4120,7 +4120,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "신성이엔지",
-        "market_cap": 322564052617
+        "market_cap": 327710256392
     }
 },
 {
@@ -4129,7 +4129,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "DB",
-        "market_cap": 297737420840
+        "market_cap": 301157377701
     }
 },
 {
@@ -4138,7 +4138,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "삼양바이오팜",
-        "market_cap": 436485569000
+        "market_cap": 446152200000
     }
 },
 {
@@ -4147,7 +4147,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "영흥",
-        "market_cap": 52073531208
+        "market_cap": 52681393440
     }
 },
 {
@@ -4156,7 +4156,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "아센디오",
-        "market_cap": 18768080418
+        "market_cap": 18550605558
     }
 },
 {
@@ -4165,7 +4165,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "계양전기",
-        "market_cap": 106985717970
+        "market_cap": 121822159775
     }
 },
 {
@@ -4174,7 +4174,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "계양전기우",
-        "market_cap": 8639493810
+        "market_cap": 11129632080
     }
 },
 {
@@ -4183,7 +4183,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "영화금속",
-        "market_cap": 50114569850
+        "market_cap": 50321227870
     }
 },
 {
@@ -4192,7 +4192,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "경동인베스트",
-        "market_cap": 125819223600
+        "market_cap": 124873214400
     }
 },
 {
@@ -4201,7 +4201,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "현대모비스",
-        "market_cap": 33117392795000
+        "market_cap": 32935927629000
     }
 },
 {
@@ -4210,7 +4210,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "한화에어로스페이스",
-        "market_cap": 45272666078000
+        "market_cap": 46407060900000
     }
 },
 {
@@ -4219,7 +4219,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "더존비즈온",
-        "market_cap": 2524809350400
+        "market_cap": 2564306969600
     }
 },
 {
@@ -4228,7 +4228,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "경인양행",
-        "market_cap": 176453387600
+        "market_cap": 173540242050
     }
 },
 {
@@ -4237,7 +4237,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "HDC",
-        "market_cap": 1078338064050
+        "market_cap": 1077740646840
     }
 },
 {
@@ -4246,7 +4246,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "모나리자",
-        "market_cap": 78811054525
+        "market_cap": 78628198250
     }
 },
 {
@@ -4255,7 +4255,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "삼성에피스홀딩스",
-        "market_cap": 15875385262000
+        "market_cap": 16223747948000
     }
 },
 {
@@ -4264,7 +4264,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "에스원",
-        "market_cap": 3009534897600
+        "market_cap": 2971535719600
     }
 },
 {
@@ -4273,7 +4273,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "대창",
-        "market_cap": 112376235267
+        "market_cap": 111100268281
     }
 },
 {
@@ -4282,7 +4282,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "세우글로벌",
-        "market_cap": 33671001363
+        "market_cap": 33613591301
     }
 },
 {
@@ -4291,7 +4291,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "일성건설",
-        "market_cap": 109940630800
+        "market_cap": 116153492000
     }
 },
 {
@@ -4300,7 +4300,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "화승코퍼레이션",
-        "market_cap": 111864548220
+        "market_cap": 111614291960
     }
 },
 {
@@ -4309,7 +4309,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "디와이",
-        "market_cap": 121333508130
+        "market_cap": 123044284275
     }
 },
 {
@@ -4318,7 +4318,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "계룡건설",
-        "market_cap": 187995592350
+        "market_cap": 185762865600
     }
 },
 {
@@ -4327,7 +4327,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "까뮤이앤씨",
-        "market_cap": 71222989360
+        "market_cap": 72537507620
     }
 },
 {
@@ -4336,7 +4336,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "지엠비코리아",
-        "market_cap": 77052011200
+        "market_cap": 76384481400
     }
 },
 {
@@ -4345,7 +4345,7 @@
     "fields": {
         "industry": 26,
         "stock_name": "지누스",
-        "market_cap": 293760403200
+        "market_cap": 295318223520
     }
 },
 {
@@ -4354,7 +4354,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "한익스프레스",
-        "market_cap": 37500000000
+        "market_cap": 37440000000
     }
 },
 {
@@ -4363,7 +4363,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "대영포장",
-        "market_cap": 116198956528
+        "market_cap": 115982167430
     }
 },
 {
@@ -4372,7 +4372,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "금강공업",
-        "market_cap": 196213398330
+        "market_cap": 200319508310
     }
 },
 {
@@ -4381,7 +4381,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "금강공업우",
-        "market_cap": 6193687500
+        "market_cap": 6170092500
     }
 },
 {
@@ -4399,7 +4399,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "극동유화",
-        "market_cap": 122740358400
+        "market_cap": 123263399700
     }
 },
 {
@@ -4408,7 +4408,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "태경비케이",
-        "market_cap": 134467612500
+        "market_cap": 133364288500
     }
 },
 {
@@ -4417,7 +4417,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한솔케미칼",
-        "market_cap": 2505078095000
+        "market_cap": 2539083680000
     }
 },
 {
@@ -4426,7 +4426,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "사조씨푸드",
-        "market_cap": 163748343930
+        "market_cap": 163920529360
     }
 },
 {
@@ -4435,7 +4435,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "HL D&I",
-        "market_cap": 99189534620
+        "market_cap": 100325292650
     }
 },
 {
@@ -4453,7 +4453,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "동원시스템즈우",
-        "market_cap": 4820025750
+        "market_cap": 4809461310
     }
 },
 {
@@ -4462,7 +4462,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "유니드",
-        "market_cap": 471024960000
+        "market_cap": 468994680000
     }
 },
 {
@@ -4471,7 +4471,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "성문전자",
-        "market_cap": 25043998275
+        "market_cap": 25021537290
     }
 },
 {
@@ -4480,7 +4480,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "성문전자우",
-        "market_cap": 2586000000
+        "market_cap": 2679000000
     }
 },
 {
@@ -4489,7 +4489,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "인디에프",
-        "market_cap": 65423418645
+        "market_cap": 64972740675
     }
 },
 {
@@ -4498,7 +4498,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "이스타코",
-        "market_cap": 24039747600
+        "market_cap": 23996896000
     }
 },
 {
@@ -4507,7 +4507,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "대창단조",
-        "market_cap": 181147938200
+        "market_cap": 181433660500
     }
 },
 {
@@ -4516,7 +4516,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "에이엔피",
-        "market_cap": 19400264420
+        "market_cap": 20257485406
     }
 },
 {
@@ -4543,7 +4543,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "한국전력",
-        "market_cap": 30910570307550
+        "market_cap": 31038963122950
     }
 },
 {
@@ -4552,7 +4552,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "일진홀딩스",
-        "market_cap": 355301877600
+        "market_cap": 354808402770
     }
 },
 {
@@ -4579,7 +4579,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "삼성증권",
-        "market_cap": 7117210000000
+        "market_cap": 7099350000000
     }
 },
 {
@@ -4588,7 +4588,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "KG스틸",
-        "market_cap": 550048933500
+        "market_cap": 551049022470
     }
 },
 {
@@ -4597,7 +4597,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "한세예스24홀딩스",
-        "market_cap": 171800000000
+        "market_cap": 173200000000
     }
 },
 {
@@ -4615,7 +4615,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "신대양제지",
-        "market_cap": 568199262000
+        "market_cap": 545229504600
     }
 },
 {
@@ -4624,7 +4624,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "DB증권",
-        "market_cap": 456298681750
+        "market_cap": 456723145640
     }
 },
 {
@@ -4633,7 +4633,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "대성홀딩스",
-        "market_cap": 143839763460
+        "market_cap": 144161552640
     }
 },
 {
@@ -4642,7 +4642,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "두올",
-        "market_cap": 108674550960
+        "market_cap": 108101070480
     }
 },
 {
@@ -4651,7 +4651,7 @@
     "fields": {
         "industry": 26,
         "stock_name": "퍼시스",
-        "market_cap": 569250000000
+        "market_cap": 566375000000
     }
 },
 {
@@ -4660,7 +4660,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "웅진",
-        "market_cap": 185830461000
+        "market_cap": 190626085800
     }
 },
 {
@@ -4678,7 +4678,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "명문제약",
-        "market_cap": 61897146642
+        "market_cap": 62813889900
     }
 },
 {
@@ -4696,7 +4696,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "서울가스",
-        "market_cap": 333000000000
+        "market_cap": 333500000000
     }
 },
 {
@@ -4705,7 +4705,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "수산세보틱스",
-        "market_cap": 106140920130
+        "market_cap": 106390516650
     }
 },
 {
@@ -4723,7 +4723,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "현대엘리베이터",
-        "market_cap": 3533951604000
+        "market_cap": 3502677696000
     }
 },
 {
@@ -4732,7 +4732,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "풀무원",
-        "market_cap": 498235483940
+        "market_cap": 495185840580
     }
 },
 {
@@ -4741,7 +4741,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "DS단석",
-        "market_cap": 331814080440
+        "market_cap": 334451712240
     }
 },
 {
@@ -4750,7 +4750,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "광전자",
-        "market_cap": 104646435978
+        "market_cap": 104588492215
     }
 },
 {
@@ -4759,7 +4759,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "E1",
-        "market_cap": 586530000000
+        "market_cap": 594762000000
     }
 },
 {
@@ -4768,7 +4768,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "한국카본",
-        "market_cap": 1650688773600
+        "market_cap": 1780459903600
     }
 },
 {
@@ -4777,7 +4777,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "애경산업",
-        "market_cap": 357590519900
+        "market_cap": 359703314700
     }
 },
 {
@@ -4786,7 +4786,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "삼성에스디에스",
-        "market_cap": 13115537100000
+        "market_cap": 13131012660000
     }
 },
 {
@@ -4795,7 +4795,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "조일알미늄",
-        "market_cap": 153224382410
+        "market_cap": 156516807156
     }
 },
 {
@@ -4804,7 +4804,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "동원금속",
-        "market_cap": 63820483545
+        "market_cap": 63306179282
     }
 },
 {
@@ -4813,7 +4813,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "SK가스",
-        "market_cap": 2158764474000
+        "market_cap": 2149519230000
     }
 },
 {
@@ -4822,7 +4822,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "한온시스템",
-        "market_cap": 2026106217720
+        "market_cap": 2046469094280
     }
 },
 {
@@ -4831,7 +4831,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "신풍제약",
-        "market_cap": 756625657200
+        "market_cap": 758745056800
     }
 },
 {
@@ -4840,7 +4840,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "신풍제약우",
-        "market_cap": 51040000000
+        "market_cap": 52360000000
     }
 },
 {
@@ -4849,7 +4849,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "티에이치엔",
-        "market_cap": 138960000000
+        "market_cap": 134460000000
     }
 },
 {
@@ -4858,7 +4858,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "세아특수강",
-        "market_cap": 139091100000
+        "market_cap": 137977000000
     }
 },
 {
@@ -4876,7 +4876,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "대교",
-        "market_cap": 163900014750
+        "market_cap": 162205957750
     }
 },
 {
@@ -4885,7 +4885,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "대교우B",
-        "market_cap": 24536288370
+        "market_cap": 24322591480
     }
 },
 {
@@ -4894,7 +4894,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "한섬",
-        "market_cap": 367305918390
+        "market_cap": 367530295860
     }
 },
 {
@@ -4903,7 +4903,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "키다리스튜디오",
-        "market_cap": 124904891420
+        "market_cap": 124348934930
     }
 },
 {
@@ -4912,7 +4912,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "롯데에너지머티리얼즈",
-        "market_cap": 1707114093800
+        "market_cap": 1691404454900
     }
 },
 {
@@ -4921,7 +4921,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "아시아나항공",
-        "market_cap": 1656165316440
+        "market_cap": 1666464851990
     }
 },
 {
@@ -4939,7 +4939,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "서원",
-        "market_cap": 52032150640
+        "market_cap": 50512963760
     }
 },
 {
@@ -4948,7 +4948,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "코웨이",
-        "market_cap": 6392721923700
+        "market_cap": 6371149183800
     }
 },
 {
@@ -4966,7 +4966,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "포스코DX",
-        "market_cap": 4477422769050
+        "market_cap": 4523033187750
     }
 },
 {
@@ -4975,7 +4975,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "삼원강재",
-        "market_cap": 98400000000
+        "market_cap": 99400000000
     }
 },
 {
@@ -4984,7 +4984,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "MH에탄올",
-        "market_cap": 36855737370
+        "market_cap": 36892630000
     }
 },
 {
@@ -4993,7 +4993,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "한국종합기술",
-        "market_cap": 52505250000
+        "market_cap": 53107500000
     }
 },
 {
@@ -5002,7 +5002,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "동남합성",
-        "market_cap": 120050000000
+        "market_cap": 118650000000
     }
 },
 {
@@ -5011,7 +5011,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "롯데쇼핑",
-        "market_cap": 2135801002500
+        "market_cap": 2113169998500
     }
 },
 {
@@ -5020,7 +5020,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "다우기술",
-        "market_cap": 1767744709800
+        "market_cap": 1778961364050
     }
 },
 {
@@ -5029,7 +5029,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "인지컨트롤스",
-        "market_cap": 101495044740
+        "market_cap": 100546492920
     }
 },
 {
@@ -5038,7 +5038,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "인팩",
-        "market_cap": 84500000000
+        "market_cap": 88500000000
     }
 },
 {
@@ -5047,7 +5047,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "에쓰씨엔지니어링",
-        "market_cap": 52870005250
+        "market_cap": 52679825375
     }
 },
 {
@@ -5056,7 +5056,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "WISCOM",
-        "market_cap": 30116450670
+        "market_cap": 30177756422
     }
 },
 {
@@ -5065,7 +5065,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "디씨엠",
-        "market_cap": 149910000000
+        "market_cap": 147174000000
     }
 },
 {
@@ -5074,7 +5074,7 @@
     "fields": {
         "industry": 23,
         "stock_name": "기업은행",
-        "market_cap": 16905428422800
+        "market_cap": 16865557129350
     }
 },
 {
@@ -5083,7 +5083,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "콜마홀딩스",
-        "market_cap": 338847038920
+        "market_cap": 340218889280
     }
 },
 {
@@ -5092,7 +5092,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "대원화성",
-        "market_cap": 29699389440
+        "market_cap": 29410645376
     }
 },
 {
@@ -5101,7 +5101,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "디와이덕양",
-        "market_cap": 69200582500
+        "market_cap": 70177531900
     }
 },
 {
@@ -5110,7 +5110,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "KPX케미칼",
-        "market_cap": 210834838350
+        "market_cap": 256036000000
     }
 },
 {
@@ -5119,7 +5119,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "SJM홀딩스",
-        "market_cap": 58839991520
+        "market_cap": 58765321480
     }
 },
 {
@@ -5128,7 +5128,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "한국단자",
-        "market_cap": 712096000000
+        "market_cap": 706027000000
     }
 },
 {
@@ -5137,7 +5137,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "미래산업",
-        "market_cap": 57691756980
+        "market_cap": 58722767400
     }
 },
 {
@@ -5146,7 +5146,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "차AI헬스케어",
-        "market_cap": 196966987860
+        "market_cap": 191505795960
     }
 },
 {
@@ -5155,7 +5155,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "한솔홈데코",
-        "market_cap": 51319999913
+        "market_cap": 51158869615
     }
 },
 {
@@ -5164,7 +5164,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "이구산업",
-        "market_cap": 178245860000
+        "market_cap": 177577020000
     }
 },
 {
@@ -5173,7 +5173,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "남해화학",
-        "market_cap": 336325767110
+        "market_cap": 335332190250
     }
 },
 {
@@ -5182,7 +5182,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "한국주강",
-        "market_cap": 21804251352
+        "market_cap": 25050008685
     }
 },
 {
@@ -5191,7 +5191,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "스틱인베스트먼트",
-        "market_cap": 414281059500
+        "market_cap": 416781750000
     }
 },
 {
@@ -5200,7 +5200,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "부국철강",
-        "market_cap": 41900000000
+        "market_cap": 41800000000
     }
 },
 {
@@ -5209,7 +5209,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "동서",
-        "market_cap": 2926195000000
+        "market_cap": 2911240000000
     }
 },
 {
@@ -5218,7 +5218,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "BGF",
-        "market_cap": 386695835640
+        "market_cap": 388610171460
     }
 },
 {
@@ -5227,7 +5227,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "마니커",
-        "market_cap": 49856313980
+        "market_cap": 49729291524
     }
 },
 {
@@ -5236,7 +5236,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "한국제지",
-        "market_cap": 151762233126
+        "market_cap": 149289916045
     }
 },
 {
@@ -5245,7 +5245,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "삼성E&A",
-        "market_cap": 4851000000000
+        "market_cap": 4870600000000
     }
 },
 {
@@ -5254,7 +5254,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "동아지질",
-        "market_cap": 224675843560
+        "market_cap": 228558799140
     }
 },
 {
@@ -5263,7 +5263,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "삼성물산",
-        "market_cap": 40794370560000
+        "market_cap": 40879358832000
     }
 },
 {
@@ -5272,7 +5272,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "삼성물산우B",
-        "market_cap": 213387586000
+        "market_cap": 212947309000
     }
 },
 {
@@ -5281,7 +5281,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "팬오션",
-        "market_cap": 2100858182160
+        "market_cap": 2103531029720
     }
 },
 {
@@ -5290,7 +5290,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "케이씨",
-        "market_cap": 340043459100
+        "market_cap": 342028148550
     }
 },
 {
@@ -5308,7 +5308,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "삼성카드",
-        "market_cap": 6534441452400
+        "market_cap": 6499683785100
     }
 },
 {
@@ -5317,7 +5317,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "제일기획",
-        "market_cap": 2611435807500
+        "market_cap": 2622939930000
     }
 },
 {
@@ -5326,7 +5326,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "NICE평가정보",
-        "market_cap": 1030362607230
+        "market_cap": 1019758532370
     }
 },
 {
@@ -5335,7 +5335,7 @@
     "fields": {
         "industry": 20,
         "stock_name": "KT",
-        "market_cap": 13457957979000
+        "market_cap": 13382351473500
     }
 },
 {
@@ -5344,7 +5344,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "다올투자증권",
-        "market_cap": 218670870540
+        "market_cap": 216538981830
     }
 },
 {
@@ -5353,7 +5353,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "교보증권",
-        "market_cap": 1120255906630
+        "market_cap": 1112278499360
     }
 },
 {
@@ -5362,7 +5362,7 @@
     "fields": {
         "industry": 25,
         "stock_name": "동원수산",
-        "market_cap": 28341672450
+        "market_cap": 28527824650
     }
 },
 {
@@ -5371,7 +5371,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "서울보증보험",
-        "market_cap": 3602794456800
+        "market_cap": 3532972858800
     }
 },
 {
@@ -5380,7 +5380,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "신세계인터내셔날",
-        "market_cap": 403617060000
+        "market_cap": 397608750000
     }
 },
 {
@@ -5398,7 +5398,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "아이티센씨티에스",
-        "market_cap": 73841394260
+        "market_cap": 73962445726
     }
 },
 {
@@ -5407,7 +5407,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "롯데관광개발",
-        "market_cap": 1833385106200
+        "market_cap": 1809523261000
     }
 },
 {
@@ -5416,7 +5416,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "황금에스티",
-        "market_cap": 102340000000
+        "market_cap": 103020000000
     }
 },
 {
@@ -5425,7 +5425,7 @@
     "fields": {
         "industry": 20,
         "stock_name": "LG유플러스",
-        "market_cap": 6658041218950
+        "market_cap": 6627953234100
     }
 },
 {
@@ -5434,7 +5434,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "삼성생명",
-        "market_cap": 32740000000000
+        "market_cap": 32780000000000
     }
 },
 {
@@ -5452,7 +5452,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "자화전자",
-        "market_cap": 501490459800
+        "market_cap": 488436478200
     }
 },
 {
@@ -5461,7 +5461,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "체시스",
-        "market_cap": 32352000000
+        "market_cap": 32256000000
     }
 },
 {
@@ -5470,7 +5470,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "유나이티드제약",
-        "market_cap": 320632925860
+        "market_cap": 323082999160
     }
 },
 {
@@ -5479,7 +5479,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "SJG세종",
-        "market_cap": 329678387850
+        "market_cap": 291563671280
     }
 },
 {
@@ -5488,7 +5488,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "KT&G",
-        "market_cap": 17106613525000
+        "market_cap": 17165601847500
     }
 },
 {
@@ -5497,7 +5497,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "무학",
-        "market_cap": 245385000000
+        "market_cap": 245670000000
     }
 },
 {
@@ -5506,7 +5506,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "두산에너빌리티",
-        "market_cap": 48618590981400
+        "market_cap": 49707544929600
     }
 },
 {
@@ -5524,7 +5524,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "LG디스플레이",
-        "market_cap": 6025000000000
+        "market_cap": 5960000000000
     }
 },
 {
@@ -5533,7 +5533,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "파라다이스",
-        "market_cap": 1518223334370
+        "market_cap": 1515451167600
     }
 },
 {
@@ -5542,7 +5542,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "NICE",
-        "market_cap": 511659625440
+        "market_cap": 510924482300
     }
 },
 {
@@ -5560,7 +5560,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "SK",
-        "market_cap": 17908167641000
+        "market_cap": 18016921695500
     }
 },
 {
@@ -5569,7 +5569,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "SK우",
-        "market_cap": 106999515000
+        "market_cap": 107112742000
     }
 },
 {
@@ -5578,7 +5578,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한국토지신탁",
-        "market_cap": 334548229750
+        "market_cap": 334043251290
     }
 },
 {
@@ -5587,7 +5587,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "HS애드",
-        "market_cap": 141168579240
+        "market_cap": 142465190760
     }
 },
 {
@@ -5596,7 +5596,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "백산",
-        "market_cap": 272816165090
+        "market_cap": 274255285780
     }
 },
 {
@@ -5605,7 +5605,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "강원랜드",
-        "market_cap": 4039196640000
+        "market_cap": 4024220805000
     }
 },
 {
@@ -5614,7 +5614,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "NAVER",
-        "market_cap": 37095648887000
+        "market_cap": 37174075206000
     }
 },
 {
@@ -5623,7 +5623,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "신세계 I&C",
-        "market_cap": 238653963000
+        "market_cap": 238793772000
     }
 },
 {
@@ -5632,7 +5632,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "카카오",
-        "market_cap": 26456943180200
+        "market_cap": 26103004141000
     }
 },
 {
@@ -5641,7 +5641,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "콘텐트리중앙",
-        "market_cap": 190311603040
+        "market_cap": 193200949240
     }
 },
 {
@@ -5650,7 +5650,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "한국가스공사",
-        "market_cap": 3770986050000
+        "market_cap": 3780217350000
     }
 },
 {
@@ -5659,7 +5659,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "SNT홀딩스",
-        "market_cap": 930951890600
+        "market_cap": 950516553800
     }
 },
 {
@@ -5668,7 +5668,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "엔씨소프트",
-        "market_cap": 4502700598000
+        "market_cap": 4306649997800
     }
 },
 {
@@ -5677,7 +5677,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "팜스코",
-        "market_cap": 91085298640
+        "market_cap": 90901658925
     }
 },
 {
@@ -5686,7 +5686,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "YG PLUS",
-        "market_cap": 446278401100
+        "market_cap": 438638827900
     }
 },
 {
@@ -5695,7 +5695,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "LG헬로비전",
-        "market_cap": 184323538700
+        "market_cap": 185098007350
     }
 },
 {
@@ -5704,7 +5704,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "광주신세계",
-        "market_cap": 254232220500
+        "market_cap": 253834361000
     }
 },
 {
@@ -5713,7 +5713,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "하나투어",
-        "market_cap": 767526130600
+        "market_cap": 757457674800
     }
 },
 {
@@ -5722,7 +5722,7 @@
     "fields": {
         "industry": 11,
         "stock_name": "키움증권",
-        "market_cap": 8017309200000
+        "market_cap": 8057395746000
     }
 },
 {
@@ -5731,7 +5731,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "HDC랩스",
-        "market_cap": 221418336530
+        "market_cap": 219082152440
     }
 },
 {
@@ -5740,7 +5740,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "상신브레이크",
-        "market_cap": 58724415750
+        "market_cap": 58831773000
     }
 },
 {
@@ -5749,7 +5749,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "한화오션",
-        "market_cap": 36463193886000
+        "market_cap": 37811412819600
     }
 },
 {
@@ -5758,7 +5758,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "HD현대인프라코어",
-        "market_cap": 2660913943420
+        "market_cap": 2621255183440
     }
 },
 {
@@ -5767,7 +5767,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "한미반도체",
-        "market_cap": 11875900120000
+        "market_cap": 12104649400000
     }
 },
 {
@@ -5776,7 +5776,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "주연테크",
-        "market_cap": 27791561842
+        "market_cap": 27856043424
     }
 },
 {
@@ -5785,7 +5785,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "KSS해운",
-        "market_cap": 217468989600
+        "market_cap": 217007272000
     }
 },
 {
@@ -5794,7 +5794,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "코스맥스비티아이",
-        "market_cap": 132053913750
+        "market_cap": 131861835330
     }
 },
 {
@@ -5803,7 +5803,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "대우건설",
-        "market_cap": 1577287911210
+        "market_cap": 1568975458450
     }
 },
 {
@@ -5812,7 +5812,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "포스코인터내셔널",
-        "market_cap": 9024839024400
+        "market_cap": 9007246745600
     }
 },
 {
@@ -5821,7 +5821,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "유니온머티리얼",
-        "market_cap": 55356000000
+        "market_cap": 56112000000
     }
 },
 {
@@ -5839,7 +5839,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "우진플라임",
-        "market_cap": 38540000000
+        "market_cap": 38820000000
     }
 },
 {
@@ -5848,7 +5848,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "한전KPS",
-        "market_cap": 2367000000000
+        "market_cap": 2376000000000
     }
 },
 {
@@ -5857,7 +5857,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "진양화학",
-        "market_cap": 55120000000
+        "market_cap": 56710000000
     }
 },
 {
@@ -5866,7 +5866,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "LG생활건강",
-        "market_cap": 4039849176000
+        "market_cap": 4024546717000
     }
 },
 {
@@ -5875,7 +5875,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "LG생활건강우",
-        "market_cap": 241045215600
+        "market_cap": 240415306500
     }
 },
 {
@@ -5884,7 +5884,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "LG화학",
-        "market_cap": 24424950678000
+        "market_cap": 24389654506500
     }
 },
 {
@@ -5893,7 +5893,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "LG화학우",
-        "market_cap": 1320166960000
+        "market_cap": 1330162400000
     }
 },
 {
@@ -5902,7 +5902,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "한전기술",
-        "market_cap": 3478020000000
+        "market_cap": 3508596000000
     }
 },
 {
@@ -5911,7 +5911,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "스카이라이프",
-        "market_cap": 253772579700
+        "market_cap": 255198268350
     }
 },
 {
@@ -5920,7 +5920,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "한미글로벌",
-        "market_cap": 191647549500
+        "market_cap": 193291182000
     }
 },
 {
@@ -5929,7 +5929,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "테이팩스",
-        "market_cap": 67395154500
+        "market_cap": 67967512500
     }
 },
 {
@@ -5938,7 +5938,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "신한지주",
-        "market_cap": 37771505865200
+        "market_cap": 37140362451000
     }
 },
 {
@@ -5947,7 +5947,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "현대홈쇼핑",
-        "market_cap": 672000000000
+        "market_cap": 667200000000
     }
 },
 {
@@ -5956,7 +5956,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "포스코스틸리온",
-        "market_cap": 238800000000
+        "market_cap": 236100000000
     }
 },
 {
@@ -5965,7 +5965,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "세아홀딩스",
-        "market_cap": 533600000000
+        "market_cap": 519200000000
     }
 },
 {
@@ -5974,7 +5974,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "다스코",
-        "market_cap": 62405844120
+        "market_cap": 62029905300
     }
 },
 {
@@ -5983,7 +5983,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "KTcs",
-        "market_cap": 126347600000
+        "market_cap": 126134175000
     }
 },
 {
@@ -6001,7 +6001,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "HL홀딩스",
-        "market_cap": 416449160400
+        "market_cap": 419673877350
     }
 },
 {
@@ -6010,7 +6010,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "산일전기",
-        "market_cap": 4067478720000
+        "market_cap": 4061389680000
     }
 },
 {
@@ -6019,7 +6019,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "종근당바이오",
-        "market_cap": 112462221000
+        "market_cap": 113559413400
     }
 },
 {
@@ -6028,7 +6028,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "현대로템",
-        "market_cap": 20038524994800
+        "market_cap": 20595150689100
     }
 },
 {
@@ -6037,7 +6037,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "LG씨엔에스",
-        "market_cap": 6084437534400
+        "market_cap": 6152257698000
     }
 },
 {
@@ -6046,7 +6046,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "SNT모티브",
-        "market_cap": 916966397600
+        "market_cap": 923601465600
     }
 },
 {
@@ -6055,7 +6055,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "LG전자",
-        "market_cap": 15066990797500
+        "market_cap": 15099568074900
     }
 },
 {
@@ -6064,7 +6064,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "LG전자우",
-        "market_cap": 850706604000
+        "market_cap": 855862401600
     }
 },
 {
@@ -6073,7 +6073,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "엘앤에프",
-        "market_cap": 4230020043200
+        "market_cap": 4286313085600
     }
 },
 {
@@ -6082,7 +6082,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "세이브존I&C",
-        "market_cap": 137897407200
+        "market_cap": 145695177250
     }
 },
 {
@@ -6091,7 +6091,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "셀트리온",
-        "market_cap": 42034896358000
+        "market_cap": 42219665133200
     }
 },
 {
@@ -6100,7 +6100,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "삼성출판사",
-        "market_cap": 113400000000
+        "market_cap": 115900000000
     }
 },
 {
@@ -6109,7 +6109,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "TKG휴켐스",
-        "market_cap": 802855468320
+        "market_cap": 804081825960
     }
 },
 {
@@ -6118,7 +6118,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "대호에이엘",
-        "market_cap": 126428474304
+        "market_cap": 127125049920
     }
 },
 {
@@ -6127,7 +6127,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "대웅제약",
-        "market_cap": 2055458405000
+        "market_cap": 2069362295000
     }
 },
 {
@@ -6136,7 +6136,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "한세엠케이",
-        "market_cap": 28452128770
+        "market_cap": 28810580786
     }
 },
 {
@@ -6145,7 +6145,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "DSR제강",
-        "market_cap": 56304000000
+        "market_cap": 56664000000
     }
 },
 {
@@ -6154,7 +6154,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "현대백화점",
-        "market_cap": 2063747745600
+        "market_cap": 2045644695200
     }
 },
 {
@@ -6163,7 +6163,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "모나용평",
-        "market_cap": 160043332225
+        "market_cap": 160765332220
     }
 },
 {
@@ -6172,7 +6172,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한국금융지주",
-        "market_cap": 8983029910400
+        "market_cap": 8977457311200
     }
 },
 {
@@ -6181,7 +6181,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한국금융지주우",
-        "market_cap": 724079823600
+        "market_cap": 723493998500
     }
 },
 {
@@ -6190,7 +6190,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "하이스틸",
-        "market_cap": 71780679405
+        "market_cap": 71376849985
     }
 },
 {
@@ -6199,7 +6199,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "지역난방공사",
-        "market_cap": 1148611404800
+        "market_cap": 1153242902400
     }
 },
 {
@@ -6208,7 +6208,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "롯데하이마트",
-        "market_cap": 182959768000
+        "market_cap": 183431922240
     }
 },
 {
@@ -6217,7 +6217,7 @@
     "fields": {
         "industry": 26,
         "stock_name": "코아스",
-        "market_cap": 42033621120
+        "market_cap": 44614129920
     }
 },
 {
@@ -6226,7 +6226,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "HD현대마린엔진",
-        "market_cap": 3164875483500
+        "market_cap": 3293777164500
     }
 },
 {
@@ -6235,7 +6235,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "유엔젤",
-        "market_cap": 63252201870
+        "market_cap": 63187724600
     }
 },
 {
@@ -6244,7 +6244,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "농심홀딩스",
-        "market_cap": 428531796000
+        "market_cap": 429459354000
     }
 },
 {
@@ -6253,7 +6253,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "금호타이어",
-        "market_cap": 1752287750700
+        "market_cap": 1746542544960
     }
 },
 {
@@ -6271,7 +6271,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "새론오토모티브",
-        "market_cap": 64992000000
+        "market_cap": 65856000000
     }
 },
 {
@@ -6280,7 +6280,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "세진중공업",
-        "market_cap": 1034660099200
+        "market_cap": 1052283430560
     }
 },
 {
@@ -6289,7 +6289,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "유니퀘스트",
-        "market_cap": 136080642600
+        "market_cap": 135432639540
     }
 },
 {
@@ -6298,7 +6298,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "STX엔진",
-        "market_cap": 1437300655400
+        "market_cap": 1569789263300
     }
 },
 {
@@ -6307,7 +6307,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "텔코웨어",
-        "market_cap": 144145201200
+        "market_cap": 141927582720
     }
 },
 {
@@ -6325,7 +6325,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "GS",
-        "market_cap": 5063888101000
+        "market_cap": 5119637327800
     }
 },
 {
@@ -6334,7 +6334,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "GS우",
-        "market_cap": 85046958900
+        "market_cap": 84957717600
     }
 },
 {
@@ -6343,7 +6343,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "CJ CGV",
-        "market_cap": 996800605920
+        "market_cap": 998456420880
     }
 },
 {
@@ -6361,7 +6361,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "LIG넥스원",
-        "market_cap": 9108000000000
+        "market_cap": 9174000000000
     }
 },
 {
@@ -6370,7 +6370,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "전진건설로봇",
-        "market_cap": 681471851500
+        "market_cap": 682201478750
     }
 },
 {
@@ -6379,7 +6379,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "휴비스",
-        "market_cap": 95047500000
+        "market_cap": 95220000000
     }
 },
 {
@@ -6388,7 +6388,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "일진다이아",
-        "market_cap": 172992235500
+        "market_cap": 173418324750
     }
 },
 {
@@ -6397,7 +6397,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "미스토홀딩스",
-        "market_cap": 2683279211350
+        "market_cap": 2656236083800
     }
 },
 {
@@ -6406,7 +6406,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "동양생명",
-        "market_cap": 1084329691200
+        "market_cap": 1069807418550
     }
 },
 {
@@ -6415,7 +6415,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "한화엔진",
-        "market_cap": 3730087247400
+        "market_cap": 3771810818400
     }
 },
 {
@@ -6424,7 +6424,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "그린케미칼",
-        "market_cap": 159600000000
+        "market_cap": 162000000000
     }
 },
 {
@@ -6433,7 +6433,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "대한제강",
-        "market_cap": 460579379700
+        "market_cap": 476619457600
     }
 },
 {
@@ -6442,7 +6442,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "동양고속",
-        "market_cap": 230776849300
+        "market_cap": 256547413400
     }
 },
 {
@@ -6451,7 +6451,7 @@
     "fields": {
         "industry": 26,
         "stock_name": "이월드",
-        "market_cap": 205477173657
+        "market_cap": 197819639235
     }
 },
 {
@@ -6460,7 +6460,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "대상홀딩스",
-        "market_cap": 358142000820
+        "market_cap": 354882872400
     }
 },
 {
@@ -6469,7 +6469,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "대상홀딩스우",
-        "market_cap": 12761343540
+        "market_cap": 12651725700
     }
 },
 {
@@ -6487,7 +6487,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "엔케이",
-        "market_cap": 96233992840
+        "market_cap": 101282333448
     }
 },
 {
@@ -6496,7 +6496,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "미래에셋생명",
-        "market_cap": 1639169910140
+        "market_cap": 1630319100690
     }
 },
 {
@@ -6505,7 +6505,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "현대글로비스",
-        "market_cap": 13485000000000
+        "market_cap": 13372500000000
     }
 },
 {
@@ -6514,7 +6514,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "하나금융지주",
-        "market_cap": 26413119748600
+        "market_cap": 25884300702000
     }
 },
 {
@@ -6523,7 +6523,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "이리츠코크렙",
-        "market_cap": 299289012750
+        "market_cap": 299605720700
     }
 },
 {
@@ -6532,7 +6532,7 @@
     "fields": {
         "industry": 10,
         "stock_name": "한화생명",
-        "market_cap": 2948659350000
+        "market_cap": 2974715250000
     }
 },
 {
@@ -6541,7 +6541,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "진도",
-        "market_cap": 24895488000
+        "market_cap": 25082204160
     }
 },
 {
@@ -6550,7 +6550,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "맥쿼리인프라",
-        "market_cap": 5517181359360
+        "market_cap": 5545916678940
     }
 },
 {
@@ -6559,7 +6559,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "HDC현대EP",
-        "market_cap": 137648500000
+        "market_cap": 138446000000
     }
 },
 {
@@ -6568,7 +6568,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "제주항공",
-        "market_cap": 438686958400
+        "market_cap": 432235679600
     }
 },
 {
@@ -6577,7 +6577,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "롯데렌탈",
-        "market_cap": 1172793232400
+        "market_cap": 1161900416000
     }
 },
 {
@@ -6586,7 +6586,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "평화산업",
-        "market_cap": 51772830237
+        "market_cap": 51827732496
     }
 },
 {
@@ -6595,7 +6595,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "노루페인트",
-        "market_cap": 175200000000
+        "market_cap": 176000000000
     }
 },
 {
@@ -6604,7 +6604,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "노루페인트우",
-        "market_cap": 6136419500
+        "market_cap": 6330932420
     }
 },
 {
@@ -6613,7 +6613,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "메타랩스",
-        "market_cap": 43334158860
+        "market_cap": 44479774554
     }
 },
 {
@@ -6622,7 +6622,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "아모레퍼시픽",
-        "market_cap": 7048377459500
+        "market_cap": 7077623839000
     }
 },
 {
@@ -6631,7 +6631,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "아모레퍼시픽우",
-        "market_cap": 466656086000
+        "market_cap": 467711869000
     }
 },
 {
@@ -6640,7 +6640,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "비에이치",
-        "market_cap": 568713646060
+        "market_cap": 578489992080
     }
 },
 {
@@ -6649,7 +6649,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "티웨이항공",
-        "market_cap": 402808381000
+        "market_cap": 388927821925
     }
 },
 {
@@ -6658,7 +6658,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "디아이씨",
-        "market_cap": 472884999040
+        "market_cap": 454996257300
     }
 },
 {
@@ -6667,7 +6667,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "KEC",
-        "market_cap": 137723514726
+        "market_cap": 140132672418
     }
 },
 {
@@ -6676,7 +6676,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "KPX홀딩스",
-        "market_cap": 318960773000
+        "market_cap": 316848450000
     }
 },
 {
@@ -6685,7 +6685,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "기신정기",
-        "market_cap": 66722000000
+        "market_cap": 67160000000
     }
 },
 {
@@ -6694,7 +6694,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "DYP",
-        "market_cap": 44904448600
+        "market_cap": 44246025600
     }
 },
 {
@@ -6703,7 +6703,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "넥스틸",
-        "market_cap": 248319100000
+        "market_cap": 247799060000
     }
 },
 {
@@ -6712,7 +6712,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "LF",
-        "market_cap": 546203200000
+        "market_cap": 545326000000
     }
 },
 {
@@ -6721,7 +6721,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "형지엘리트",
-        "market_cap": 44916603030
+        "market_cap": 45684408210
     }
 },
 {
@@ -6730,7 +6730,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "후성",
-        "market_cap": 828011147600
+        "market_cap": 839809233900
     }
 },
 {
@@ -6739,7 +6739,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "효성ITX",
-        "market_cap": 151412420000
+        "market_cap": 150834510000
     }
 },
 {
@@ -6748,7 +6748,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "맵스리얼티",
-        "market_cap": 488308581060
+        "market_cap": 487380237750
     }
 },
 {
@@ -6757,7 +6757,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "AJ네트웍스",
-        "market_cap": 208615218990
+        "market_cap": 209746537965
     }
 },
 {
@@ -6766,7 +6766,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "웅진씽크빅",
-        "market_cap": 154084983990
+        "market_cap": 155586561795
     }
 },
 {
@@ -6775,7 +6775,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "JW홀딩스",
-        "market_cap": 273152660690
+        "market_cap": 273522285400
     }
 },
 {
@@ -6784,7 +6784,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "SK이노베이션",
-        "market_cap": 17835069134000
+        "market_cap": 17953406085600
     }
 },
 {
@@ -6793,7 +6793,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "SK이노베이션우",
-        "market_cap": 91634468400
+        "market_cap": 91884153600
     }
 },
 {
@@ -6802,7 +6802,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "HJ중공업",
-        "market_cap": 2004556636800
+        "market_cap": 2063248610400
     }
 },
 {
@@ -6811,7 +6811,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "엠씨넥스",
-        "market_cap": 492420000000
+        "market_cap": 493290000000
     }
 },
 {
@@ -6838,7 +6838,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "SK오션플랜트",
-        "market_cap": 1243314767100
+        "market_cap": 1248313017420
     }
 },
 {
@@ -6847,7 +6847,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "비상교육",
-        "market_cap": 63619047195
+        "market_cap": 63294128670
     }
 },
 {
@@ -6856,7 +6856,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "진양홀딩스",
-        "market_cap": 184733940060
+        "market_cap": 184174987140
     }
 },
 {
@@ -6865,7 +6865,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "SNT에너지",
-        "market_cap": 784835714850
+        "market_cap": 800346302100
     }
 },
 {
@@ -6874,7 +6874,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "인바이오젠",
-        "market_cap": 98634201120
+        "market_cap": 97228010880
     }
 },
 {
@@ -6883,7 +6883,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "해태제과식품",
-        "market_cap": 212843968820
+        "market_cap": 210223454840
     }
 },
 {
@@ -6892,7 +6892,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "동성케미컬",
-        "market_cap": 223788487860
+        "market_cap": 226297327410
     }
 },
 {
@@ -6901,7 +6901,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "이연제약",
-        "market_cap": 203525580450
+        "market_cap": 202410371790
     }
 },
 {
@@ -6910,7 +6910,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "풍산",
-        "market_cap": 2945351617800
+        "market_cap": 2948154045600
     }
 },
 {
@@ -6919,7 +6919,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "일진전기",
-        "market_cap": 2575011060000
+        "market_cap": 2613159372000
     }
 },
 {
@@ -6928,7 +6928,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "한국철강",
-        "market_cap": 371061000000
+        "market_cap": 365229000000
     }
 },
 {
@@ -6937,7 +6937,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "KB금융",
-        "market_cap": 48102371188300
+        "market_cap": 48064224978000
     }
 },
 {
@@ -6946,7 +6946,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "한세실업",
-        "market_cap": 569200000000
+        "market_cap": 575600000000
     }
 },
 {
@@ -6955,7 +6955,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "우진",
-        "market_cap": 360124456100
+        "market_cap": 369415384300
     }
 },
 {
@@ -6964,7 +6964,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "미원홀딩스",
-        "market_cap": 158920000000
+        "market_cap": 159152000000
     }
 },
 {
@@ -6973,7 +6973,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "LX세미콘",
-        "market_cap": 818094290000
+        "market_cap": 822973580000
     }
 },
 {
@@ -6982,7 +6982,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "LX하우시스",
-        "market_cap": 261855964000
+        "market_cap": 264097881500
     }
 },
 {
@@ -6991,7 +6991,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "LX하우시스우",
-        "market_cap": 17869632300
+        "market_cap": 17921248800
     }
 },
 {
@@ -7000,7 +7000,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "주성코퍼레이션",
-        "market_cap": 43251578370
+        "market_cap": 42406614690
     }
 },
 {
@@ -7018,7 +7018,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "동인기연",
-        "market_cap": 85669440000
+        "market_cap": 85240480000
     }
 },
 {
@@ -7027,7 +7027,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "영원무역",
-        "market_cap": 3753181339600
+        "market_cap": 3832941982000
     }
 },
 {
@@ -7036,7 +7036,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "씨에스윈드",
-        "market_cap": 1836564600650
+        "market_cap": 1823913179750
     }
 },
 {
@@ -7045,7 +7045,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "GKL",
-        "market_cap": 934020617000
+        "market_cap": 938350513900
     }
 },
 {
@@ -7054,7 +7054,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "대성에너지",
-        "market_cap": 224950000000
+        "market_cap": 223575000000
     }
 },
 {
@@ -7063,7 +7063,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "메타케어",
-        "market_cap": 52048541292
+        "market_cap": 51876763928
     }
 },
 {
@@ -7081,7 +7081,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "조선선재",
-        "market_cap": 123249798000
+        "market_cap": 124004388600
     }
 },
 {
@@ -7090,7 +7090,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "코오롱인더",
-        "market_cap": 1270006049650
+        "market_cap": 1271382004200
     }
 },
 {
@@ -7099,7 +7099,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "코오롱인더우",
-        "market_cap": 71549181000
+        "market_cap": 71825967000
     }
 },
 {
@@ -7108,7 +7108,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "아이마켓코리아",
-        "market_cap": 269436450400
+        "market_cap": 273782199600
     }
 },
 {
@@ -7117,7 +7117,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "한국화장품",
-        "market_cap": 157627080000
+        "market_cap": 156180960000
     }
 },
 {
@@ -7126,7 +7126,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "SJM",
-        "market_cap": 61561322610
+        "market_cap": 61171200160
     }
 },
 {
@@ -7135,7 +7135,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한국자산신탁",
-        "market_cap": 305322945370
+        "market_cap": 304099206110
     }
 },
 {
@@ -7144,7 +7144,7 @@
     "fields": {
         "industry": 20,
         "stock_name": "현대퓨처넷",
-        "market_cap": 352098409275
+        "market_cap": 351547394550
     }
 },
 {
@@ -7153,7 +7153,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "수산인더스트리",
-        "market_cap": 306434700000
+        "market_cap": 310006200000
     }
 },
 {
@@ -7162,7 +7162,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "대성산업",
-        "market_cap": 373192693500
+        "market_cap": 443760039180
     }
 },
 {
@@ -7171,7 +7171,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "한미약품",
-        "market_cap": 5643241535500
+        "market_cap": 5636836040000
     }
 },
 {
@@ -7180,7 +7180,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "인터지스",
-        "market_cap": 75708339330
+        "market_cap": 76154557440
     }
 },
 {
@@ -7189,7 +7189,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "한전산업",
-        "market_cap": 349146000000
+        "market_cap": 351428000000
     }
 },
 {
@@ -7198,7 +7198,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "화인베스틸",
-        "market_cap": 62352363360
+        "market_cap": 64170973958
     }
 },
 {
@@ -7207,7 +7207,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "미원화학",
-        "market_cap": 206731192000
+        "market_cap": 206511265200
     }
 },
 {
@@ -7225,7 +7225,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "선진",
-        "market_cap": 231851139000
+        "market_cap": 228997586520
     }
 },
 {
@@ -7234,7 +7234,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "에스디바이오센서",
-        "market_cap": 1099394391060
+        "market_cap": 1110351810240
     }
 },
 {
@@ -7243,7 +7243,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "메리츠금융지주",
-        "market_cap": 19151739788900
+        "market_cap": 19186784143500
     }
 },
 {
@@ -7252,7 +7252,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "코오롱ENP",
-        "market_cap": 320720000000
+        "market_cap": 322240000000
     }
 },
 {
@@ -7261,7 +7261,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "BNK금융지주",
-        "market_cap": 5093687494800
+        "market_cap": 5074821985560
     }
 },
 {
@@ -7270,7 +7270,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "iM금융지주",
-        "market_cap": 2553981536160
+        "market_cap": 2529673336260
     }
 },
 {
@@ -7279,7 +7279,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "이마트",
-        "market_cap": 2351163778800
+        "market_cap": 2353923360700
     }
 },
 {
@@ -7288,7 +7288,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "아주스틸",
-        "market_cap": 129249305690
+        "market_cap": 129830636900
     }
 },
 {
@@ -7306,7 +7306,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "핸즈코퍼레이션",
-        "market_cap": 29685388679
+        "market_cap": 29663512932
     }
 },
 {
@@ -7315,7 +7315,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "다이나믹디자인",
-        "market_cap": 32211346944
+        "market_cap": 33107167938
     }
 },
 {
@@ -7324,7 +7324,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "케이탑리츠",
-        "market_cap": 46330586136
+        "market_cap": 46667011554
     }
 },
 {
@@ -7333,7 +7333,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "덴티움",
-        "market_cap": 499204233000
+        "market_cap": 503631765000
     }
 },
 {
@@ -7342,7 +7342,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "삼양사",
-        "market_cap": 518766484700
+        "market_cap": 516703794900
     }
 },
 {
@@ -7360,7 +7360,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한국ANKOR유전",
-        "market_cap": 14844240000
+        "market_cap": 14984280000
     }
 },
 {
@@ -7369,7 +7369,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "DSR",
-        "market_cap": 61040000000
+        "market_cap": 62080000000
     }
 },
 {
@@ -7378,7 +7378,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "애경케미칼",
-        "market_cap": 486487090000
+        "market_cap": 491351960900
     }
 },
 {
@@ -7387,7 +7387,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한국타이어앤테크놀로지",
-        "market_cap": 7321016577900
+        "market_cap": 7358179098600
     }
 },
 {
@@ -7396,7 +7396,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "한국콜마",
-        "market_cap": 1463514774000
+        "market_cap": 1465875281700
     }
 },
 {
@@ -7405,7 +7405,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "동일고무벨트",
-        "market_cap": 95771000000
+        "market_cap": 95910000000
     }
 },
 {
@@ -7414,7 +7414,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "동아에스티",
-        "market_cap": 504107888900
+        "market_cap": 505043154000
     }
 },
 {
@@ -7423,7 +7423,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "JB금융지주",
-        "market_cap": 4993965006300
+        "market_cap": 4936999626000
     }
 },
 {
@@ -7432,7 +7432,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "PI첨단소재",
-        "market_cap": 474266100300
+        "market_cap": 470154815220
     }
 },
 {
@@ -7441,7 +7441,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한진칼",
-        "market_cap": 8759211004800
+        "market_cap": 8151674265900
     }
 },
 {
@@ -7450,7 +7450,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "한진칼우",
-        "market_cap": 25818444600
+        "market_cap": 19860342000
     }
 },
 {
@@ -7459,7 +7459,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "NHN",
-        "market_cap": 948203374050
+        "market_cap": 977681199150
     }
 },
 {
@@ -7468,7 +7468,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "아세아시멘트",
-        "market_cap": 465288490800
+        "market_cap": 468981256600
     }
 },
 {
@@ -7477,7 +7477,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "종근당",
-        "market_cap": 1175996856000
+        "market_cap": 1174616578000
     }
 },
 {
@@ -7495,7 +7495,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "쿠쿠홀딩스",
-        "market_cap": 1073977987000
+        "market_cap": 1075756096250
     }
 },
 {
@@ -7504,7 +7504,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "드림텍",
-        "market_cap": 481541386590
+        "market_cap": 484296988230
     }
 },
 {
@@ -7513,7 +7513,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "코스맥스",
-        "market_cap": 1897637904800
+        "market_cap": 1907852462900
     }
 },
 {
@@ -7522,7 +7522,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "제이에스코퍼레이션",
-        "market_cap": 396949249440
+        "market_cap": 405654276840
     }
 },
 {
@@ -7531,7 +7531,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "해성디에스",
-        "market_cap": 909500000000
+        "market_cap": 946900000000
     }
 },
 {
@@ -7540,7 +7540,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "서연이화",
-        "market_cap": 351910249740
+        "market_cap": 346504562340
     }
 },
 {
@@ -7558,7 +7558,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "HL만도",
-        "market_cap": 2549771616000
+        "market_cap": 2507510208000
     }
 },
 {
@@ -7567,7 +7567,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "삼성바이오로직스",
-        "market_cap": 78277998141000
+        "market_cap": 79620435720000
     }
 },
 {
@@ -7576,7 +7576,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "디와이파워",
-        "market_cap": 150719314200
+        "market_cap": 154473494920
     }
 },
 {
@@ -7603,7 +7603,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "이노션",
-        "market_cap": 750400000000
+        "market_cap": 755200000000
     }
 },
 {
@@ -7612,7 +7612,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "금호에이치티",
-        "market_cap": 117527068890
+        "market_cap": 117745115400
     }
 },
 {
@@ -7621,7 +7621,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "경보제약",
-        "market_cap": 141528611200
+        "market_cap": 140811405400
     }
 },
 {
@@ -7630,7 +7630,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "토니모리",
-        "market_cap": 198692639740
+        "market_cap": 203263051550
     }
 },
 {
@@ -7639,7 +7639,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "티엠씨",
-        "market_cap": 508388147500
+        "market_cap": 569828421250
     }
 },
 {
@@ -7648,7 +7648,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "잇츠한불",
-        "market_cap": 249117018400
+        "market_cap": 251090656750
     }
 },
 {
@@ -7657,7 +7657,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "현대코퍼레이션홀딩스",
-        "market_cap": 115580617200
+        "market_cap": 115125575400
     }
 },
 {
@@ -7666,7 +7666,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "LS에코에너지",
-        "market_cap": 1074933252900
+        "market_cap": 1077995740800
     }
 },
 {
@@ -7675,7 +7675,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "JW생명과학",
-        "market_cap": 212183023600
+        "market_cap": 215349934400
     }
 },
 {
@@ -7684,7 +7684,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "두산밥캣",
-        "market_cap": 5540480557000
+        "market_cap": 5559651770000
     }
 },
 {
@@ -7693,7 +7693,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "화승엔터프라이즈",
-        "market_cap": 310217093120
+        "market_cap": 315064235200
     }
 },
 {
@@ -7702,7 +7702,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "에이플러스에셋",
-        "market_cap": 222685776050
+        "market_cap": 219294622100
     }
 },
 {
@@ -7711,7 +7711,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "솔루엠",
-        "market_cap": 795662167040
+        "market_cap": 803312764800
     }
 },
 {
@@ -7720,7 +7720,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "샘표식품",
-        "market_cap": 130652979600
+        "market_cap": 132480294000
     }
 },
 {
@@ -7729,7 +7729,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "일동제약",
-        "market_cap": 1248129041400
+        "market_cap": 1180106799600
     }
 },
 {
@@ -7738,7 +7738,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "넷마블",
-        "market_cap": 4254698349000
+        "market_cap": 4220316948200
     }
 },
 {
@@ -7747,7 +7747,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "크래프톤",
-        "market_cap": 11756150088000
+        "market_cap": 11850495250000
     }
 },
 {
@@ -7765,7 +7765,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "크라운제과우",
-        "market_cap": 7913518800
+        "market_cap": 7859369600
     }
 },
 {
@@ -7774,7 +7774,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "HD현대",
-        "market_cap": 15229866788000
+        "market_cap": 15269363330500
     }
 },
 {
@@ -7783,7 +7783,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "HD현대일렉트릭",
-        "market_cap": 28116765300000
+        "market_cap": 28621425190000
     }
 },
 {
@@ -7792,7 +7792,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "HD현대건설기계",
-        "market_cap": 1638558667200
+        "market_cap": 1621201054200
     }
 },
 {
@@ -7801,7 +7801,7 @@
     "fields": {
         "industry": 21,
         "stock_name": "경동도시가스",
-        "market_cap": 127340769600
+        "market_cap": 127045999300
     }
 },
 {
@@ -7810,7 +7810,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "아시아나IDT",
-        "market_cap": 130536000000
+        "market_cap": 130314000000
     }
 },
 {
@@ -7819,7 +7819,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "미원에스씨",
-        "market_cap": 731000000000
+        "market_cap": 728000000000
     }
 },
 {
@@ -7828,7 +7828,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "오리온",
-        "market_cap": 4258041416400
+        "market_cap": 4190829992000
     }
 },
 {
@@ -7837,7 +7837,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "일진하이솔루스",
-        "market_cap": 508384660000
+        "market_cap": 512379110900
     }
 },
 {
@@ -7846,7 +7846,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "제일약품",
-        "market_cap": 227778467280
+        "market_cap": 225131590320
     }
 },
 {
@@ -7855,7 +7855,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "한화시스템",
-        "market_cap": 10636161600700
+        "market_cap": 11108460073200
     }
 },
 {
@@ -7864,7 +7864,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "진에어",
-        "market_cap": 367488000000
+        "market_cap": 359658000000
     }
 },
 {
@@ -7873,7 +7873,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "삼양패키징",
-        "market_cap": 215327521740
+        "market_cap": 216231626100
     }
 },
 {
@@ -7882,7 +7882,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "에이피알",
-        "market_cap": 8721342615000
+        "market_cap": 8833634580000
     }
 },
 {
@@ -7891,7 +7891,7 @@
     "fields": {
         "industry": 7,
         "stock_name": "롯데웰푸드",
-        "market_cap": 1109105220800
+        "market_cap": 1099800646800
     }
 },
 {
@@ -7900,7 +7900,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "케이씨텍",
-        "market_cap": 803819048550
+        "market_cap": 810026145450
     }
 },
 {
@@ -7909,7 +7909,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "BGF리테일",
-        "market_cap": 1889130925800
+        "market_cap": 1904686441200
     }
 },
 {
@@ -7918,7 +7918,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "쿠쿠홈시스",
-        "market_cap": 571030048500
+        "market_cap": 565420716000
     }
 },
 {
@@ -7927,7 +7927,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "SK케미칼",
-        "market_cap": 1202264237000
+        "market_cap": 1212643496600
     }
 },
 {
@@ -7936,7 +7936,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "SK케미칼우",
-        "market_cap": 63145555650
+        "market_cap": 63251327100
     }
 },
 {
@@ -7945,7 +7945,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "롯데이노베이트",
-        "market_cap": 304856745050
+        "market_cap": 302587340000
     }
 },
 {
@@ -7963,7 +7963,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "신한알파리츠",
-        "market_cap": 665170676500
+        "market_cap": 661542472810
     }
 },
 {
@@ -7990,7 +7990,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "효성티앤씨",
-        "market_cap": 1027824475000
+        "market_cap": 1029988316000
     }
 },
 {
@@ -7999,7 +7999,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "효성중공업",
-        "market_cap": 16690940920000
+        "market_cap": 17045273744000
     }
 },
 {
@@ -8008,7 +8008,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "HS효성첨단소재",
-        "market_cap": 857910042000
+        "market_cap": 856566057600
     }
 },
 {
@@ -8017,7 +8017,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "에어부산",
-        "market_cap": 203653440000
+        "market_cap": 201670560000
     }
 },
 {
@@ -8026,7 +8026,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "한일시멘트",
-        "market_cap": 1419422533700
+        "market_cap": 1420157985790
     }
 },
 {
@@ -8035,7 +8035,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "SK바이오사이언스",
-        "market_cap": 3935228049400
+        "market_cap": 3973315651500
     }
 },
 {
@@ -8044,7 +8044,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "세아제강",
-        "market_cap": 341490520000
+        "market_cap": 332981620000
     }
 },
 {
@@ -8053,7 +8053,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "현대오토에버",
-        "market_cap": 7884394825000
+        "market_cap": 8076362699000
     }
 },
 {
@@ -8062,7 +8062,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "씨티알모빌리티",
-        "market_cap": 38831100000
+        "market_cap": 38874150000
     }
 },
 {
@@ -8071,7 +8071,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "우리금융지주",
-        "market_cap": 20921175120000
+        "market_cap": 20700952224000
     }
 },
 {
@@ -8080,7 +8080,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "자이에스앤디",
-        "market_cap": 171418738400
+        "market_cap": 178205679400
     }
 },
 {
@@ -8089,7 +8089,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "명인제약",
-        "market_cap": 1048280000000
+        "market_cap": 1051200000000
     }
 },
 {
@@ -8098,7 +8098,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "HD현대에너지솔루션",
-        "market_cap": 661920000000
+        "market_cap": 684320000000
     }
 },
 {
@@ -8107,7 +8107,7 @@
     "fields": {
         "industry": 23,
         "stock_name": "카카오뱅크",
-        "market_cap": 10541952757700
+        "market_cap": 10446550470300
     }
 },
 {
@@ -8116,7 +8116,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "SK바이오팜",
-        "market_cap": 9945782750000
+        "market_cap": 10063252625000
     }
 },
 {
@@ -8125,7 +8125,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "HD현대중공업",
-        "market_cap": 54474875775000
+        "market_cap": 55944332925000
     }
 },
 {
@@ -8134,7 +8134,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "롯데리츠",
-        "market_cap": 1150096158320
+        "market_cap": 1139982247380
     }
 },
 {
@@ -8143,7 +8143,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "이지스밸류플러스리츠",
-        "market_cap": 289948251525
+        "market_cap": 290295494940
     }
 },
 {
@@ -8152,7 +8152,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "두산퓨얼셀",
-        "market_cap": 1912416799200
+        "market_cap": 2004108015600
     }
 },
 {
@@ -8161,7 +8161,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "두산퓨얼셀1우",
-        "market_cap": 93950326000
+        "market_cap": 98226870000
     }
 },
 {
@@ -8170,7 +8170,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "두산퓨얼셀2우B",
-        "market_cap": 31774232000
+        "market_cap": 31804095000
     }
 },
 {
@@ -8179,7 +8179,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "솔루스첨단소재",
-        "market_cap": 530140947200
+        "market_cap": 531545294080
     }
 },
 {
@@ -8188,7 +8188,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "솔루스첨단소재1우",
-        "market_cap": 33817532000
+        "market_cap": 33716079404
     }
 },
 {
@@ -8197,7 +8197,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "솔루스첨단소재2우B",
-        "market_cap": 13545191160
+        "market_cap": 13450733760
     }
 },
 {
@@ -8206,7 +8206,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "NH프라임리츠",
-        "market_cap": 83316900000
+        "market_cap": 83223600000
     }
 },
 {
@@ -8215,7 +8215,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "교촌에프앤비",
-        "market_cap": 222344606000
+        "market_cap": 224593034600
     }
 },
 {
@@ -8224,7 +8224,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "KCC글라스",
-        "market_cap": 426412670400
+        "market_cap": 428009721600
     }
 },
 {
@@ -8233,7 +8233,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "제이알글로벌리츠",
-        "market_cap": 572390400000
+        "market_cap": 569429760000
     }
 },
 {
@@ -8251,7 +8251,7 @@
     "fields": {
         "industry": 5,
         "stock_name": "하이브",
-        "market_cap": 13747509527000
+        "market_cap": 13811352450500
     }
 },
 {
@@ -8260,7 +8260,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "대덕전자",
-        "market_cap": 2305299551250
+        "market_cap": 2330008013750
     }
 },
 {
@@ -8269,7 +8269,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "대덕전자1우",
-        "market_cap": 30594577400
+        "market_cap": 30908905250
     }
 },
 {
@@ -8278,7 +8278,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "코람코라이프인프라리츠",
-        "market_cap": 429735587910
+        "market_cap": 428275557600
     }
 },
 {
@@ -8296,7 +8296,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "마스턴프리미어리츠",
-        "market_cap": 50089714094
+        "market_cap": 49998198173
     }
 },
 {
@@ -8305,7 +8305,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "SK아이이테크놀로지",
-        "market_cap": 2236877185000
+        "market_cap": 2240966540000
     }
 },
 {
@@ -8314,7 +8314,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "티와이홀딩스",
-        "market_cap": 136159023600
+        "market_cap": 135654730920
     }
 },
 {
@@ -8323,7 +8323,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "티와이홀딩스우",
-        "market_cap": 6090768600
+        "market_cap": 6028617900
     }
 },
 {
@@ -8332,7 +8332,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "ESR켄달스퀘어리츠",
-        "market_cap": 1024960685000
+        "market_cap": 1012656235000
     }
 },
 {
@@ -8341,7 +8341,7 @@
     "fields": {
         "industry": 24,
         "stock_name": "한컴라이프케어",
-        "market_cap": 83576706120
+        "market_cap": 87727867020
     }
 },
 {
@@ -8350,7 +8350,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "LG에너지솔루션",
-        "market_cap": 91377000000000
+        "market_cap": 90792000000000
     }
 },
 {
@@ -8359,7 +8359,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "DL이앤씨",
-        "market_cap": 1617393441400
+        "market_cap": 1623197484850
     }
 },
 {
@@ -8368,7 +8368,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "DL이앤씨우",
-        "market_cap": 47668106750
+        "market_cap": 47985189500
     }
 },
 {
@@ -8377,7 +8377,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "DL이앤씨2우(전환)",
-        "market_cap": 65470481000
+        "market_cap": 67476834450
     }
 },
 {
@@ -8386,7 +8386,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "디앤디플랫폼리츠",
-        "market_cap": 296140000000
+        "market_cap": 295698000000
     }
 },
 {
@@ -8395,7 +8395,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "카카오페이",
-        "market_cap": 6676170410000
+        "market_cap": 6628847535000
     }
 },
 {
@@ -8404,7 +8404,7 @@
     "fields": {
         "industry": 19,
         "stock_name": "바이오노트",
-        "market_cap": 572534429280
+        "market_cap": 571513868800
     }
 },
 {
@@ -8422,7 +8422,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "케이카",
-        "market_cap": 799685490240
+        "market_cap": 799197281760
     }
 },
 {
@@ -8431,7 +8431,7 @@
     "fields": {
         "industry": 4,
         "stock_name": "F&F",
-        "market_cap": 2865369210000
+        "market_cap": 2892184162500
     }
 },
 {
@@ -8440,7 +8440,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "LX홀딩스",
-        "market_cap": 622450430400
+        "market_cap": 625501658000
     }
 },
 {
@@ -8449,7 +8449,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "LX홀딩스1우",
-        "market_cap": 12997077950
+        "market_cap": 13158259300
     }
 },
 {
@@ -8458,7 +8458,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "SK리츠",
-        "market_cap": 1703738873060
+        "market_cap": 1691866128300
     }
 },
 {
@@ -8467,7 +8467,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "미래에셋글로벌리츠",
-        "market_cap": 101391206400
+        "market_cap": 101589236100
     }
 },
 {
@@ -8476,7 +8476,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "NH올원리츠",
-        "market_cap": 192252462500
+        "market_cap": 193076401625
     }
 },
 {
@@ -8485,7 +8485,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "SK스퀘어",
-        "market_cap": 42399963915000
+        "market_cap": 41607441225000
     }
 },
 {
@@ -8494,7 +8494,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "쏘카",
-        "market_cap": 381622901240
+        "market_cap": 382608158300
     }
 },
 {
@@ -8512,7 +8512,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "KB발해인프라",
-        "market_cap": 1230357301920
+        "market_cap": 1242611856720
     }
 },
 {
@@ -8521,7 +8521,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "코람코더원리츠",
-        "market_cap": 348652000000
+        "market_cap": 349056000000
     }
 },
 {
@@ -8530,7 +8530,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "KB스타리츠",
-        "market_cap": 327061069125
+        "market_cap": 328582283400
     }
 },
 {
@@ -8539,7 +8539,7 @@
     "fields": {
         "industry": 13,
         "stock_name": "대한조선",
-        "market_cap": 2735368152000
+        "market_cap": 2800862882400
     }
 },
 {
@@ -8548,7 +8548,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "HD현대마린솔루션",
-        "market_cap": 8822388528000
+        "market_cap": 8777559318000
     }
 },
 {
@@ -8557,7 +8557,7 @@
     "fields": {
         "industry": 22,
         "stock_name": "유니드비티플러스",
-        "market_cap": 37616757175
+        "market_cap": 37988149700
     }
 },
 {
@@ -8566,7 +8566,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "삼성FN리츠",
-        "market_cap": 428845500000
+        "market_cap": 427935000000
     }
 },
 {
@@ -8602,7 +8602,7 @@
     "fields": {
         "industry": 18,
         "stock_name": "한화리츠",
-        "market_cap": 738156000000
+        "market_cap": 740850000000
     }
 },
 {
@@ -8611,7 +8611,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "한화갤러리아",
-        "market_cap": 273342050100
+        "market_cap": 284973626700
     }
 },
 {
@@ -8629,7 +8629,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "현대그린푸드",
-        "market_cap": 530032437900
+        "market_cap": 527735083680
     }
 },
 {
@@ -8638,7 +8638,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "두산로보틱스",
-        "market_cap": 5101332426000
+        "market_cap": 5367094344000
     }
 },
 {
@@ -8647,7 +8647,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "OCI",
-        "market_cap": 555054690000
+        "market_cap": 553264191000
     }
 },
 {
@@ -8656,7 +8656,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "이수스페셜티케미컬",
-        "market_cap": 1673538712000
+        "market_cap": 1679580368000
     }
 },
 {
@@ -8665,7 +8665,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "동국씨엠",
-        "market_cap": 162349702080
+        "market_cap": 161751728960
     }
 },
 {
@@ -8674,7 +8674,7 @@
     "fields": {
         "industry": 17,
         "stock_name": "동국제강",
-        "market_cap": 429605427220
+        "market_cap": 429109347050
     }
 },
 {
@@ -8683,7 +8683,7 @@
     "fields": {
         "industry": 8,
         "stock_name": "조선내화",
-        "market_cap": 171781384320
+        "market_cap": 170714419200
     }
 },
 {
@@ -8692,7 +8692,7 @@
     "fields": {
         "industry": 9,
         "stock_name": "시프트업",
-        "market_cap": 2152092560000
+        "market_cap": 2163884848000
     }
 },
 {
@@ -8701,7 +8701,7 @@
     "fields": {
         "industry": 6,
         "stock_name": "STX그린로지스",
-        "market_cap": 42595930080
+        "market_cap": 42882771360
     }
 },
 {
@@ -8719,7 +8719,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "더본코리아",
-        "market_cap": 362766512000
+        "market_cap": 364244176000
     }
 },
 {
@@ -8728,7 +8728,7 @@
     "fields": {
         "industry": 16,
         "stock_name": "씨케이솔루션",
-        "market_cap": 94477199040
+        "market_cap": 94039804600
     }
 },
 {
@@ -8737,7 +8737,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "신한글로벌액티브리츠",
-        "market_cap": 55651409920
+        "market_cap": 55999231232
     }
 },
 {
@@ -8746,7 +8746,7 @@
     "fields": {
         "industry": 15,
         "stock_name": "달바글로벌",
-        "market_cap": 1791102066500
+        "market_cap": 1839243335000
     }
 },
 {
@@ -8755,7 +8755,7 @@
     "fields": {
         "industry": 14,
         "stock_name": "엠앤씨솔루션",
-        "market_cap": 1237607280000
+        "market_cap": 1273307490000
     }
 },
 {
@@ -8764,7 +8764,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "HS효성",
-        "market_cap": 225418583500
+        "market_cap": 226908954300
     }
 },
 {
@@ -8773,7 +8773,7 @@
     "fields": {
         "industry": 12,
         "stock_name": "한화비전",
-        "market_cap": 2196244965000
+        "market_cap": 1991766985500
     }
 },
 {
@@ -8782,7 +8782,7 @@
     "fields": {
         "industry": 2,
         "stock_name": "GS피앤엘",
-        "market_cap": 854709247100
+        "market_cap": 864624667600
     }
 },
 {
@@ -8791,7 +8791,7 @@
     "fields": {
         "industry": 3,
         "stock_name": "엘브이엠씨홀딩스",
-        "market_cap": 298363227008
+        "market_cap": 291599811888
     }
 },
 {
@@ -8800,7 +8800,7 @@
     "fields": {
         "industry": 1,
         "stock_name": "프레스티지바이오파마",
-        "market_cap": 754206745250
+        "market_cap": 786658668950
     }
 },
 {
@@ -272453,6 +272453,678 @@
         "change_rate": -0.37641154328732745,
         "market_cap": 2340775520,
         "volume": 3746
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 1,
+    "fields": {
+        "stock": "005930",
+        "date": "2025-12-24",
+        "bearish_prob": 0.17227161435696942,
+        "neutral_prob": 0.3976751100988342,
+        "bullish_prob": 0.4300532709234036,
+        "market_temperature": 46,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:31.835Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 2,
+    "fields": {
+        "stock": "000660",
+        "date": "2025-12-24",
+        "bearish_prob": 0.32607206829230895,
+        "neutral_prob": 0.24626092324880036,
+        "bullish_prob": 0.4276669997383248,
+        "market_temperature": 38,
+        "sample_count": 11,
+        "created_at": "2025-12-24T14:53:32.351Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 3,
+    "fields": {
+        "stock": "373220",
+        "date": "2025-12-24",
+        "bearish_prob": 0.5850654385673503,
+        "neutral_prob": 0.15719691182797155,
+        "bullish_prob": 0.2577376766130328,
+        "market_temperature": 40,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:32.798Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 4,
+    "fields": {
+        "stock": "207940",
+        "date": "2025-12-24",
+        "bearish_prob": 0.1455027931369841,
+        "neutral_prob": 0.5966399675951555,
+        "bullish_prob": 0.25785725148251426,
+        "market_temperature": 11,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:33.222Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 5,
+    "fields": {
+        "stock": "005935",
+        "date": "2025-12-24",
+        "bearish_prob": 0.2540474058963203,
+        "neutral_prob": 0.39004716160707176,
+        "bullish_prob": 0.355905437686791,
+        "market_temperature": 55,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:33.676Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 6,
+    "fields": {
+        "stock": "005380",
+        "date": "2025-12-24",
+        "bearish_prob": 0.2705858420037354,
+        "neutral_prob": 0.30931219706932706,
+        "bullish_prob": 0.42010195180773735,
+        "market_temperature": 44,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:34.081Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 7,
+    "fields": {
+        "stock": "329180",
+        "date": "2025-12-24",
+        "bearish_prob": 0.18482826685067266,
+        "neutral_prob": 0.6065874035869326,
+        "bullish_prob": 0.2085843378278826,
+        "market_temperature": 50,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:34.566Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 8,
+    "fields": {
+        "stock": "034020",
+        "date": "2025-12-24",
+        "bearish_prob": 0.077968257662308,
+        "neutral_prob": 0.3097325299999544,
+        "bullish_prob": 0.6122992268896529,
+        "market_temperature": 76,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:35.057Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 9,
+    "fields": {
+        "stock": "105560",
+        "date": "2025-12-24",
+        "bearish_prob": 0.35725111414033633,
+        "neutral_prob": 0.47136350635152596,
+        "bullish_prob": 0.1713853580160783,
+        "market_temperature": 31,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:35.475Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 10,
+    "fields": {
+        "stock": "000270",
+        "date": "2025-12-24",
+        "bearish_prob": 0.1609100664500147,
+        "neutral_prob": 0.42214049112338287,
+        "bullish_prob": 0.4169494566292717,
+        "market_temperature": 27,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:35.882Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 11,
+    "fields": {
+        "stock": "012450",
+        "date": "2025-12-24",
+        "bearish_prob": 0.3182621951481061,
+        "neutral_prob": 0.2744754906743765,
+        "bullish_prob": 0.40726232196071316,
+        "market_temperature": 6,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:36.394Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 12,
+    "fields": {
+        "stock": "068270",
+        "date": "2025-12-24",
+        "bearish_prob": 0.24514878874358076,
+        "neutral_prob": 0.3244711903568644,
+        "bullish_prob": 0.43038001971749157,
+        "market_temperature": 93,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:36.829Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 13,
+    "fields": {
+        "stock": "402340",
+        "date": "2025-12-24",
+        "bearish_prob": 0.24158517477245858,
+        "neutral_prob": 0.1603388422741913,
+        "bullish_prob": 0.5980759764520022,
+        "market_temperature": 49,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:37.372Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 14,
+    "fields": {
+        "stock": "028260",
+        "date": "2025-12-24",
+        "bearish_prob": 0.15885163674381778,
+        "neutral_prob": 0.57238314830913,
+        "bullish_prob": 0.26876522643634904,
+        "market_temperature": 50,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:37.874Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 15,
+    "fields": {
+        "stock": "042660",
+        "date": "2025-12-24",
+        "bearish_prob": 0.3320999766091028,
+        "neutral_prob": 0.21877874591602728,
+        "bullish_prob": 0.4491212766330976,
+        "market_temperature": 25,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:38.416Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 16,
+    "fields": {
+        "stock": "035420",
+        "date": "2025-12-24",
+        "bearish_prob": 0.44822080025915056,
+        "neutral_prob": 0.24769794641594803,
+        "bullish_prob": 0.30408124811947346,
+        "market_temperature": 87,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:38.893Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 17,
+    "fields": {
+        "stock": "055550",
+        "date": "2025-12-24",
+        "bearish_prob": 0.23226340681027907,
+        "neutral_prob": 0.5000437890680937,
+        "bullish_prob": 0.26769282067051303,
+        "market_temperature": 48,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:39.373Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 18,
+    "fields": {
+        "stock": "012330",
+        "date": "2025-12-24",
+        "bearish_prob": 0.08935857478839655,
+        "neutral_prob": 0.38324305042624474,
+        "bullish_prob": 0.5273983799852431,
+        "market_temperature": 94,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:39.849Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 19,
+    "fields": {
+        "stock": "015760",
+        "date": "2025-12-24",
+        "bearish_prob": 0.4540753246900359,
+        "neutral_prob": 0.21106203346114075,
+        "bullish_prob": 0.33486264598156723,
+        "market_temperature": 99,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:40.320Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 20,
+    "fields": {
+        "stock": "267260",
+        "date": "2025-12-24",
+        "bearish_prob": 0.47292904659675866,
+        "neutral_prob": 0.15683433169928881,
+        "bullish_prob": 0.3702366223128942,
+        "market_temperature": 24,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:40.753Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 21,
+    "fields": {
+        "stock": "010130",
+        "date": "2025-12-24",
+        "bearish_prob": 0.39462281678736744,
+        "neutral_prob": 0.3043704003627811,
+        "bullish_prob": 0.30100677495024036,
+        "market_temperature": 74,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:41.180Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 22,
+    "fields": {
+        "stock": "035720",
+        "date": "2025-12-24",
+        "bearish_prob": 0.24817902664653957,
+        "neutral_prob": 0.4006686045655182,
+        "bullish_prob": 0.35115235175804366,
+        "market_temperature": 94,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:41.685Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 23,
+    "fields": {
+        "stock": "086790",
+        "date": "2025-12-24",
+        "bearish_prob": 0.2500700301801165,
+        "neutral_prob": 0.36967536931236583,
+        "bullish_prob": 0.38025462720543146,
+        "market_temperature": 58,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:42.032Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 24,
+    "fields": {
+        "stock": "005490",
+        "date": "2025-12-24",
+        "bearish_prob": 0.2805450344652248,
+        "neutral_prob": 0.5031040407484397,
+        "bullish_prob": 0.2163509208864222,
+        "market_temperature": 50,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:42.556Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 25,
+    "fields": {
+        "stock": "051910",
+        "date": "2025-12-24",
+        "bearish_prob": 0.33986058897482085,
+        "neutral_prob": 0.35313687416223377,
+        "bullish_prob": 0.30700253867186034,
+        "market_temperature": 50,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:43.060Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 26,
+    "fields": {
+        "stock": "000810",
+        "date": "2025-12-24",
+        "bearish_prob": 0.12783819364267401,
+        "neutral_prob": 0.5349491053105643,
+        "bullish_prob": 0.3372126945760101,
+        "market_temperature": 98,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:43.526Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 27,
+    "fields": {
+        "stock": "006400",
+        "date": "2025-12-24",
+        "bearish_prob": 0.35205167564951506,
+        "neutral_prob": 0.36822109995409846,
+        "bullish_prob": 0.279727209204187,
+        "market_temperature": 50,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:43.996Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 28,
+    "fields": {
+        "stock": "010140",
+        "date": "2025-12-24",
+        "bearish_prob": 0.21700008745704377,
+        "neutral_prob": 0.3793842670108591,
+        "bullish_prob": 0.40361564067591515,
+        "market_temperature": 96,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:44.565Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 29,
+    "fields": {
+        "stock": "316140",
+        "date": "2025-12-24",
+        "bearish_prob": 0.16286651104187164,
+        "neutral_prob": 0.4356705265549513,
+        "bullish_prob": 0.40146297001494813,
+        "market_temperature": 93,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:45.126Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 30,
+    "fields": {
+        "stock": "064350",
+        "date": "2025-12-24",
+        "bearish_prob": 0.2729816340475476,
+        "neutral_prob": 0.4794339460453817,
+        "bullish_prob": 0.24758443422615528,
+        "market_temperature": 96,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:45.642Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 31,
+    "fields": {
+        "stock": "011200",
+        "date": "2025-12-24",
+        "bearish_prob": 0.2644528463984338,
+        "neutral_prob": 0.3199114388284775,
+        "bullish_prob": 0.41563571760287654,
+        "market_temperature": 50,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:46.115Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 32,
+    "fields": {
+        "stock": "138040",
+        "date": "2025-12-24",
+        "bearish_prob": 0.3193073683756996,
+        "neutral_prob": 0.33513760194182396,
+        "bullish_prob": 0.34555505283854226,
+        "market_temperature": 11,
+        "sample_count": 11,
+        "created_at": "2025-12-24T14:53:46.499Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 33,
+    "fields": {
+        "stock": "009150",
+        "date": "2025-12-24",
+        "bearish_prob": 0.17237527505494654,
+        "neutral_prob": 0.48059599068281905,
+        "bullish_prob": 0.3470287472009659,
+        "market_temperature": 97,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:47.064Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 34,
+    "fields": {
+        "stock": "034730",
+        "date": "2025-12-24",
+        "bearish_prob": 0.25629759116026646,
+        "neutral_prob": 0.39817308297810644,
+        "bullish_prob": 0.3455293264526587,
+        "market_temperature": 9,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:47.699Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 35,
+    "fields": {
+        "stock": "096770",
+        "date": "2025-12-24",
+        "bearish_prob": 0.4475790588901593,
+        "neutral_prob": 0.27302397329073685,
+        "bullish_prob": 0.2793969457539228,
+        "market_temperature": 50,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:48.220Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 36,
+    "fields": {
+        "stock": "003670",
+        "date": "2025-12-24",
+        "bearish_prob": 0.25753395590716255,
+        "neutral_prob": 0.5440617215174895,
+        "bullish_prob": 0.19840432330965996,
+        "market_temperature": 14,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:48.678Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 37,
+    "fields": {
+        "stock": "033780",
+        "date": "2025-12-24",
+        "bearish_prob": 0.04549791423890453,
+        "neutral_prob": 0.5001489482820034,
+        "bullish_prob": 0.45435314518041336,
+        "market_temperature": 52,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:49.203Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 38,
+    "fields": {
+        "stock": "298040",
+        "date": "2025-12-24",
+        "bearish_prob": 0.18093897216022015,
+        "neutral_prob": 0.5105432343076576,
+        "bullish_prob": 0.30851777439767664,
+        "market_temperature": 50,
+        "sample_count": 11,
+        "created_at": "2025-12-24T14:53:49.593Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 39,
+    "fields": {
+        "stock": "024110",
+        "date": "2025-12-24",
+        "bearish_prob": 0.09359322983520822,
+        "neutral_prob": 0.49609169757996613,
+        "bullish_prob": 0.41031508570393693,
+        "market_temperature": 93,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:50.023Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 40,
+    "fields": {
+        "stock": "0126Z0",
+        "date": "2025-12-24",
+        "bearish_prob": 0.26298398593540434,
+        "neutral_prob": 0.32699594779738356,
+        "bullish_prob": 0.4100200634981905,
+        "market_temperature": 79,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:50.480Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 41,
+    "fields": {
+        "stock": "267250",
+        "date": "2025-12-24",
+        "bearish_prob": 0.18482826685067266,
+        "neutral_prob": 0.6065874035869326,
+        "bullish_prob": 0.2085843378278826,
+        "market_temperature": 50,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:51.056Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 42,
+    "fields": {
+        "stock": "066570",
+        "date": "2025-12-24",
+        "bearish_prob": 0.11826769026139608,
+        "neutral_prob": 0.5672163629474548,
+        "bullish_prob": 0.31451594170469505,
+        "market_temperature": 94,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:51.604Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 43,
+    "fields": {
+        "stock": "010120",
+        "date": "2025-12-24",
+        "bearish_prob": 0.20707858944660984,
+        "neutral_prob": 0.4034209695334236,
+        "bullish_prob": 0.389500443978856,
+        "market_temperature": 96,
+        "sample_count": 12,
+        "created_at": "2025-12-24T14:53:52.084Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 44,
+    "fields": {
+        "stock": "352820",
+        "date": "2025-12-24",
+        "bearish_prob": 0.23191269433412415,
+        "neutral_prob": 0.4153730826309094,
+        "bullish_prob": 0.35271421905893546,
+        "market_temperature": 53,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:52.604Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 45,
+    "fields": {
+        "stock": "006800",
+        "date": "2025-12-24",
+        "bearish_prob": 0.3205600592146556,
+        "neutral_prob": 0.29134564321989626,
+        "bullish_prob": 0.38809429567593795,
+        "market_temperature": 53,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:53.092Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 46,
+    "fields": {
+        "stock": "030200",
+        "date": "2025-12-24",
+        "bearish_prob": 0.024515601418291528,
+        "neutral_prob": 0.7974486922224363,
+        "bullish_prob": 0.17803572537377477,
+        "market_temperature": 50,
+        "sample_count": 6,
+        "created_at": "2025-12-24T14:53:53.303Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 47,
+    "fields": {
+        "stock": "086280",
+        "date": "2025-12-24",
+        "bearish_prob": 0.2690333748801744,
+        "neutral_prob": 0.2966671435029379,
+        "bullish_prob": 0.4342994740498917,
+        "market_temperature": 73,
+        "sample_count": 14,
+        "created_at": "2025-12-24T14:53:53.852Z"
+    }
+},
+{
+    "model": "stocks.stockdailymarkettemperature",
+    "pk": 48,
+    "fields": {
+        "stock": "018260",
+        "date": "2025-12-24",
+        "bearish_prob": 0.33846279699355364,
+        "neutral_prob": 0.33963402117101044,
+        "bullish_prob": 0.3219031972380785,
+        "market_temperature": 50,
+        "sample_count": 13,
+        "created_at": "2025-12-24T14:53:54.288Z"
     }
 }
 ]
