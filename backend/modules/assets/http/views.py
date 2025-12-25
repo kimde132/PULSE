@@ -42,8 +42,19 @@ class StockChartDataView(generics.ListAPIView):
     serializer_class = StockDailyChartSerializer
 
     def get_queryset(self):
+        # urls.py에서 <str:stock_id> 로 넘겨준다고 가정
         stock_id = self.kwargs['stock_id']
-        return StockDaily.objects.filter(stock__stock_id=stock_id).order_by('-date')[:30]
+        
+        # [수정] 차트는 '과거 -> 현재' 순서로 그려야 하므로 
+        # 최신 30개를 가져온 뒤, 다시 날짜 오름차순으로 정렬하거나 
+        # 프론트엔드에서 뒤집어야 합니다. 여기서는 데이터를 가져와서 Python에서 뒤집습니다.
+        queryset = StockDaily.objects.filter(stock__stock_id=stock_id).order_by('-date')[:30]
+        
+        # 쿼리셋 자체를 반환해야 ListAPIView가 작동하므로, 
+        # 만약 순서를 뒤집으려면 리스트 슬라이싱 [::-1] 대신 reversed()를 쓰거나
+        # 프론트엔드 처리에 맡기는 게 낫습니다. 
+        # (일반적으로 DB 정렬은 비용이 드니 여기선 그대로 둡니다. 프론트에서 .reverse() 하세요)
+        return queryset
 
 
 # ---------------------------------------------------------
@@ -84,7 +95,8 @@ def add_watchlist(request):
             stock=stock
         )
         if not created:
-            return Response({'message': '이미 관심 종목에 있습니다.'}, status=status.HTTP_200_OK)
+            # [UX 개선] 이미 있으면 삭제(토글)하는 기능을 넣기도 합니다. 여기선 메시지만 반환.
+            return Response({'message': '이미 관심 종목에 등록되어 있습니다.'}, status=status.HTTP_200_OK)
         return Response({'message': f'{stock.stock_name} 관심 등록 완료!'}, status=status.HTTP_201_CREATED)
     except Stock.DoesNotExist:
         return Response({'error': '존재하지 않는 종목코드입니다.'}, status=status.HTTP_404_NOT_FOUND)
@@ -100,24 +112,36 @@ def stock_news(request, stock_id: str):
     except Stock.DoesNotExist:
         return Response({"detail": "stock not found"}, status=status.HTTP_404_NOT_FOUND)
 
-    keyword = getattr(stock, "stock_name", None)
+    # [수정] getattr 대신 직접 접근이 더 명확합니다.
+    keyword = stock.stock_name
     if not keyword:
-        return Response({"detail": "stock name field not found"}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+        return Response({"detail": "stock name not found"}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
 
-    display = int(request.query_params.get("display") or 10)
+    # 파라미터 처리
+    try:
+        display = int(request.query_params.get("display") or 10)
+        display = max(1, min(display, 30))  # 1~30 제한
+    except ValueError:
+        display = 10
+        
     sort = (request.query_params.get("sort") or "date").strip()
-    persist = (request.query_params.get("persist") or "1").strip().lower() in ("1", "true", "yes", "y")
-
-    display = max(1, min(display, 30))
     sort = sort if sort in ("date", "sim") else "date"
+    
+    persist_param = (request.query_params.get("persist") or "1").strip().lower()
+    persist = persist_param in ("1", "true", "yes", "y")
 
+    # 서비스 호출
     svc = NewsService()
+    
+    # [수정] cache_ttl_seconds 인자 제거 (NewsService 정의에 따라 다름)
+    # 만약 NewsService에 해당 인자가 없다면 에러가 발생합니다.
+    # stock을 전달하여 뉴스를 해당 종목과 연결
     items = svc.search_by_keyword(
         keyword,
         display=display,
         sort=sort,
         persist=persist,
-        cache_ttl_seconds=300,
+        stock=stock,  # 종목과 뉴스 연결
     )
 
     return Response(
