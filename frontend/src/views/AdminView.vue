@@ -11,12 +11,39 @@
             <p class="mt-2 text-sm text-gray-600">
               데이터 수집 실행단위 관리
             </p>
+            <div v-if="stats" class="mt-3 flex items-center gap-4 text-xs text-gray-500">
+              <span>최근 24시간: 실행 {{ stats.recent_runs }}건</span>
+              <span>•</span>
+              <span>영상 {{ stats.recent_videos }}개</span>
+              <span>•</span>
+              <span>뉴스 {{ stats.recent_news }}개</span>
+            </div>
           </div>
-          <div class="flex items-center gap-2 rounded-lg bg-white px-4 py-2 shadow-sm">
-            <svg class="h-5 w-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            <span class="text-sm font-semibold text-gray-700">총 {{ runs.length }}건</span>
+          <div class="flex items-center gap-4">
+            <button
+              @click="triggerCrawling"
+              :disabled="isTriggering"
+              class="flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
+              :class="isRunning 
+                ? 'bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800' 
+                : 'bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800'"
+            >
+              <svg v-if="!isTriggering && !isRunning" class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              <svg v-else-if="!isTriggering && isRunning" class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z" />
+              </svg>
+              <div v-else class="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent"></div>
+              <span>{{ isTriggering ? '처리 중...' : (isRunning ? '수집 중단' : '데이터 수집 실행') }}</span>
+            </button>
+            <div class="flex items-center gap-2 rounded-lg bg-white px-4 py-2 shadow-sm">
+              <svg class="h-5 w-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">총 {{ runs.length }}건</span>
+            </div>
           </div>
         </div>
       </div>
@@ -28,6 +55,22 @@
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
           {{ error }}
+        </div>
+      </div>
+
+      <!-- Trigger Message -->
+      <div v-if="triggerMessage" class="mb-6 rounded-xl border p-4 text-sm shadow-sm"
+        :class="triggerMessage.type === 'success' 
+          ? 'border-emerald-200 bg-emerald-50 text-emerald-700' 
+          : 'border-rose-200 bg-rose-50 text-rose-700'">
+        <div class="flex items-center gap-2">
+          <svg v-if="triggerMessage.type === 'success'" class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <svg v-else class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          {{ triggerMessage.text }}
         </div>
       </div>
 
@@ -128,13 +171,17 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 import { useRouter } from 'vue-router'
 
 const router = useRouter()
 const runs = ref([])
 const isLoading = ref(false)
 const error = ref(null)
+const isTriggering = ref(false)
+const isRunning = ref(false)
+const triggerMessage = ref(null)
+const stats = ref(null)
 
 const fetchRuns = async () => {
   isLoading.value = true
@@ -152,6 +199,30 @@ const fetchRuns = async () => {
     console.error('Error fetching runs:', e)
   } finally {
     isLoading.value = false
+  }
+}
+
+const fetchStats = async () => {
+  try {
+    const response = await fetch('http://127.0.0.1:8000/integrations/api/stats/')
+    if (response.ok) {
+      const data = await response.json()
+      stats.value = data
+    }
+  } catch (e) {
+    console.error('Error fetching stats:', e)
+  }
+}
+
+const fetchCollectionStatus = async () => {
+  try {
+    const response = await fetch('http://127.0.0.1:8000/integrations/api/collection-status/')
+    if (response.ok) {
+      const data = await response.json()
+      isRunning.value = data.is_running || false
+    }
+  } catch (e) {
+    console.error('Error fetching collection status:', e)
   }
 }
 
@@ -189,8 +260,63 @@ const viewDetail = (runId) => {
   console.log('View detail for run:', runId)
 }
 
+const triggerCrawling = async () => {
+  if (isTriggering.value) return
+  
+  isTriggering.value = true
+  triggerMessage.value = null
+  
+  try {
+    const response = await fetch('http://127.0.0.1:8000/integrations/api/trigger-crawling/', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      }
+    })
+    
+    const data = await response.json()
+    
+    if (data.success) {
+      isRunning.value = data.is_running || false
+      triggerMessage.value = { type: 'success', text: data.message }
+      // 3초 후 목록 새로고침
+      setTimeout(() => {
+        fetchRuns()
+        fetchCollectionStatus()
+        triggerMessage.value = null
+      }, 3000)
+    } else {
+      triggerMessage.value = { type: 'error', text: data.error || '실행 중 오류가 발생했습니다.' }
+      isRunning.value = false
+    }
+  } catch (e) {
+    triggerMessage.value = { type: 'error', text: e.message || '실행 중 오류가 발생했습니다.' }
+    isRunning.value = false
+    console.error('Error triggering crawling:', e)
+  } finally {
+    isTriggering.value = false
+  }
+}
+
+// 자동 새로고침 (30초마다)
+let refreshInterval = null
+
 onMounted(() => {
   fetchRuns()
+  fetchStats()
+  fetchCollectionStatus()
+  // 30초마다 자동 새로고침
+  refreshInterval = setInterval(() => {
+    fetchRuns()
+    fetchStats()
+    fetchCollectionStatus()
+  }, 30000)
+})
+
+onUnmounted(() => {
+  if (refreshInterval) {
+    clearInterval(refreshInterval)
+  }
 })
 </script>
 

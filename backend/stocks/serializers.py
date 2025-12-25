@@ -1,6 +1,7 @@
 from rest_framework import serializers
 from .models import Stock, StockDaily, StockDailyMarketTemperature, News # StockDaily 임포트 확인
 from accounts.models import Portfolio
+from integrations.youtube.models import TossComment
 
 class StockSerializer(serializers.ModelSerializer):
     # 1. DB에는 없지만 필요한 계산된 필드들 정의
@@ -45,11 +46,12 @@ class StockHomeSerializer(serializers.ModelSerializer):
     volume = serializers.SerializerMethodField()
     trend = serializers.SerializerMethodField() # [추가]
     sentiment_score = serializers.SerializerMethodField()
+    industry = serializers.CharField(source='industry.industry_name', read_only=True, default="기타")
 
     class Meta:
         model = Stock
         # trend 필드가 여기에 꼭 포함되어야 합니다.
-        fields = ['stock_id', 'stock_name', 'price', 'change_rate', 'volume', 'trend', 'sentiment_score',]
+        fields = ['stock_id', 'stock_name', 'price', 'change_rate', 'volume', 'trend', 'sentiment_score', 'industry']
 
     def get_price(self, obj):
         # daily_data는 related_name입니다.
@@ -88,22 +90,68 @@ class StockHomeSerializer(serializers.ModelSerializer):
             return 50
         
 
-# 차트 상세 페이지용 시리얼라이저 (기존에 작성한 것 유지)
+# 차트 상세 페이지용 시리얼라이저 (감정 점수 포함)
 class StockDailyChartSerializer(serializers.ModelSerializer):
+    sentiment_score = serializers.SerializerMethodField()
+    
     class Meta:
         model = StockDaily
-        fields = ['date', 'close_price']
+        fields = ['date', 'close_price', 'sentiment_score']
+    
+    def get_sentiment_score(self, obj):
+        """
+        해당 날짜의 감정 점수를 조회
+        prefetch_related로 가져온 데이터를 직접 사용
+        """
+        try:
+            # prefetch_related로 가져온 데이터 사용
+            # obj.stock.daily_market_temperature.all()은 이미 prefetch된 데이터
+            temp_list = list(obj.stock.daily_market_temperature.all())
+            
+            # 정확한 날짜 매칭
+            for temp in temp_list:
+                if temp.date == obj.date:
+                    return temp.market_temperature
+            
+            # 정확한 날짜가 없으면 가장 가까운 날짜의 감정 점수 사용
+            # 1. 먼저 과거 날짜 중 가장 최근 것 찾기
+            closest_past = None
+            for temp in temp_list:
+                if temp.date <= obj.date:
+                    if closest_past is None or temp.date > closest_past.date:
+                        closest_past = temp
+            
+            # 2. 과거 날짜가 없으면 미래 날짜 중 가장 가까운 것 찾기
+            if closest_past is None:
+                closest_future = None
+                for temp in temp_list:
+                    if temp.date > obj.date:
+                        if closest_future is None or temp.date < closest_future.date:
+                            closest_future = temp
+                
+                if closest_future:
+                    return closest_future.market_temperature
+            
+            if closest_past:
+                return closest_past.market_temperature
+            
+            # 데이터가 전혀 없으면 50 반환
+            return 50
+        except Exception as e:
+            # 에러 발생 시 50 반환
+            return 50
 
 
 class PortfolioSerializer(serializers.ModelSerializer):
     stock_name = serializers.CharField(source='stock.stock_name', read_only=True)
+    stock_id = serializers.CharField(source='stock.stock_id', read_only=True)
     current_price = serializers.SerializerMethodField()
     sentiment_score = serializers.SerializerMethodField()
     sector = serializers.CharField(source='stock.industry.industry_name', read_only=True, default="기타")
 
     class Meta:
         model = Portfolio
-        fields = ['id', 'stock', 'stock_name', 'quantity', 'current_price', 'sector', 'sentiment_score',]
+        fields = ['id', 'stock', 'stock_id', 'stock_name', 'quantity', 'current_price', 'sector', 'sentiment_score',]
 
     # [핵심 로직] 가장 최신 날짜의 종가를 조회하는 함수
     def get_current_price(self, obj):
@@ -129,6 +177,13 @@ class PortfolioSerializer(serializers.ModelSerializer):
         except Exception:
             return 50
         
+class TossCommentSerializer(serializers.ModelSerializer):
+    """토스 커뮤니티 댓글 시리얼라이저"""
+    class Meta:
+        model = TossComment
+        fields = ['comment_id', 'comment', 'written_at', 'created_at']
+
+
 class NewsSerializer(serializers.ModelSerializer):
     class Meta:
         model = News

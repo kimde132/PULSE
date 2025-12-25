@@ -12,11 +12,17 @@
               시장 감정 분석으로 투자 인사이트를 확인하세요
             </p>
           </div>
-          <div class="hidden items-center gap-2 rounded-lg bg-white px-4 py-2 shadow-sm md:flex">
+          <div v-if="stock.lastUpdateTime" class="hidden items-center gap-2 rounded-lg bg-white px-4 py-2 shadow-sm md:flex">
             <svg class="h-5 w-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            <span class="text-sm font-semibold text-gray-700">자동 업데이트</span>
+            <span class="text-sm font-semibold text-gray-700">업데이트: {{ formatUpdateTime(stock.lastUpdateTime) }}</span>
+          </div>
+          <div v-else class="hidden items-center gap-2 rounded-lg bg-white px-4 py-2 shadow-sm md:flex">
+            <svg class="h-5 w-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span class="text-sm font-semibold text-gray-700">업데이트 중...</span>
           </div>
         </div>
       </div>
@@ -44,7 +50,7 @@
         </section>
 
         <!-- Sidebar -->
-        <aside class="space-y-6">
+        <aside class="space-y-6 sticky top-6 self-start">
           <HotStockList
             :items="stock.hotItems"
             :format-volume="stock.formatVolume"
@@ -65,6 +71,32 @@ import HotStockList from "@/components/home/HotStockList.vue"
 import MarketSummary from "@/components/home/MarketSummary.vue"
 
 const stock = useStockStore()
+
+const formatUpdateTime = (date) => {
+  if (!date) return ''
+  const now = new Date()
+  const updateTime = new Date(date)
+  const diffMs = now - updateTime
+  const diffMins = Math.floor(diffMs / 60000)
+  
+  if (diffMins < 1) {
+    return '방금 전'
+  } else if (diffMins < 60) {
+    return `${diffMins}분 전`
+  } else {
+    const diffHours = Math.floor(diffMins / 60)
+    if (diffHours < 24) {
+      return `${diffHours}시간 전`
+    } else {
+      return updateTime.toLocaleString('ko-KR', {
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit'
+      })
+    }
+  }
+}
 
 onMounted(() => {
   stock.fetchMarketOverview()

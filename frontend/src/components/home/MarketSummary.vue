@@ -16,17 +16,51 @@
 
     <div class="p-6">
       <div class="rounded-xl bg-gradient-to-br from-blue-50 to-white p-6 shadow-sm">
-        <div class="flex items-center justify-between mb-4">
-          <div class="text-sm font-semibold text-gray-600">시장 변화율</div>
-          <div class="flex items-center gap-2 rounded-lg px-3 py-1.5" :class="changeClass.includes('emerald') ? 'bg-emerald-50' : 'bg-rose-50'">
-            <span class="text-lg font-bold" :class="changeClass">
-              {{ changePrefix }} {{ Number(summary.changePct ?? 0).toFixed(2) }}%
-            </span>
+        <!-- 마켓 전체 온도 -->
+        <div class="mb-6">
+          <div class="text-sm font-semibold text-gray-600 mb-3">마켓 전체 온도</div>
+          <div class="relative w-full h-32 flex items-center justify-center">
+            <!-- 온도계 배경 -->
+            <svg viewBox="0 0 200 100" class="w-full h-full overflow-visible">
+              <!-- 배경 아크 -->
+              <path 
+                d="M 20 100 A 80 80 0 0 1 180 100" 
+                fill="none" 
+                stroke="#e5e7eb" 
+                stroke-width="20" 
+                stroke-linecap="round" 
+              />
+              <!-- 온도 아크 -->
+              <path 
+                d="M 20 100 A 80 80 0 0 1 180 100" 
+                fill="none" 
+                :stroke="getTemperatureColor(summary.marketTemperature)" 
+                stroke-width="20" 
+                stroke-linecap="round"
+                class="transition-all duration-1000 ease-out"
+                :style="{ strokeDasharray: `${(summary.marketTemperature / 100) * 251} 251` }"
+              />
+            </svg>
+            <!-- 온도 숫자 -->
+            <div class="absolute bottom-0 mb-[-10px] flex flex-col items-center">
+              <span class="text-4xl font-black tracking-tighter" :class="getTemperatureTextColor(summary.marketTemperature)">
+                {{ summary.marketTemperature }}
+              </span>
+              <span class="text-xs font-semibold mt-1" :class="getTemperatureTextColor(summary.marketTemperature)">
+                {{ getTemperatureLabel(summary.marketTemperature) }}
+              </span>
+            </div>
           </div>
         </div>
 
-        <div class="mb-6 h-20 w-full rounded-lg bg-white/80 shadow-inner flex items-center justify-center">
-          <span class="text-xs text-gray-400">차트 영역</span>
+        <!-- 시장 변화율 -->
+        <div class="flex items-center justify-between mb-4">
+          <div class="text-sm font-semibold text-gray-600">7일 전 대비</div>
+          <div class="flex items-center gap-2 rounded-lg px-3 py-1.5" :class="changeClass.includes('emerald') ? 'bg-emerald-50' : 'bg-rose-50'">
+            <span class="text-lg font-bold" :class="changeClass">
+              {{ changePrefix }} {{ Math.abs(Number(summary.changePct ?? 0)).toFixed(2) }}%
+            </span>
+          </div>
         </div>
 
         <div class="grid grid-cols-3 gap-3">
@@ -61,4 +95,23 @@ const props = defineProps({
 const changeValue = computed(() => Number(props.summary.changePct ?? 0))
 const changePrefix = computed(() => (changeValue.value >= 0 ? "▲" : "▼"))
 const changeClass = computed(() => (changeValue.value >= 0 ? "text-emerald-600" : "text-rose-500"))
+
+// 마켓 온도 관련 함수들
+const getTemperatureColor = (temp) => {
+  if (temp >= 70) return '#ef4444' // Red-500 (긍정)
+  if (temp <= 30) return '#3b82f6' // Blue-500 (부정)
+  return '#9ca3af' // Gray-400 (중립)
+}
+
+const getTemperatureTextColor = (temp) => {
+  if (temp >= 70) return 'text-red-600'
+  if (temp <= 30) return 'text-blue-600'
+  return 'text-gray-600'
+}
+
+const getTemperatureLabel = (temp) => {
+  if (temp >= 70) return '매우 긍정'
+  if (temp <= 30) return '매우 부정'
+  return '중립'
+}
 </script>

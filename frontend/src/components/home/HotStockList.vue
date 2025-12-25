@@ -44,7 +44,10 @@
           </div>
 
           <div class="shrink-0">
-            <div class="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 text-white font-bold shadow-lg transition-transform group-hover:scale-110">
+            <div 
+              class="flex h-14 w-14 items-center justify-center rounded-full text-white font-bold shadow-lg transition-transform group-hover:scale-110"
+              :class="getScoreColorClass(item.score)"
+            >
               {{ Number(item.score) }}
             </div>
           </div>
@@ -73,5 +76,17 @@
 
   const goDetail = (code) => {
     router.push({ name: "stockDetail", params: { code } })
+  }
+
+  // 감정 점수에 따른 색상 클래스 반환
+  const getScoreColorClass = (score) => {
+    const numScore = Number(score)
+    if (numScore >= 70) {
+      return 'bg-gradient-to-br from-red-500 to-red-600' // 긍정: 빨간색
+    }
+    if (numScore <= 30) {
+      return 'bg-gradient-to-br from-blue-500 to-blue-600' // 부정: 파란색
+    }
+    return 'bg-gradient-to-br from-gray-400 to-gray-500' // 중립: 회색
   }
 </script>

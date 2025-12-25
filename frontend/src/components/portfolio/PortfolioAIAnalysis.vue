@@ -43,9 +43,9 @@
         </div>
       </div>
 
-      <div v-if="analysis && !isAnalyzing" class="rounded-xl border border-gray-200 bg-gradient-to-br from-gray-50 to-white p-6">
+      <div v-if="analysis && !isAnalyzing" class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm">
         <div class="prose prose-sm max-w-none">
-          <pre class="whitespace-pre-wrap text-sm font-medium text-gray-800 leading-relaxed">{{ analysis }}</pre>
+          <div class="text-sm text-gray-700 leading-relaxed space-y-3 whitespace-pre-line" v-html="formatAnalysisText(analysis)"></div>
         </div>
       </div>
 
@@ -69,6 +69,22 @@ const props = defineProps({
 const analysis = ref('')
 const isAnalyzing = ref(false)
 const error = ref(null)
+
+const formatAnalysisText = (text) => {
+  if (!text) return ''
+  
+  let formatted = text
+    // 강조 표시 (**텍스트**)
+    .replace(/\*\*(.+?)\*\*/g, '<strong class="font-semibold text-gray-900">$1</strong>')
+    // 기울임 (*텍스트*)
+    .replace(/\*(.+?)\*/g, '<em class="italic text-gray-800">$1</em>')
+    // 숫자로 시작하는 리스트 (1. 2. 등)
+    .replace(/^(\d+)\.\s+(.+)$/gm, '<div class="mt-2 mb-1"><span class="text-purple-600 font-semibold">$1.</span> <span>$2</span></div>')
+    // 일반 리스트 (- 또는 •)
+    .replace(/^[-•]\s+(.+)$/gm, '<div class="mt-1 mb-1 pl-4"><span class="text-gray-400">•</span> <span>$1</span></div>')
+  
+  return formatted
+}
 
 const analyzePortfolio = async () => {
   isAnalyzing.value = true

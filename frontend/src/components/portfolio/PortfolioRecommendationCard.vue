@@ -28,12 +28,18 @@
             </div>
           </div>
           
-          <div class="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 text-xl font-bold text-white shadow-lg">
+          <div 
+            class="flex h-16 w-16 items-center justify-center rounded-full text-xl font-bold text-white shadow-lg"
+            :class="getScoreColorClass(rec.score)"
+          >
             {{ rec.score }}
           </div>
         </div>
 
-        <button class="mb-4 w-full rounded-lg bg-gradient-to-r from-blue-600 to-blue-700 py-3 text-sm font-bold text-white shadow-md transition-all hover:from-blue-700 hover:to-blue-800 hover:shadow-lg">
+        <button 
+          @click="goDetail"
+          class="mb-4 w-full rounded-lg bg-gradient-to-r from-blue-600 to-blue-700 py-3 text-sm font-bold text-white shadow-md transition-all hover:from-blue-700 hover:to-blue-800 hover:shadow-lg"
+        >
           상세 분석 보기
         </button>
 
@@ -55,8 +61,10 @@
 
 <script setup>
 import { defineProps } from "vue"
+import { useRouter } from "vue-router"
+import { useStockStore } from "@/stores/stock"
 
-defineProps({
+const props = defineProps({
   rec: {
     type: Object,
     required: true,
@@ -64,10 +72,29 @@ defineProps({
     default: () => ({
       title: "데이터 분석 중...",
       stockName: "-",
+      stockCode: null,
       tag: "",
       score: 0,
       reason: "잠시만 기다려주세요."
     })
   }
 })
+
+const router = useRouter()
+const stockStore = useStockStore()
+
+const goDetail = () => {
+  if (!props.rec.stockCode) {
+    alert('종목 정보가 없습니다.')
+    return
+  }
+  router.push({ name: 'stockDetail', params: { code: props.rec.stockCode } })
+}
+
+// 감정 점수에 따른 배지 색상
+const getScoreColorClass = (score) => {
+  if (score >= 70) return 'bg-gradient-to-br from-red-500 to-red-600' // 긍정: 빨간색
+  if (score <= 30) return 'bg-gradient-to-br from-blue-500 to-blue-600' // 부정: 파란색
+  return 'bg-gradient-to-br from-gray-400 to-gray-500' // 중립: 회색
+}
 </script>

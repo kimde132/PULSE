@@ -10,11 +10,20 @@ export const useCounterStore = defineStore('counter', () => {
   
   // 1. State: 토큰과 사용자 정보
   const token = ref(localStorage.getItem('token'))
-  const user = ref(null) // 유저 정보 (나중에 필요하면 사용)
+  const user = ref({
+    username: localStorage.getItem('username') || 'Guest',
+    is_staff: localStorage.getItem('is_staff') === 'true' || false,
+    is_superuser: localStorage.getItem('is_superuser') === 'true' || false
+  }) // 유저 정보
 
   // 2. Getters: 로그인 여부 확인
   const isLogin = computed(() => {
     return token.value !== null
+  })
+
+  // 관리자 여부 확인
+  const isAdmin = computed(() => {
+    return user.value.is_staff || user.value.is_superuser
   })
 
   const API_URL = 'http://127.0.0.1:8000'
@@ -33,8 +42,17 @@ export const useCounterStore = defineStore('counter', () => {
         
         // 1. 서버가 보내준 토큰을 바로 저장 (자동 로그인 효과)
         const newToken = res.data.key
+        const username = payload.username || 'Guest'
+        
         token.value = newToken
         localStorage.setItem('token', newToken)
+        
+        // 유저 정보 저장
+        user.value = { username: username }
+        localStorage.setItem('username', username)
+        
+        // 사용자 정보 가져오기 (관리자 권한 확인)
+        fetchUserInfo(newToken)
         
         alert('환영합니다! 회원가입과 동시에 로그인되었습니다.')
         
@@ -53,7 +71,6 @@ export const useCounterStore = defineStore('counter', () => {
   }
 
   // [로그인]
-  // [로그인]
   const logIn = function (payload) {
     axios({
       method: 'post',
@@ -62,10 +79,18 @@ export const useCounterStore = defineStore('counter', () => {
     })
       .then((res) => {
         const newToken = res.data.key
+        const username = payload.username || 'Guest'
         
         // ▼ 수정된 부분: store.token이 아니라 token.value로 변경
         token.value = newToken 
         localStorage.setItem('token', newToken)
+        
+        // 유저 정보 저장
+        user.value = { username: username }
+        localStorage.setItem('username', username)
+        
+        // 사용자 정보 가져오기 (관리자 권한 확인)
+        fetchUserInfo(newToken)
         
         console.log('로그인 성공! 페이지 이동 중...')
         
@@ -79,12 +104,45 @@ export const useCounterStore = defineStore('counter', () => {
       })
   }
 
+  // [사용자 정보 가져오기]
+  const fetchUserInfo = async function (authToken = null) {
+    const tokenToUse = authToken || token.value
+    if (!tokenToUse) return
+
+    try {
+      const res = await axios.get(`${API_URL}/api/accounts/user/`, {
+        headers: { Authorization: `Token ${tokenToUse}` }
+      })
+      
+      user.value = {
+        username: res.data.username || user.value.username,
+        is_staff: res.data.is_staff || false,
+        is_superuser: res.data.is_superuser || false
+      }
+      
+      localStorage.setItem('username', user.value.username)
+      localStorage.setItem('is_staff', String(user.value.is_staff))
+      localStorage.setItem('is_superuser', String(user.value.is_superuser))
+    } catch (err) {
+      console.error('사용자 정보 가져오기 실패:', err)
+    }
+  }
+
   // [로그아웃]
   const logOut = function () {
     token.value = null
+    user.value = { username: 'Guest', is_staff: false, is_superuser: false }
     localStorage.removeItem('token')
+    localStorage.removeItem('username')
+    localStorage.removeItem('is_staff')
+    localStorage.removeItem('is_superuser')
     router.push({ name: 'home' })
   }
 
-  return { token, isLogin, signUp, logIn, logOut, API_URL }
+  // 앱 시작 시 저장된 토큰이 있으면 사용자 정보 가져오기
+  if (token.value) {
+    fetchUserInfo()
+  }
+
+  return { token, user, isLogin, isAdmin, signUp, logIn, logOut, fetchUserInfo, API_URL }
 })

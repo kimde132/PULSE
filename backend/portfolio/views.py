@@ -49,6 +49,42 @@ def analyze_portfolio(request):
 
 
 @api_view(['POST'])
+def analyze_stock(request):
+    """
+    단일 종목 분석 API
+    POST /api/portfolio/analyze-stock/
+    """
+    try:
+        stock_data = request.data
+        
+        service = PortfolioLLMService()
+        analysis = service.analyze_stock(stock_data)
+        
+        return Response({
+            'success': True,
+            'analysis': analysis
+        }, status=status.HTTP_200_OK)
+    
+    except ValueError as e:
+        import logging
+        logger = logging.getLogger(__name__)
+        logger.error(f"종목 분석 초기화 오류: {str(e)}")
+        return Response({
+            'success': False,
+            'error': str(e)
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+    except Exception as e:
+        import logging
+        logger = logging.getLogger(__name__)
+        logger.error(f"종목 분석 API 오류: {str(e)}", exc_info=True)
+        
+        return Response({
+            'success': False,
+            'error': str(e)
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+@api_view(['POST'])
 def ask_question(request):
     """
     포트폴리오 질문 답변 API

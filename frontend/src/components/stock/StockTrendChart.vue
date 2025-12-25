@@ -1,13 +1,13 @@
 <template>
-  <div class="rounded-2xl border bg-white p-6 shadow-sm">
+  <div class="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
     <div class="mb-4 flex items-center justify-between">
-      <div class="text-base font-semibold text-gray-900">추세</div>
+      <div class="text-base font-bold text-gray-900">가격 & 감정 추세</div>
       <div class="flex items-center gap-2 text-xs">
         <span class="flex items-center gap-1">
           <span class="h-2 w-2 rounded-full bg-blue-500"></span> 가격
         </span>
         <span class="flex items-center gap-1">
-          <span class="h-2 w-2 rounded-full bg-gray-300"></span> 감정
+          <span class="h-2 w-2 rounded-full bg-red-500"></span> 감정 점수
         </span>
       </div>
     </div>
@@ -59,8 +59,8 @@ const chartData = computed(() => {
 
   const labels = rawData.map(d => d.date) // X축: 날짜
   const prices = rawData.map(d => d.close_price) // Y축: 가격
-  // 감정 점수는 50으로 고정 (데이터 개수만큼 50으로 채움)
-  const sentiments = new Array(rawData.length).fill(50)
+  // 실제 감정 점수 데이터 사용
+  const sentiments = rawData.map(d => d.sentiment_score || 50)
 
   return {
     labels,
@@ -75,14 +75,16 @@ const chartData = computed(() => {
         pointRadius: 2,
       },
       {
-        label: '감정',
+        label: '감정 점수',
         data: sentiments,
-        borderColor: '#d1d5db', // gray-300
-        backgroundColor: '#d1d5db',
+        borderColor: '#ef4444', // red-500 (긍정적일 때)
+        backgroundColor: 'rgba(239, 68, 68, 0.1)',
         yAxisID: 'y1', // 오른쪽 Y축 사용
-        borderDash: [5, 5], // 점선
-        pointRadius: 0,
-        tension: 0,
+        borderWidth: 2,
+        pointRadius: 3,
+        pointHoverRadius: 5,
+        tension: 0.4,
+        fill: true,
       }
     ]
   }

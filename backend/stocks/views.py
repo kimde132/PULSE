@@ -9,8 +9,9 @@ from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 
 # 모델
-from .models import Stock, StockDaily
+from .models import Stock, StockDaily, StockDailyMarketTemperature
 from accounts.models import Portfolio, Watchlist
+from integrations.youtube.models import TossComment
 
 # 시리얼라이저
 from .serializers import (
@@ -18,6 +19,7 @@ from .serializers import (
     StockDailyChartSerializer,
     StockSerializer,
     PortfolioSerializer,
+    TossCommentSerializer,
 )
 
 # 외부 서비스
@@ -46,10 +48,22 @@ class StockChartDataView(generics.ListAPIView):
         # urls.py에서 <str:stock_id> 로 넘겨준다고 가정
         stock_id = self.kwargs['stock_id']
         
-        # [수정] 차트는 '과거 -> 현재' 순서로 그려야 하므로 
-        # 최신 30개를 가져온 뒤, 다시 날짜 오름차순으로 정렬하거나 
-        # 프론트엔드에서 뒤집어야 합니다. 여기서는 데이터를 가져와서 Python에서 뒤집습니다.
-        queryset = StockDaily.objects.filter(stock__stock_id=stock_id).order_by('-date')[:30]
+        # 오늘 날짜 기준으로 과거 데이터 가져오기
+        from django.utils import timezone
+        from django.db.models import Prefetch
+        
+        today = timezone.now().date()
+        
+        # 오늘 날짜 이하의 데이터를 최대 30개 가져오기
+        queryset = StockDaily.objects.filter(
+            stock__stock_id=stock_id,
+            date__lte=today  # 오늘 날짜 이하
+        ).select_related('stock').prefetch_related(
+            Prefetch(
+                'stock__daily_market_temperature',
+                queryset=StockDailyMarketTemperature.objects.order_by('-date')
+            )
+        ).order_by('-date')[:30]
         
         # 쿼리셋 자체를 반환해야 ListAPIView가 작동하므로, 
         # 만약 순서를 뒤집으려면 리스트 슬라이싱 [::-1] 대신 reversed()를 쓰거나
@@ -219,3 +233,35 @@ def stock_news(request, stock_id: str):
             "items": items,
         }
     )
+
+
+# ---------------------------------------------------------
+# 7. 커뮤니티 댓글 API
+# ---------------------------------------------------------
+@api_view(["GET"])
+def stock_comments(request, stock_id: str):
+    """
+    종목별 토스 커뮤니티 댓글 조회 API
+    """
+    try:
+        stock = Stock.objects.get(stock_id=stock_id)
+    except Stock.DoesNotExist:
+        return Response({"detail": "stock not found"}, status=status.HTTP_404_NOT_FOUND)
+
+    # 파라미터 처리
+    try:
+        limit = int(request.query_params.get("limit") or 50)
+        limit = max(1, min(limit, 100))  # 1~100 제한
+    except ValueError:
+        limit = 50
+
+    # 최신순으로 댓글 가져오기
+    comments = TossComment.objects.filter(stock=stock).order_by('-written_at', '-created_at')[:limit]
+    
+    serializer = TossCommentSerializer(comments, many=True)
+    return Response({
+        "stock_id": stock_id,
+        "stock_name": stock.stock_name,
+        "count": len(serializer.data),
+        "comments": serializer.data,
+    })

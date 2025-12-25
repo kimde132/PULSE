@@ -55,18 +55,26 @@
 </template>
 
 <script setup>
-import { ref } from "vue"
+import { ref, computed } from "vue"
 import logoUrl from "@/assets/logo.svg"
 import { useCounterStore } from '@/stores/counter'
 
 const store = useCounterStore()
 
-const navItems = [
-  { label: "서비스 소개", to: { name: "about" } },
-  { label: "홈", to: { name: "home" } },
-  { label: "포트폴리오", to: { name: "portfolio" } },
-  { label: "관리자", to: { name: "admin" } },
-]
+const navItems = computed(() => {
+  const items = [
+    { label: "서비스 소개", to: { name: "about" } },
+    { label: "홈", to: { name: "home" } },
+    { label: "포트폴리오", to: { name: "portfolio" } },
+  ]
+  
+  // 관리자만 관리자 메뉴 표시
+  if (store.isAdmin) {
+    items.push({ label: "관리자", to: { name: "admin" } })
+  }
+  
+  return items
+})
 
 // TODO: 나중에 Pinia auth store로 교체
 const isLoggedIn = ref(false)

@@ -14,7 +14,7 @@
       </div>
       <div class="rounded-lg bg-white px-4 py-2 shadow-sm">
         <span class="text-sm font-semibold text-gray-700">
-          {{ isLoading ? "로딩 중..." : `총 ${rows.length}개` }}
+          {{ isLoading ? "로딩 중..." : `총 ${rows.length}개 (${displayedRows.length}개 표시)` }}
         </span>
       </div>
     </div>
@@ -34,7 +34,7 @@
 
         <tbody class="text-sm">
           <tr
-            v-for="row in rows"
+            v-for="row in displayedRows"
             :key="row.code"
             class="cursor-pointer border-b border-gray-50 last:border-b-0 transition-all hover:bg-blue-50/50 hover:shadow-sm"
             @click="goDetail(row.code)"
@@ -88,33 +88,85 @@
             </td>
           </tr>
 
-          <tr v-if="!isLoading && rows.length === 0">
+          <tr v-if="!isLoading && displayedRows.length === 0">
             <td colspan="6" class="px-6 py-10 text-center text-sm text-gray-500">
               표시할 데이터가 없습니다.
             </td>
           </tr>
         </tbody>
       </table>
+
+      <!-- 무한 스크롤 로딩 영역 -->
+      <div 
+        v-if="hasMoreRows && !isLoading"
+        ref="loadMoreTrigger"
+        class="flex items-center justify-center py-6"
+      >
+        <button
+          @click="loadMore"
+          class="inline-flex items-center gap-2 rounded-lg bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-600 hover:bg-blue-100 transition-colors"
+        >
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+          더 보기
+        </button>
+      </div>
+
+      <div v-if="!hasMoreRows && displayedRows.length > 0" class="py-4 text-center text-xs text-gray-400">
+        모든 데이터를 불러왔습니다.
+      </div>
     </div>
   </div>
 </template>
 
 <script setup>
+  import { ref, computed, onMounted, onUnmounted } from "vue"
   import { useRouter } from "vue-router"
+  import { useStockStore } from "@/stores/stock"
   import MiniChart from "@/components/home/MiniChart.vue"
 
   const router = useRouter()
+  const stockStore = useStockStore()
+  const loadMoreTrigger = ref(null)
 
-  defineProps({
+  const props = defineProps({
     rows: { type: Array, required: true },
     isLoading: { type: Boolean, default: false },
     formatKrw: { type: Function, required: true },
     formatVolume: { type: Function, required: true },
   })
 
+  const displayedRows = computed(() => stockStore.displayedRows)
+  const hasMoreRows = computed(() => stockStore.hasMoreRows)
+
   const goDetail = (code) => {
     router.push({ name: "stockDetail", params: { code } })
   }
+
+  const loadMore = () => {
+    stockStore.loadMoreRows()
+  }
+
+  // 스크롤 감지로 자동 로드
+  const handleScroll = () => {
+    if (!loadMoreTrigger.value || !hasMoreRows.value || props.isLoading) return
+
+    const rect = loadMoreTrigger.value.getBoundingClientRect()
+    const isVisible = rect.top <= window.innerHeight + 200 // 200px 여유
+
+    if (isVisible) {
+      loadMore()
+    }
+  }
+
+  onMounted(() => {
+    window.addEventListener('scroll', handleScroll)
+  })
+
+  onUnmounted(() => {
+    window.removeEventListener('scroll', handleScroll)
+  })
 
   // [수정됨] 원형 디자인에 맞게 배경색을 진하게(Solid) 변경
   const getScoreColor = (score) => {

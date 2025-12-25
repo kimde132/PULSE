@@ -9,19 +9,27 @@ export const useStockStore = defineStore("stock", () => {
   const portfolio = ref([])
   const API_URL = 'http://127.0.0.1:8000'
   const marketRows = ref([])
+  const displayedRows = ref([])
+  const itemsPerPage = 10
+  const currentPage = ref(1)
 
-  const summary = ref({
-    changePct: 17.09,
-    up: 128,
-    down: 74,
-    flat: 22,
-  })
+    const summary = ref({
+      marketTemperature: 50,
+      changePct: 0,
+      up: 0,
+      down: 0,
+      flat: 0,
+    })
 
   const chartData = ref([])
   const youtubeVideos = ref([])
   const newsList = ref([])
+  const communityComments = ref([])
+  const stockAnalysis = ref(null)
+  const isAnalyzing = ref(false)
   const isLoading = ref(false)
   const error = ref(null)
+  const lastUpdateTime = ref(null)
 
   // ---------- actions (데이터 가져오기) ----------
 
@@ -61,6 +69,33 @@ export const useStockStore = defineStore("stock", () => {
     } catch (e) {
       console.error(e)
       newsList.value = []
+    }
+  }
+
+  const fetchStockComments = async (code) => {
+    try {
+      const res = await axios.get(`${API_URL}/api/stocks/${code}/comments/`)
+      communityComments.value = res.data.comments || []
+    } catch (e) {
+      console.error(e)
+      communityComments.value = []
+    }
+  }
+
+  const fetchStockAnalysis = async (stockData) => {
+    isAnalyzing.value = true
+    try {
+      const res = await axios.post(`${API_URL}/api/portfolio/analyze-stock/`, stockData)
+      if (res.data.success) {
+        stockAnalysis.value = res.data.analysis
+      } else {
+        stockAnalysis.value = res.data.error || '분석을 불러오는데 실패했습니다.'
+      }
+    } catch (e) {
+      console.error('종목 분석 실패:', e)
+      stockAnalysis.value = '분석을 불러오는데 실패했습니다.'
+    } finally {
+      isAnalyzing.value = false
     }
   }
 
@@ -127,13 +162,43 @@ export const useStockStore = defineStore("stock", () => {
         sentiment: 50, 
         summary: "",
         sentiment_score: item.sentiment_score !== undefined ? item.sentiment_score : 50,
+        industry: item.industry || '기타',
       }))
+
+      // 초기 표시할 항목 설정
+      currentPage.value = 1
+      displayedRows.value = marketRows.value.slice(0, itemsPerPage)
+
+      // 업데이트 시간 저장
+      lastUpdateTime.value = new Date()
+
+      // 마켓 온도 데이터 가져오기
+      await fetchMarketTemperature()
 
     } catch (e) {
       console.error(e)
       error.value = e
     } finally {
       isLoading.value = false
+    }
+  }
+
+  // 4-1. 마켓 온도 데이터 가져오기
+  const fetchMarketTemperature = async () => {
+    try {
+      const response = await axios.get(`${API_URL}/api/market/temperature/`)
+      const data = response.data
+      
+      summary.value = {
+        marketTemperature: data.market_temperature || 50,
+        changePct: data.delta_pct || 0,
+        up: data.counts?.positive || 0,
+        down: data.counts?.negative || 0,
+        flat: data.counts?.neutral || 0,
+      }
+    } catch (e) {
+      console.error('마켓 온도 데이터 가져오기 실패:', e)
+      // 실패해도 기본값 유지
     }
   }
 
@@ -240,6 +305,22 @@ export const useStockStore = defineStore("stock", () => {
   const formatKRW = (n) => `${Number(n).toLocaleString("ko-KR")}원`
   const formatVolume = (n) => `${Number(n).toLocaleString("ko-KR")}주`
 
+  // 무한 스크롤 함수
+  const loadMoreRows = () => {
+    const totalItems = marketRows.value.length
+    const currentItems = displayedRows.value.length
+    
+    if (currentItems < totalItems) {
+      currentPage.value += 1
+      const nextItems = marketRows.value.slice(0, currentPage.value * itemsPerPage)
+      displayedRows.value = nextItems
+    }
+  }
+
+  const hasMoreRows = computed(() => {
+    return displayedRows.value.length < marketRows.value.length
+  })
+
   return {
     // state
     marketRows,
@@ -249,6 +330,7 @@ export const useStockStore = defineStore("stock", () => {
     chartData,
     youtubeVideos,
     portfolio, // 포트폴리오 state
+    lastUpdateTime, // 마지막 업데이트 시간
 
     // actions
     fetchMarketOverview,
@@ -261,8 +343,12 @@ export const useStockStore = defineStore("stock", () => {
     updatePortfolio, // 포트폴리오 수정
     deletePortfolio,
     fetchStockNews,
-    newsList, 
-    fetchStockNews,
+    fetchStockComments,
+    fetchStockAnalysis,
+    newsList,
+    communityComments,
+    stockAnalysis,
+    isAnalyzing,
 
     // computed
     hotItems,
@@ -274,5 +360,10 @@ export const useStockStore = defineStore("stock", () => {
     // helpers
     formatKRW,
     formatVolume,
+
+    // 무한 스크롤 관련
+    displayedRows,
+    loadMoreRows,
+    hasMoreRows,
   }
 })
