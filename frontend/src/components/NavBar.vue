@@ -65,6 +65,7 @@ const navItems = [
   { label: "서비스 소개", to: { name: "about" } },
   { label: "홈", to: { name: "home" } },
   { label: "포트폴리오", to: { name: "portfolio" } },
+  { label: "관리자", to: { name: "admin" } },
 ]
 
 // TODO: 나중에 Pinia auth store로 교체

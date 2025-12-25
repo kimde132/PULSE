@@ -16,6 +16,10 @@ class IngestionRun(models.Model):
 
     class Meta:
         db_table = 'ingestion_run'
+        ordering = ['-collected_at']
+    
+    def __str__(self):
+        return f"Run #{self.run_id} - {self.get_source_type_display()} ({self.status})"
 
 class TossComment(models.Model):
     comment_id = models.BigAutoField(primary_key=True)

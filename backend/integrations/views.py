@@ -1,9 +1,12 @@
 # backend/integrations/views.py
 from django.http import JsonResponse
 from integrations.services.data_collection_service import DataCollectionService
-from rest_framework import generics
-from .youtube.models import YoutubeVideo
+from rest_framework import generics, status
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+from .youtube.models import YoutubeVideo, IngestionRun
 from .youtube.serializers import YoutubeVideoSerializer
+from .serializers import IngestionRunSerializer
 
 def start_crawling(request):
     """
@@ -23,3 +26,20 @@ def start_crawling(request):
             'status': 'error', 
             'message': str(e)
         }, status=500)
+
+
+class IngestionRunListView(generics.ListAPIView):
+    """
+    실행단위(IngestionRun) 목록 조회 API
+    """
+    queryset = IngestionRun.objects.all().order_by('-collected_at')
+    serializer_class = IngestionRunSerializer
+
+
+class IngestionRunDetailView(generics.RetrieveAPIView):
+    """
+    실행단위(IngestionRun) 상세 조회 API
+    """
+    queryset = IngestionRun.objects.all()
+    serializer_class = IngestionRunSerializer
+    lookup_field = 'run_id'
