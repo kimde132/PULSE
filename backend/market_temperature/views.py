@@ -121,6 +121,7 @@ def stock_temperature_series(request, stock_id: str):
         start_date, end_date = default_recent_range(days=30)
 
     if start_date > end_date:
+        
         return Response(
             {"detail": "start must be <= end."},
             status=status.HTTP_400_BAD_REQUEST,
