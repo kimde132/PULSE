@@ -1,8 +1,24 @@
 <template>
-  <div class="min-h-[calc(100vh-56px)] bg-gradient-to-b from-slate-50 to-white">
-    <div class="mx-auto max-w-6xl px-6 py-10">
-      <div class="mb-6 flex items-center gap-4">
-        <h1 class="text-3xl font-extrabold text-slate-900">내 자산 <span class="text-slate-400">'디테일</span></h1>
+  <div class="min-h-[calc(100vh-56px)] bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <div class="mx-auto max-w-7xl px-6 py-10">
+      <!-- Header Section -->
+      <div class="mb-8">
+        <div class="flex items-center justify-between">
+          <div>
+            <h1 class="text-3xl font-bold tracking-tight text-gray-900">
+              내 <span class="text-blue-600">포트폴리오</span>
+            </h1>
+            <p class="mt-2 text-sm text-gray-600">
+              보유 종목의 시장 감정 분석과 자산 배분을 확인하세요
+            </p>
+          </div>
+          <div class="hidden items-center gap-2 rounded-lg bg-white px-4 py-2 shadow-sm md:flex">
+            <svg class="h-5 w-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span class="text-sm font-semibold text-gray-700">자동 분석</span>
+          </div>
+        </div>
       </div>
 
       <div class="grid grid-cols-12 gap-6">
@@ -16,46 +32,49 @@
             </div>
 
             <div class="mt-10 space-y-6">
-              <h3 class="text-lg font-bold text-slate-800 pl-1 border-l-4 border-slate-800 leading-none">
-                보유 종목 상세
-              </h3>
+              <div class="flex items-center gap-3 mb-4">
+                <div class="h-1 w-8 bg-blue-600 rounded-full"></div>
+                <h3 class="text-lg font-bold text-gray-900">
+                  보유 종목 상세
+                </h3>
+              </div>
 
-              <div v-for="group in p.holdings" :key="group.name" class="border-b border-slate-100 pb-4 last:border-0">
+              <div v-for="group in p.holdings" :key="group.name" class="border-b border-gray-100 pb-6 last:border-0">
                 
-                <div class="flex items-center justify-between mb-3 px-1">
-                  <div class="flex items-center gap-2">
-                    <span class="h-2.5 w-2.5 rounded-full" :style="{ backgroundColor: group.color }"></span>
-                    <span class="font-bold text-slate-700">{{ group.name }}</span>
+                <div class="flex items-center justify-between mb-4 px-2">
+                  <div class="flex items-center gap-3">
+                    <span class="h-3 w-3 rounded-full shadow-sm" :style="{ backgroundColor: group.color }"></span>
+                    <span class="font-bold text-gray-900">{{ group.name }}</span>
                   </div>
-                  <span class="text-sm font-semibold text-slate-500">{{ group.percent }}%</span>
+                  <span class="rounded-lg bg-blue-50 px-3 py-1 text-sm font-bold text-blue-700">{{ group.percent }}%</span>
                 </div>
 
-                <div class="space-y-3 pl-2">
+                <div class="space-y-2 pl-5">
                   <div v-for="stock in group.stocks" :key="stock.id" 
                        @click="goDetail(stock.stock_code)"
-                       class="flex items-center justify-between bg-slate-50 p-3 rounded-lg hover:bg-slate-100 transition duration-200 cursor-pointer group"
+                       class="group flex items-center justify-between rounded-lg border border-gray-100 bg-white p-4 shadow-sm transition-all hover:border-blue-300 hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
                   >
                     
-                    <div>
-                      <div class="font-bold text-slate-900 text-sm group-hover:text-blue-600 transition-colors">
+                    <div class="flex-1">
+                      <div class="font-bold text-gray-900 text-sm group-hover:text-blue-600 transition-colors mb-1">
                         {{ stock.stock_name }}
                       </div>
-                      <div class="text-xs text-slate-500 mt-0.5">{{ stock.quantity }}주 보유</div>
+                      <div class="text-xs font-medium text-gray-500">{{ stock.quantity }}주 보유</div>
                     </div>
 
-                    <div class="text-right">
-                      <div class="font-bold text-slate-900 text-sm">
+                    <div class="text-right ml-4">
+                      <div class="font-bold text-gray-900 text-sm mb-1">
                         {{ stock.totalValue.toLocaleString() }}원
                       </div>
-                      <div class="flex items-center justify-end gap-2 mt-1">
-                        <span class="text-xs text-slate-400">
+                      <div class="flex items-center justify-end gap-2">
+                        <span class="text-xs font-medium text-gray-400">
                           {{ stock.current_price.toLocaleString() }}원
                         </span>
                         <span 
-                          class="px-1.5 py-0.5 rounded text-[10px] font-bold border"
+                          class="inline-flex h-6 items-center justify-center rounded-full px-2 text-[10px] font-bold text-white shadow-sm"
                           :class="getScoreColor(stock.sentiment_score)"
                         >
-                          {{ stock.sentiment_score }}점
+                          {{ stock.sentiment_score }}
                         </span>
                       </div>
                     </div>
@@ -63,10 +82,16 @@
                 </div>
               </div>
               
-              <div v-if="p.holdings.length === 0" class="text-center text-slate-400 py-10 bg-slate-50 rounded-xl border border-dashed border-slate-200">
-                <p class="text-sm">보유한 종목이 없습니다.</p>
-                <button @click="$router.push({name: 'StockSearch'})" class="mt-2 text-xs text-blue-600 font-bold hover:underline">
-                  + 종목 추가하러 가기
+              <div v-if="p.holdings.length === 0" class="text-center py-12 bg-gradient-to-br from-gray-50 to-white rounded-xl border-2 border-dashed border-gray-200">
+                <svg class="mx-auto h-12 w-12 text-gray-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                </svg>
+                <p class="text-sm font-medium text-gray-500 mb-3">보유한 종목이 없습니다.</p>
+                <button @click="$router.push({name: 'StockSearch'})" class="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2 text-xs font-bold text-white hover:bg-blue-700 transition-colors shadow-sm">
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                  </svg>
+                  종목 추가하러 가기
                 </button>
               </div>
 
@@ -250,8 +275,8 @@ const p = computed(() => {
 
 // 감정 점수 색상 Helper
 const getScoreColor = (score) => {
-  if (score >= 70) return 'text-red-600 bg-red-50 border-red-100'
-  if (score <= 30) return 'text-blue-600 bg-blue-50 border-blue-100'
-  return 'text-slate-600 bg-slate-100 border-slate-200'
+  if (score >= 70) return 'bg-red-500'
+  if (score <= 30) return 'bg-blue-500'
+  return 'bg-gray-400'
 }
 </script>

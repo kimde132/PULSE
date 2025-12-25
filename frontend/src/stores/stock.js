@@ -125,7 +125,7 @@ export const useStockStore = defineStore("stock", () => {
         volume: item.volume,
         trend: item.trend || [],
         sentiment: 50, 
-        summary: "데이터 수집 중입니다.",
+        summary: "",
         sentiment_score: item.sentiment_score !== undefined ? item.sentiment_score : 50,
       }))
 
