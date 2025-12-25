@@ -12,7 +12,7 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 
 import os
 from pathlib import Path
-import os
+import warnings
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -35,9 +35,14 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
-    'market_temperature',
-    'stocks',
-    'accounts',
+    # Modules (new structure)
+    'modules.accounts',
+    'modules.holdings',
+    'modules.assets',
+    'modules.sentiment',
+    'modules.media',
+    'modules.interventions',
+    # Django and third-party
     'rest_framework',
     'rest_framework.authtoken',
     'dj_rest_auth',
@@ -46,9 +51,6 @@ INSTALLED_APPS = [
     'allauth.account',
     'allauth.socialaccount',
     'dj_rest_auth.registration',
-    'integrations.naver_news',
-    'integrations.youtube',
-    'integrations',
     'corsheaders',
     "django.contrib.admin",
     "django.contrib.auth",
@@ -158,13 +160,27 @@ REST_FRAMEWORK = {
 
 SITE_ID = 1
 
-# 회원가입 시 이메일 필수 아님
-ACCOUNT_EMAIL_REQUIRED = False
 # 이메일 인증 안 함
-ACCOUNT_EMAIL_VERIFICATION = 'none'
-# 로그인할 때 username(아이디) 사용
-ACCOUNT_AUTHENTICATION_METHOD = 'username'
+ACCOUNT_EMAIL_VERIFICATION = "none"
+
+# Allauth 최신 설정 (django-allauth 65.5.0+)
+# 로그인 방식: username 사용
+ACCOUNT_LOGIN_METHODS = {"username"}
+
+# 회원가입 필드 (리스트 형식, *는 필수 필드 표시)
+# username*: 필수, email: 선택, password*: 필수
+ACCOUNT_SIGNUP_FIELDS = ["username*", "email", "password1*", "password2*"]
 
 
 NAVER_CLIENT_ID = os.getenv("NAVER_CLIENT_ID", "")
 NAVER_CLIENT_SECRET = os.getenv("NAVER_CLIENT_SECRET", "")
+
+
+import warnings
+
+# dj_rest_auth / allauth deprecated 경고 숨기기
+warnings.filterwarnings(
+    "ignore",
+    message=r".*app_settings\.(EMAIL_REQUIRED|USERNAME_REQUIRED) is deprecated.*",
+    category=UserWarning,
+)
