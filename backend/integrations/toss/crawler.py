@@ -64,10 +64,10 @@ class TossCrawler:
                 sort_btn.click()
                 time.sleep(0.5)
                 
-                latest_btn = wait.until(EC.element_to_be_clickable((By.XPATH, "//span[contains(text(), '최신순')]")))
-                latest_btn.click()
-                print(f"[{stock_name}] 최신순 정렬 변경 완료")
-                time.sleep(2)
+                # latest_btn = wait.until(EC.element_to_be_clickable((By.XPATH, "//span[contains(text(), '최신순')]")))
+                # latest_btn.click()
+                # print(f"[{stock_name}] 최신순 정렬 변경 완료")
+                # time.sleep(2)
             except Exception:
                 pass
 

@@ -103,7 +103,7 @@ class DataCollectionService:
         return fetched, saved
 
     def _collect_toss(self, crawler, stock, run_instance):
-        # 이제 딕셔너리 리스트가 반환됩니다. [{'text': '...', 'time_str': '...'}, ...]
+        # 딕셔너리 리스트 반환: [{'text': '...', 'time_str': '...'}, ...]
         comments_data = crawler.crawl_comments(stock.stock_name, limit=50)
         
         fetched = len(comments_data)
@@ -117,11 +117,16 @@ class DataCollectionService:
                 text = item['text']
                 time_str = item['time_str']
 
+                # 1. [순서 변경] 먼저 시간 파싱을 수행합니다.
+                written_dt = parse_relative_time(time_str)
+
+                # 2. [순서 변경] 파싱된 시간이 있고, 타임존 정보가 없다면 붙여줍니다.
                 if written_dt and timezone.is_naive(written_dt):
                     written_dt = timezone.make_aware(written_dt, timezone.get_current_timezone())
-
-                # [핵심] 문자열 시간을 실제 datetime 객체로 변환
-                written_dt = parse_relative_time(time_str)
+                
+                # (옵션) 만약 파싱에 실패해서 written_dt가 None이면 현재 시간으로 넣거나 스킵
+                if written_dt is None:
+                    written_dt = timezone.now()
 
                 # 중복 체크
                 if not TossComment.objects.filter(stock=stock, comment=text).exists():
@@ -129,11 +134,12 @@ class DataCollectionService:
                         stock=stock,
                         run=run_instance,
                         comment=text,
-                        written_at=written_dt # [추가] 작성 시간 저장
+                        written_at=written_dt
                     )
                     saved += 1
             except Exception as e:
-                # 개별 댓글 저장 실패해도 계속 진행
+                # [디버깅] 에러 내용을 출력해야 원인을 알 수 있습니다!
+                print(f"    └ 개별 댓글 저장 실패: {e}")
                 continue
         
         print(f"  └ 댓글 발견 {fetched}개 / 신규 저장 {saved}개")
