@@ -48,6 +48,18 @@ class Stock(models.Model):
     def __str__(self):
         return f'[{self.stock_id}] {self.stock_name}'
     
+class News(models.Model):
+    stock = models.ForeignKey(Stock, on_delete=models.CASCADE, related_name='news', null=True)
+    
+    title = models.CharField(max_length=255, unique=True) # 중복 저장 방지
+    description = models.TextField()
+    link = models.URLField()
+    pub_date = models.DateTimeField()
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.title
+    
 class StockDaily(models.Model):
     stock = models.ForeignKey(Stock, on_delete=models.CASCADE, related_name='daily_data')
     date = models.DateField()

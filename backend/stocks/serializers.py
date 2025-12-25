@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Stock, StockDaily, StockDailyMarketTemperature # StockDaily 임포트 확인
+from .models import Stock, StockDaily, StockDailyMarketTemperature, News # StockDaily 임포트 확인
 from accounts.models import Portfolio
 
 class StockSerializer(serializers.ModelSerializer):
@@ -128,3 +128,8 @@ class PortfolioSerializer(serializers.ModelSerializer):
             return 50 # 데이터 없으면 기본값 50 (중립)
         except Exception:
             return 50
+        
+class NewsSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = News
+        fields = ['id', 'title', 'description', 'link', 'pub_date']
