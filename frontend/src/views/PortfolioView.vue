@@ -101,6 +101,8 @@
 
         <div class="col-span-12 lg:col-span-8 space-y-6">
           <PortfolioRecommendationCard :rec="p.recommendation" />
+          <PortfolioAIAnalysis :portfolio-data="portfolioDataForAI" />
+          <PortfolioAIChat :portfolio-data="portfolioDataForAI" />
           <PortfolioHoldingsGuideCard :guide="p.guide" />
         </div>
       </div>
@@ -119,6 +121,8 @@ import PortfolioProfileCard from "@/components/portfolio/PortfolioProfileCard.vu
 import PortfolioDonutChart from "@/components/portfolio/PortfolioDonutChart.vue"
 import PortfolioRecommendationCard from "@/components/portfolio/PortfolioRecommendationCard.vue"
 import PortfolioHoldingsGuideCard from "@/components/portfolio/PortfolioHoldingsGuideCard.vue"
+import PortfolioAIAnalysis from "@/components/portfolio/PortfolioAIAnalysis.vue"
+import PortfolioAIChat from "@/components/portfolio/PortfolioAIChat.vue"
 
 const stockStore = useStockStore()
 const counterStore = useCounterStore()
@@ -270,6 +274,37 @@ const p = computed(() => {
       status: "관찰 유지",
       desc: "감정 점수 변동폭이 작아 추세 확인 권장"
     }
+  }
+})
+
+// AI 분석을 위한 포트폴리오 데이터 준비
+const portfolioDataForAI = computed(() => {
+  const holdings = stockStore.portfolio.map(item => {
+    const price = item.current_price || item.price || 0
+    const total = price * item.quantity
+    const totalValueSum = stockStore.portfolio.reduce((sum, i) => {
+      const p = i.current_price || i.price || 0
+      return sum + (p * i.quantity)
+    }, 0)
+    const weight = totalValueSum > 0 ? (total / totalValueSum) * 100 : 0
+    
+    return {
+      stock_name: item.stock_name,
+      stock_code: item.stock_code,
+      sector: item.sector || '기타',
+      quantity: item.quantity,
+      current_price: price,
+      total_value: total,
+      weight: weight,
+      sentiment_score: item.sentiment_score !== undefined ? item.sentiment_score : 50
+    }
+  })
+  
+  const totalValue = holdings.reduce((sum, h) => sum + h.total_value, 0)
+  
+  return {
+    total_value: totalValue,
+    holdings: holdings
   }
 })
 

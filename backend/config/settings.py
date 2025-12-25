@@ -12,7 +12,10 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 
 import os
 from pathlib import Path
-# import environ
+from dotenv import load_dotenv
+
+# .env 파일 로드
+load_dotenv()
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -168,3 +171,7 @@ ACCOUNT_AUTHENTICATION_METHOD = 'username'
 
 NAVER_CLIENT_ID = os.getenv("NAVER_CLIENT_ID", "")
 NAVER_CLIENT_SECRET = os.getenv("NAVER_CLIENT_SECRET", "")
+
+# LLM API 설정 (SSAFY GMS API - OpenAI 형식과 동일)
+LLM_API_URL = os.getenv("LLM_API_URL", "https://gms.ssafy.io/gmsapi/")
+LLM_API_KEY = os.getenv("LLM_API_KEY", "")  # SSAFY GMS API 키 (필요시, 환경 변수로 설정)
