@@ -19,6 +19,7 @@ export const useStockStore = defineStore("stock", () => {
 
   const chartData = ref([])
   const youtubeVideos = ref([])
+  const newsList = ref([])
   const isLoading = ref(false)
   const error = ref(null)
 
@@ -37,10 +38,29 @@ export const useStockStore = defineStore("stock", () => {
   const fetchStockYoutube = async (code) => {
     try {
       const res = await axios.get(`${API_URL}/api/youtube/${code}/`)
-      youtubeVideos.value = res.data
+      // 데이터가 있으면 앞에서부터 20개만 자름
+      if (res.data && Array.isArray(res.data)) {
+        youtubeVideos.value = res.data.slice(0, 6) 
+      } else {
+        youtubeVideos.value = []
+      }
     } catch (e) {
       console.error(e)
       youtubeVideos.value = []
+    }
+  }
+
+  const fetchStockNews = async (code) => {
+    try {
+      // 백엔드 URL이 /api/stocks/<code/news/ 라고 가정
+      const res = await axios.get(`${API_URL}/api/stocks/${code}/news/`)
+      
+      // 백엔드 응답 구조가 { items: [...] } 형태라면 res.data.items
+      // 만약 바로 리스트라면 res.data
+      newsList.value = res.data.items || res.data || []
+    } catch (e) {
+      console.error(e)
+      newsList.value = []
     }
   }
 
@@ -147,6 +167,23 @@ export const useStockStore = defineStore("stock", () => {
     }
   }
 
+  // 7. [Action] 포트폴리오 삭제 (NEW)
+  const deletePortfolio = async (id) => {
+    const counterStore = useCounterStore()
+    if (!confirm('정말 이 종목을 삭제하시겠습니까?')) return
+
+    try {
+      await axios.delete(`${API_URL}/api/stocks/portfolio/${id}/`, {
+        headers: { Authorization: `Token ${counterStore.token}` }
+      })
+      await getPortfolio() // 삭제 후 목록 갱신
+      alert('삭제되었습니다.')
+    } catch (err) {
+      console.error('삭제 실패:', err)
+      alert('삭제에 실패했습니다.')
+    }
+  }
+
   // 7. [Getter] 총 자산 계산
   const totalAsset = computed(() => {
     return portfolio.value.reduce((sum, item) => {
@@ -190,7 +227,7 @@ export const useStockStore = defineStore("stock", () => {
       .map((row) => ({
         name: row.name,
         code: row.code,
-        score: Math.min(9.9, Math.max(0, row.sentiment / 10)),
+        score: row.sentiment_score,
         summary: row.summary,
         volume: row.volume,
       }))
@@ -222,6 +259,10 @@ export const useStockStore = defineStore("stock", () => {
     addWatchlist,
     getPortfolio, // 포트폴리오 불러오기
     updatePortfolio, // 포트폴리오 수정
+    deletePortfolio,
+    fetchStockNews,
+    newsList, 
+    fetchStockNews,
 
     // computed
     hotItems,

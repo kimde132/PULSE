@@ -23,7 +23,7 @@
 
           <div class="shrink-0">
             <div class="flex h-12 w-12 items-center justify-center rounded-full bg-blue-600 text-white font-semibold">
-              {{ Number(item.score).toFixed(1) }}
+              {{ Number(item.score) }}
             </div>
           </div>
         </div>

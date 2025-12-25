@@ -9,6 +9,7 @@ import SignupView from '@/views/SignupView.vue'
 import MyPageView from '@/views/MyPageView.vue'
 import StockDetailView from '@/views/StockDetailView.vue'
 import OnboardingView from '../views/OnboardingView.vue'
+import PortfolioEditView from '@/views/PortfolioEditView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -20,6 +21,7 @@ const router = createRouter({
     { path: '/mypage', name: 'mypage', component: MyPageView },
     { path: '/signup', name: 'SignupView',component: SignupView },
     { path: '/welcome', name: 'OnboardingView', component: OnboardingView },
+    { path: '/portfolio/edit', name: 'PortfolioEdit', component: PortfolioEditView, meta: { requiresAuth: true } },
 
     // ✅ 종목 디테일
     { path: '/stocks/:code', name: 'stockDetail', component: StockDetailView, props: true },
